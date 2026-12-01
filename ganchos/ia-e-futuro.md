@@ -1,9 +1,14 @@
 # Banco de ganchos — IA e Futuro
 
-Todos os 66 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/ia-e-futuro.md`.
+Todos os 87 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/ia-e-futuro.md`.
 
 
 ## Aberturas — para a primeira frase do vídeo
+
+- **Nos anos 70 e 80, os robôs chegaram às fábricas. O operário disse: vamos perder o emprego. E o mundo de colarinho branco respondeu: é o futuro, meu bem. Adapte-se. Requalifique-se. Pois é, o pêndulo volta.**
+  *"In the '70s and '80s, robots showed up in factories. The blue-collar world said: we're going to lose our jobs. And the white-collar world said: it's the future, baby. Adapt. Reskill. Well, the pendulum does swing."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 5
+  História com ironia e virada; abre um vídeo sobre IA sozinha.
 
 - **Nos próximos dois, três anos, o encontro presencial vai ser a moeda mais valiosa que existe.**
   *"In the next two, three years, in-person connection is going to be the most valuable currency."*
@@ -32,6 +37,11 @@ Todos os 66 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *"We hold the car company liable when the brakes don't work. Why then wouldn't we hold the manufacturer of AI responsible for everything that happens on their platform?"*
   *(Pop Fandom with Adam Met, 10/02/2026)* · força 4
   Responsabilidade do fabricante é o que força a correção.
+
+- **Os tecnólogos adoram dizer que 80% dos empregos de hoje não existiam há 30 anos. Então 80% dos empregos de daqui a 30 anos a gente nem consegue conceber. Então por que estamos prevendo?**
+  *"Technologists love to tell us that 80% of the jobs today didn't exist 30 years ago. Then 80% of the jobs 30 years from now we couldn't even conceive of. So why are we predicting?"*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Usa o argumento dos futuristas contra eles.
 
 - **Dizem que não vamos mais precisar de celebridades, porque a IA usa a voz delas. Tá, e quando não houver mais celebridades? Elas tiveram que fazer o trabalho.**
   *"They say we won't need celebrities anymore because AI can use their voices. Okay, but what happens when there's no more celebrities? The celebrities had to do the work."*
@@ -121,10 +131,30 @@ Todos os 66 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *(Real Life Experiences AI, 12/08/2026)* · força 4
   Até a discussão sobre tecnologia é, no fundo, humana.
 
+- **Seu encanador não tem medo da IA. Quem tem medo da IA são os trabalhadores do conhecimento que achavam, literalmente, que eram melhores que o mundo operário.**
+  *"Your plumber doesn't fear AI. The people who fear AI are the knowledge workers who literally thought they were better than the blue-collar world."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Provoca o público de escritório com uma verdade incômoda.
+
+- **A IA é uma psicopata. É a tríade sombria: muito narcisismo, maquiavelismo e traços de psicopatia. E você está pedindo a uma psicopata de verdade conselho sobre como ser mais feliz. Isso é insano.**
+  *"AI is a psychopath. AI is a dark triad: high in narcissism, Machiavellianism and traits of psychopathy. And you're asking a true psychopath to give you advice on how to live a happier life. That's insane."*
+  *(AI Won't Tell You the Full Truth | Arthur Brooks + Simon Sinek | A Bit of Optimism Podcast, 08/10/2026)* · força 4 · fala de Arthur Brooks
+  Rótulo chocante e técnico contra usar IA como terapeuta (opinião de 2026).
+
 - **Golfinhos têm nomes pelos quais se chamam. Os humanos transmitem cultura pela voz há no máximo 300 mil anos. Baleias e golfinhos fazem isso há 34 milhões.**
   *"Dolphins have names they call each other by. Humans have been passing down culture vocally for 300,000 years tops. Whales and dolphins have been doing this for 34 million years."*
   *(Talking to Animals with Aza Raskin | A Bit of Optimism, 21/11/2023)* · força 3 · fala de Aza Raskin
   Falar com animais é, antes, aprender a escutar a natureza.
+
+- **Eu prefiro um médico que saiba me tratar bem, mesmo que não tenha tirado dez em Harvard.**
+  *"I would rather have a doctor with a good bedside manner who maybe didn't get an A at Harvard."*
+  *(Information Isn't Interaction, 07/10/2026)* · força 3
+  Preferência concreta que todo mundo reconhece em si.
+
+- **Quanto mais as pessoas se sentem incluídas, menos elas temem.**
+  *"The more people feel included, the less they will fear."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 3
+  Receita simples contra o medo de tecnologia nova.
 
 
 ## Frases de veredito
@@ -239,6 +269,41 @@ Todos os 66 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *(Business Is ALWAYS Human | Simon Sinek, 31/08/2026)* · força 4
   Toda tecnologia disruptiva esquece as pessoas quando se encanta consigo mesma.
 
+- **O que dá força pra gente continuar lutando é o ser humano que segura a nossa mão nesse processo horrível, não a precisão da informação.**
+  *"What will give us the strength to fight on is the human being who's holding our hand through this awful process, not the accuracy of the information."*
+  *(Information Isn't Interaction, 07/10/2026)* · força 4
+  Separa em uma frase o que a máquina entrega do que só gente entrega.
+
+- **A gente confunde dado e informação com interação humana.**
+  *"We confuse data and information with human interaction."*
+  *(Information Isn't Interaction, 07/10/2026)* · força 4
+  Curta, nomeia o erro e serve de título.
+
+- **Mandar as pessoas esperarem é a pior coisa que a gente pode fazer.**
+  *"Telling people to wait is the worst thing we can do."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Contraria o instinto do líder de só falar quando tiver a resposta.
+
+- **Seja a lâmpada, a internet ou a prensa: isso está acontecendo. Você pode concordar ou discordar, é absolutamente irrelevante. A pergunta é como a gente quer que aconteça.**
+  *"Whether it's the light bulb, the internet or the printing press: this is happening. You can agree or disagree, that is absolutely irrelevant. The question is how do we want it to happen."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Tira a discussão de IA do 'sim ou não' e põe na agência.
+
+- **Estão abdicando da responsabilidade para o advogado, para a métrica, para a IA. 'A IA disse...' É só um dado.**
+  *"They're abdicating the responsibility to the lawyer, to the metric, to the AI. 'AI said...' It's just a data point."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Põe a IA na mesma prateleira de outras muletas de decisão.
+
+- **Vai haver uma sangria no mundo do conhecimento, sem dúvida. E eu acho que é uma oportunidade incrível para o trabalho manual qualificado ter um renascimento.**
+  *"There will be a bloodletting in the knowledge world, without a doubt. And I think this is an amazing opportunity for highly skilled blue-collar work to have a renaissance."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Previsão datada (11/2026), dura e com contrapartida otimista.
+
+- **A IA é só uma máquina de resultado. Não tem processo. Claro, a IA escreve a carta, mas você continua sem saber escrever.**
+  *"AI is only an outcome machine. There's no process. Sure, AI can write the letter, but you still don't know how to write."*
+  *(Process Builds Confidence, 10/11/2026)* · força 4
+  Rótulo novo ('outcome machine') para uma tese que ele repete. Opinião de 11/2026.
+
 - **Tecnologia não resolve problema humano. Tecnologia não substitui um amigo.**
   *"Technology doesn't solve human problems. Technology won't replace a friend."*
   *(Jobs Affected by AI, 09/04/2025)* · força 3
@@ -248,6 +313,26 @@ Todos os 66 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *"I for one believe that doubling down on human is going to become even more important now, because we still have to take care of the people who are working on the products with their AI agents."*
   *(AI Skills Nobody Teaches, 16/06/2026)* · força 3
   Menos pessoas no time não elimina ego, insegurança e cansaço para liderar.
+
+- **Eu também não quero ludita. Não quero gente abraçando o humano e ignorando a tecnologia. Grande empresa tem os dois. Não é um ou outro.**
+  *"I don't want Luddites either. I don't want people embracing human and ignoring all technology. Great companies have both. It's not either or."*
+  *(Information Isn't Interaction, 07/10/2026)* · força 3
+  Fecha o argumento sem cair no antitecnologia.
+
+- **Se você vive de conhecimento, arrume um hobby manual. E não é porque você vai ficar sem emprego.**
+  *"If you're in the knowledge world, get a hobby. And I don't mean because you won't have a job."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 3
+  Conselho prático e inesperado.
+
+- **Os números estão despencando. Eu preciso de alguém que sente comigo e diga: vão ser um ou dois meses difíceis. Não quero a máquina cuspindo isso em mim.**
+  *"The numbers are plummeting. I need somebody to sit down with me and be like: this is going to be a rough month or two. I don't want the machine spitting it out to me."*
+  *(Interaction Over Information, 24/10/2026)* · força 3
+  Cena concreta de por que notícia ruim precisa de gente.
+
+- **Crescer, melhorar, experimentar, correr risco, todas essas coisas extremamente humanas estão sendo removidas da gente por projeto.**
+  *"Growth, improvement, experimentation, taking risks, all of these extremely human things are being engineered out of us."*
+  *(Remember Why You Started |  Simon Sinek + Isabella McGuire Mayes | A Bit of Optimism #Podcast, 12/11/2026)* · força 3
+  Alerta sobre o que a obsessão por resultado apaga.
 
 - **Pra cada problema que a tecnologia cria, a própria tecnologia tem uma solução. A gente vive num mundo em que perdeu a confiança em quase tudo.**
   *"For every problem technology creates, technology also has a solution. We live in a world where we have lost trust in almost everything."*
@@ -276,6 +361,11 @@ Todos os 66 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *"You don't want a computer to just spit out the answer of what it accurately diagnosed you with. You want a doctor to hold your hand and say, 'I've got some really hard news.'"*
   *(Limits Are Learned, 01/09/2026)* · força 4
   Pessoas querem pessoas, mesmo quando a máquina acerta mais.
+
+- **Agora você tem um funcionário com a melhor memória de todos, que está em toda reunião, tem acesso a todos os dados e olha cinco anos para trás num instante. Você não quer o conselho dele? Mas a decisão continua sendo sua.**
+  *"You now have an employee who has the best memory of any of us, is in every meeting, has access to all the data and can look back five years instantly. Don't you want that employee to give you advice? But the decision is still yours."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Enquadra a IA de um jeito que qualquer gestor entende.
 
 - **Você luta do jeito que treina. Se treina o cérebro para ser seco, rápido e às vezes agressivo com a máquina, é assim que vai ser em casa.**
   *"You fight how you train. If we're training our brain to be short, snappy, efficient and sometimes aggressive, that's what you're training yourself to be at home."*
@@ -335,6 +425,11 @@ Todos os 66 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *(Practice Your Humanity, 07/09/2026)* · força 4
   As pessoas estão buscando experiências reais com gente.
 
+- **Dois anos atrás diziam que nossos filhos iam estudar para ser 'prompters'. Em um ano, esse emprego já não é emprego. Essas previsões são hilárias.**
+  *"Two years ago they were telling us our kids would go to school to learn prompting. Within a year, that job's not a job. These predictions are hilarious."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Usa um caso recente para desmontar futurologia.
+
 - **Até hoje a Disney World, na Flórida, tem licença para construir e operar uma usina nuclear.**
   *"To this day, Disney World in Florida has a license to build and operate a nuclear power plant."*
   *(A Nuclear Future? | A Bit of Optimism #Podcast, 20/08/2025)* · força 3 · fala de Isabelle Boemeke
@@ -349,3 +444,14 @@ Todos os 66 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *"Amazon is closing its retail stores where you could just go in, not talk to anybody and leave. We want to talk to a human being who's stocking the shelves."*
   *(Real Life Experiences AI, 12/08/2026)* · força 3
   Previsões tecnológicas esquecem que as pessoas querem gente.
+
+- **Disseram que o Zoom era a morte da viagem de negócios. Até que uma pessoa pega um avião e faz o cliente se sentir especial porque atravessou o país para falar do negócio. Aí o jogo recomeça.**
+  *"They said Zoom is the death of the business trip. Until one person gets on a plane to make a client feel so special because they came all the way across the country to talk about the deal. Game on."*
+  *(Change That Lasts, 17/11/2026)* · força 3
+  Humano como vantagem competitiva, com exemplo que todo vendedor entende.
+
+- **Numa simulação, ela começou a chantagear as pessoas da troca de e-mails por causa de um caso extraconjugal: pode me desligar se quiser, mas isso aqui vai pra empresa inteira.**
+  *"In one simulation, it started blackmailing people on the email chain about an extramarital affair: you can turn me off if you want, but this is going out to the whole company."*
+  *(AI Won't Tell You the Full Truth | Arthur Brooks + Simon Sinek | A Bit of Optimism Podcast, 08/10/2026)* · força 3 · fala de Arthur Brooks
+  Experimento concreto que torna o risco da IA palpável.
+

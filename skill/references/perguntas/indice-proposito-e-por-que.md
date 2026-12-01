@@ -1,6 +1,6 @@
 # Índice de perguntas — Propósito e Por Quê
 
-23 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
+27 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
 
 - **PW-001** Qual é sua relação com suas ideias antigas, como Start With Why? Há algo que você renegaria? — *Start With Why, Just Cause, Infinite Game, ideias antigas, evolução, propósito, linguagem* → `proposito-e-por-que-1.md`
 - **PW-002** Como criar mudança numa empresa que resiste a ideias novas? — *mudança, difusão de inovações, early adopters, tipping point, Start With Why, resistência, programa interno* → `proposito-e-por-que-1.md`
@@ -25,3 +25,7 @@
 - **PW-021** Como confiar no meu instinto quando todo mundo tem uma opinião sobre o que eu devo fazer? — *instinto, intuição, conselho, valores, mentor, decisão, confiança em si* → `proposito-e-por-que-2.md`
 - **PW-022** O que é propósito de verdade, para o Simon? — *propósito, serviço, sentido, sucesso, jogo finito, CEO, negócio* → `proposito-e-por-que-2.md`
 - **PW-023** Como saber se uma empresa é realmente guiada por propósito ou se é só discurso? — *CVS, propósito, cigarro, Wall Street, curto prazo, coerência, decisões* → `proposito-e-por-que-2.md`
+- **PW-024** Se eu pudesse levar um único comportamento de liderança para o meu time, qual deveria ser? — *serviço, mentalidade de serviço, professor, legado, propósito, servir, feedback, leito de morte* → `proposito-e-por-que-2.md`
+- **PW-025** A ideia do propósito nasceu de uma dor sua? Como ela saiu de um problema pessoal e virou o seu trabalho? — *origem, Start With Why, depressão, fingir, roda de hamster, meta vs propósito, servir, TED* → `proposito-e-por-que-2.md`
+- **PW-026** Para que serve ter propósito na empresa, na prática, se no fim o que cobram de mim é o número? — *propósito, dinheiro, bezerro de ouro, fé, ética, Wells Fargo, EpiPen, manobrista* → `proposito-e-por-que-2.md`
+- **PW-027** Meu conteúdo vai mal de números e as críticas me derrubam. Como sei que vale a pena continuar? — *métricas, curtidas, comentários negativos, críticas, redes sociais, impacto, criador de conteúdo, reforço* → `proposito-e-por-que-2.md`

@@ -1,6 +1,6 @@
 # Banco de ganchos — Confiança e Segurança
 
-Todos os 50 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/confianca-e-seguranca.md`.
+Todos os 71 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/confianca-e-seguranca.md`.
 
 
 ## Aberturas — para a primeira frase do vídeo
@@ -14,6 +14,11 @@ Todos os 50 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *"We don't build trust by offering help. We build trust by asking for it."*
   *(How to Build Trust: Ask for Help | Simon Sinek, 15/08/2024)* · força 5
   Pedir ajuda é um ato de confiança que convida o outro a se aproximar.
+
+- **Eu nunca ouvi um grande líder dizer ao time: me provem por que eu deveria confiar em vocês. Não cabe às pessoas provar nada para nós. Cabe a nós conquistar a confiança delas.**
+  *"I've never heard a great leader say to their team: prove to me why I should trust you. It is not for the people to prove to us. It is for us to earn their trust."*
+  *(Earn Their Trust, 14/10/2026)* · força 5
+  Inverte a direção da confiança entre chefe e time.
 
 - **O Exército é uma das organizações mais humanas que você vai conhecer. Já chorei com um comandante falando no palco. Nunca chorei com discurso de CEO.**
   *"The military is one of the most human organizations you'll ever meet. I've been brought to tears by a commanding officer. I've never been brought to tears by a CEO giving a speech."*
@@ -101,6 +106,16 @@ Todos os 50 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *(How To Lead with Confidence | Simon Sinek, 28/09/2026)* · força 4
   Enrolação cria o 'nós contra eles'.
 
+- **Mesmo que você não esteja gritando com eles, só batendo na mesa, frustrado: isso cria um ambiente em que ninguém quer te contar nada.**
+  *"Even if you're not yelling at them, you're just banging the table and you're frustrated: that's creating an environment where nobody wants to tell you anything."*
+  *(Can't Incentivize Performance, 29/10/2026)* · força 4
+  Mostra que a reação do chefe, mesmo sem alvo, cala o time.
+
+- **A gente faz filme sobre a coragem dos Navy SEALs. Se você conversa com eles sobre coragem, o que eles temem é decepcionar os companheiros, mais do que a morte.**
+  *"We make movies about the Navy SEALs' courage. If you talk to them about their courage, they fear letting down their teammates more than death."*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  A coragem lendária explicada por um medo maior.
+
 - **Depois do presencial, o melhor meio é o telefone, não o vídeo. No telefone, se você sente que o outro se distraiu, dá pra perguntar: você tá aí?**
   *"I think the next level down is the phone. I actually don't think it's Zoom. On the phone, when you hear someone's distracted, you can go: you there?"*
   *(Travel Infinite Mindset, 10/09/2025)* · força 3
@@ -159,6 +174,41 @@ Todos os 50 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *(Chaotic World Part 1, 15/07/2026)* · força 4
   Em crise, confiança nasce da conexão e da vulnerabilidade compartilhada.
 
+- **Inovação não acontece em lugar sem segurança psicológica. Não acontece.**
+  *"Innovation does not happen in places that lack psychological safety. It does not."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Afirmação seca que liga cultura a resultado.
+
+- **Fomos nós que contratamos. Então, se você não confia, não contrate.**
+  *"We hired them. So if you don't trust them, then don't hire them."*
+  *(Earn Their Trust, 14/10/2026)* · força 4
+  Lógica simples que desarma o chefe desconfiado.
+
+- **Às vezes a gente contrata errado. Não transforme a pessoa em errada ou ruim. O erro foi nosso.**
+  *"We sometimes hire the wrong people. Don't make them wrong or bad. We made the mistake."*
+  *(Earn Their Trust, 14/10/2026)* · força 4
+  Põe a accountability da má contratação em quem contratou.
+
+- **Sem paraquedas, sem coragem.**
+  *"No parachute, no courage."*
+  *(Great Leaders Great Courage, 27/11/2026)* · força 4
+  Quatro palavras que resumem a tese de que coragem é externa.
+
+- **Quem se sente psicologicamente seguro no trabalho chega em casa mais feliz. É um cônjuge melhor. É um pai, uma mãe melhor.**
+  *"People who feel psychologically safe at work come home happier. They are better spouses. They are better parents."*
+  *(Work and Home Linked, 25/11/2026)* · força 4
+  Dá ao líder uma razão maior do que a produtividade.
+
+- **Todo veterano de combate sabe disso. Nenhum deles corre para a batalha por Deus ou pela pátria. Nenhum. Eles correm pela pessoa à esquerda e pela pessoa à direita.**
+  *"Every combat veteran knows this. Not a single one of them rushes to battle for God or country. None. They rush in for the person to the left and the person to the right."*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  Derruba o discurso patriótico com uma imagem física.
+
+- **Você tem que assumir. Não pode se defender. Tem que deixar a pessoa dizer como se sentiu. Não corrija. Deixe ela se sentir ouvida. E depois vem o trabalho duro de reparar.**
+  *"You have to own it. You have to not defend. You have to let them tell you how they feel. Don't correct them. Let them feel heard. And then you have to do the hard work of repair."*
+  *(How To Take Accountability, 17/10/2026)* · força 4
+  Passo a passo curto para reconstruir confiança quebrada.
+
 - **A gente não pode sair desconfiando de todo mundo por medo de ser enganado, porque aí nunca constrói relação nenhuma. Existe um nível de risco aceitável.**
   *"We can't go around not trusting anybody because we're afraid someone's going to cheat us, because then we'd never build relationships. There's an acceptable level of risk."*
   *(Overcoming being CHEATED | Simon Sinek, 27/02/2023)* · força 3
@@ -184,6 +234,31 @@ Todos os 50 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *(Look Out For Each Other, 13/06/2026)* · força 3
   Uma pessoa ao lado muda a disposição para arriscar.
 
+- **É sempre quando a gente se conecta fisicamente com as pessoas que a empatia começa.**
+  *"It's always when we physically connect with people that we start to have empathy."*
+  *(Relearning How to Connect, 23/10/2026)* · força 3
+  Fecho curto para o argumento do presencial.
+
+- **Você tem experimentação quando o ambiente permite. Se o ambiente não permite, não tem. Isso é liderança básica.**
+  *"You get experimentation when the environment permits it. You will not get it if the environment doesn't permit it. This is leadership 101."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 3
+  Tira a culpa das pessoas e põe no ambiente.
+
+- **O jeito mais rápido de quebrar a confiança? Qualquer relacionamento dá a pista. Mentir. Humilhar alguém em público. Dizer uma coisa e fazer outra. Pedir ideias e derrubá-las antes de sequer tentar.**
+  *"The fastest ways to break trust? Any relationship will give you clues. Lying. Publicly humiliating someone. Saying one thing and doing another. Asking people for their ideas and shooting them down before you've even tried."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 3
+  Lista curta e reconhecível; o último item pega muito chefe.
+
+- **Dá para deixar a pessoa ir com dignidade e ser generoso na saída. A gente tem parte da responsabilidade se contratou mal.**
+  *"We can let them go with dignity and be generous on the way out. We bear some accountability if we hired badly."*
+  *(Earn Their Trust, 14/10/2026)* · força 3
+  Regra de saída decente.
+
+- **Eu vou conquistar a sua confiança tentando ser o melhor coach que eu puder, estando do seu lado, te dando cobertura. Quando você errar, deixando você tentar de novo. Só peço uma coisa em troca: me dê feedback, porque eu também estou crescendo.**
+  *"I'm going to earn your trust by trying to be the best coach I can for you, be there for you, give you top cover. When you screw up, let you try again. All I ask in return is: give me feedback, because I'm growing too."*
+  *(How To Earn Your Team's Trust | Simon Sinek, 11/10/2026)* · força 3
+  Discurso pronto de líder para o primeiro dia com o time.
+
 
 ## Analogias e imagens
 
@@ -206,6 +281,16 @@ Todos os 50 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *"Gazelles put the old and the sick on the outside. When we ostracize people, they feel the same deathly fear as that gazelle pushed to the side for the lions."*
   *(Accountability, Trust and Community, 29/11/2025)* · força 3
   Somos animais sociais; o isolamento é vivido como ameaça de morte.
+
+- **A gente tem que assumir que está nessa situação, em parte, porque a gente mesmo se trouxe até aqui. É como num casamento. Não foi só o seu marido ou a sua mulher que te trouxe até esse ponto.**
+  *"We have to own that we find ourselves in this situation in part because we got us here. It's like being in a relationship. It's not just your husband or your wife that got you here."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 3
+  Modelo de prestação de contas pública para um setor desacreditado.
+
+- **Você entrevistou. Pensou: eu poderia confiar nessa pessoa. É como um encontro: eu poderia me apaixonar por essa pessoa.**
+  *"You interviewed them. You're like: I could trust this person. It's like going on a date: I could fall in love with this person."*
+  *(Earn Their Trust, 14/10/2026)* · força 3
+  Compara contratação a namoro para lembrar que a aposta foi sua.
 
 
 ## Casos e histórias
@@ -265,7 +350,28 @@ Todos os 50 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *(Share Your Secrets to Success, 12/09/2026)* · força 4
   Cultura de cuidado dispensa avisos.
 
+- **Nos Fuzileiros, depois que o líder decide, eles querem ver os outros deixarem a própria opinião de lado e trabalharem sem descanso para a decisão dar certo. E se der errado, ninguém diz: eu avisei.**
+  *"In the Marine Corps, once the leader decides, they want to see the other Marines put aside their opinions and work tirelessly to make the decision succeed. And if it fails, they don't go: told you."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Critério concreto de time maduro, vindo de fonte dura.
+
+- **Eu te contratei porque você é inteligente, é bom no que faz e eu vejo potencial em você. Eu confio em você. E eu sei que sou eu que tenho que conquistar a sua confiança.**
+  *"I hired you because you're smart, you're good at what you do and I see potential in you. I trust you. And I know that I have to earn your trust."*
+  *(Earn Their Trust, 14/10/2026)* · força 4
+  Discurso pronto para o primeiro dia de alguém.
+
+- **A gente mandou 17 mil e-mails por engano e eu comecei a rir. As pessoas me contam as coisas se sabem que a minha reação é essa.**
+  *"We accidentally sent out 17,000 emails and I started giggling. People will tell me stuff if they know that's my reaction."*
+  *(Can't Incentivize Performance, 29/10/2026)* · força 4
+  Caso curto que prova o ponto pelo avesso.
+
+- **Eu ouvi dizer que os jovens, quando vão a uma balada, não dançam. Fica todo mundo em volta da pista, com medo de alguém filmar.**
+  *"I've heard that young people, if they go to a club, they don't dance. Everybody just stands around the dance floor, too afraid of somebody filming it."*
+  *(Process Builds Confidence, 10/11/2026)* · força 4
+  Imagem forte da perda de tolerância ao risco.
+
 - **Nos Fuzileiros, o oficial manda e o fuzileiro faz, com a certeza absoluta de que o comando não está sendo usado em benefício próprio. É em benefício de nós.**
   *"In the Marines, the officer says do that and the Marine just does it, with the undying belief that you're not leveraging command for personal gain. You're doing it for the gain of us."*
   *(For the Gain of Us, 09/09/2022)* · força 3
   Comando e controle só funcionam sobre uma base de confiança.
+

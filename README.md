@@ -28,7 +28,7 @@ Medido em 05/10/2026:
 | Shorts | 416 | menos de 1 min |
 | Lives | 14 | book clubs e lives antigas |
 
-**Aba Vídeos, de 2025 em diante:** 193 vídeos, ~78 horas, de 02/01/2025 a 02/10/2026. São cerca de 80 episódios longos (podcast com convidado, séries como *Doing Business in a Chaotic World* e *Feelings at Work*, palestras com perguntas da plateia) e uns 110 clipes curtos em que o Simon fala sozinho.
+**Aba Vídeos, de 2025 em diante:** 214 vídeos, ~84 horas, de 02/01/2025 a 27/11/2026. São cerca de 80 episódios longos (podcast com convidado, séries como *Doing Business in a Chaotic World* e *Feelings at Work*, palestras com perguntas da plateia) e uns 110 clipes curtos em que o Simon fala sozinho.
 
 **Atenção à autoria.** Nos episódios longos, boa parte da fala é do convidado. O skill marca sempre quem disse o quê, e nada de convidado é atribuído ao Simon.
 
@@ -45,7 +45,7 @@ Medido em 05/10/2026:
 | `transcricoes/raw/` | Legendas dos vídeos (fora do git), o conversor e `episodios.txt`. |
 | `transcricoes/raw-shorts/` | Legendas dos shorts (fora do git) e `shorts.txt`. |
 | `skill/` | O skill destilado: referências temáticas, ganchos e fichas de pergunta e resposta. |
-| `ganchos/` | Banco completo de 1.471 ganchos (871 dos vídeos, 600 dos Shorts) por tema, com versão em português, fala original, fonte e força. |
+| `ganchos/` | Banco completo de 1.803 ganchos (1.145 dos vídeos, 658 dos Shorts) por tema, com versão em português, fala original, fonte e força. |
 | `perguntas/fichas.jsonl` | As fichas de pergunta e resposta, uma por linha, para uso por script. |
 | `atualizar-acervo.sh` | **Uso normal.** Baixa os vídeos novos desde a última transcrição. |
 | `baixar-shorts.sh` | Baixa os shorts novos (ou todos). Roda em rodadas, resistente a bloqueio. |

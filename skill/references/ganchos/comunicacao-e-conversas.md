@@ -1,6 +1,6 @@
 # Ganchos — Comunicação e Conversas
 
-Os 12 mais fortes do tema, de 155 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/comunicacao-e-conversas.md` na raiz do repositório.
+Os 15 mais fortes do tema, de 189 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/comunicacao-e-conversas.md` na raiz do repositório.
 
 **Crédito:** ao usar, cite o Simon Sinek (ou o convidado indicado). As adaptações em português não acrescentam ideia ao original.
 
@@ -38,6 +38,11 @@ Os 12 mais fortes do tema, de 155 garimpados nos vídeos do Simon. Cada um traz 
   *(The Problem with Vulnerable | A Bit of Optimism #Podcast, 23/09/2025)*
   'Vulnerável' virou sinônimo de fraqueza; 'disponível' é coragem.
 
+- **Se você quer se comunicar melhor, precisa aprender a habilidade de decepcionar as pessoas.**
+  *"If you want to become a better communicator, you have to learn the skill of disappointing people."*
+  *(Stop Winning Arguments, 24/11/2026)* · fala de Jefferson Fisher
+  Inverte a ideia de que comunicar bem é agradar.
+
 
 ## Frases de veredito
 
@@ -55,6 +60,11 @@ Os 12 mais fortes do tema, de 155 garimpados nos vídeos do Simon. Cada um traz 
   *"If we think politics are higher than human connection, we have it backwards."*
   *(Serious Disagreements With Friends, 21/02/2025)*
   Relações valem mais que opiniões.
+
+- **Ganhar a discussão é, na verdade, ganhar desprezo. Você ganhou ressentimento. Ganhou aquele silêncio constrangedor da próxima vez que vocês se encontrarem.**
+  *"Winning the argument is really you just won contempt. You won resentment. You won awkward silence the next time you see each other."*
+  *(Stop Winning Arguments, 24/11/2026)* · fala de Jefferson Fisher
+  Lista concreta do prêmio de quem vence; a cena do silêncio é reconhecível.
 
 
 ## Analogias e imagens
@@ -81,3 +91,9 @@ Os 12 mais fortes do tema, de 155 garimpados nos vídeos do Simon. Cada um traz 
   *"At the end of the presentation, the Air Force turns around and says: spears, spears. They ask you to throw spears."*
   *(Most Brutal Feedback, 30/01/2025)*
   Quem quer crescer pede feedback duro.
+
+- **Ele falou: eu acho que você é ingênuo. Acho que nenhuma das suas ideias funciona no mundo real. Eu olhei pra ele e disse: então não use. Próxima pergunta.**
+  *"He goes: I think you're naive. I don't think any of your ideas are going to work in the real world. And I looked at him and said: so don't use them. Next question."*
+  *(Stop Winning Arguments, 24/11/2026)*
+  Resposta desarmada a um ataque público; abre um vídeo sozinha.
+

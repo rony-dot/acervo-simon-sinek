@@ -1,6 +1,6 @@
 # Índice de perguntas — Negócios e Capitalismo
 
-14 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
+15 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
 
 - **NC-001** Devo aceitar todo cliente que aparece, mesmo quando não combino com ele? — *clientes, valores, indicação, honestidade, medo, longo prazo, negócios* → `negocios-e-capitalismo-1.md`
 - **NC-002** Como saber para qual ONG doar, se todas dizem as coisas certas e convidam para o baile de gala? — *ONG, filantropia, doação, impacto, transparência, métricas, caridade* → `negocios-e-capitalismo-1.md`
@@ -16,3 +16,4 @@
 - **NC-012** Como equilibrar a pressão por resultados de curto prazo com o longo prazo? — *lucro, curto prazo, Boeing, propósito, cliente primeiro, dinheiro combustível, acionista* → `negocios-e-capitalismo-1.md`
 - **NC-013** Como Simon conheceu Bob Chapman e a Barry-Wehmiller? — *Bob Chapman, Barry-Wehmiller, Leaders Eat Last, cultura, segurança, manufatura, egoísta* → `negocios-e-capitalismo-1.md`
 - **NC-014** Devo levantar investimento para minha startup? — *investimento, venture capital, hipercrescimento, controle, exit, fundador, curto prazo* → `negocios-e-capitalismo-1.md`
+- **NC-015** Meu setor inteiro perdeu a confiança do público. Se eu assumisse o comando, por onde começaria? — *credibilidade, confiança, jornalismo, incentivo, prestação de contas, mídia, audiência, preço fixo* → `negocios-e-capitalismo-1.md`

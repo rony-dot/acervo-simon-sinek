@@ -1,6 +1,6 @@
 # Ganchos — Emoções e Saúde Mental
 
-Os 12 mais fortes do tema, de 153 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/emocoes-e-saude-mental.md` na raiz do repositório.
+Os 14 mais fortes do tema, de 179 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/emocoes-e-saude-mental.md` na raiz do repositório.
 
 **Crédito:** ao usar, cite o Simon Sinek (ou o convidado indicado). As adaptações em português não acrescentam ideia ao original.
 
@@ -16,6 +16,11 @@ Os 12 mais fortes do tema, de 153 garimpados nos vídeos do Simon. Cada um traz 
   *"When was the last time you got angry? Then I'll show you what your values are."*
   *(What Are Your Values? | Brené Brown and Adam Grant are BACK on A Bit of Optimism #Podcast, 28/06/2024)* · fala de Adam Grant
   A raiva aparece quando nossos valores são ameaçados.
+
+- **Autoconfiança vem de vencer? Parece que sim. A gente se sente ótimo, se sente forte, por mais ou menos um dia. Uma semana, no máximo.**
+  *"Does self-confidence come from winning? It certainly appears that way. We feel great, we feel strong, for about a day. A week at most."*
+  *(Process Builds Confidence, 10/11/2026)*
+  Pergunta que todo mundo responde 'sim' e que ele derruba na frase seguinte.
 
 
 ## Contraintuitivos
@@ -78,3 +83,9 @@ Os 12 mais fortes do tema, de 153 garimpados nos vídeos do Simon. Cada um traz 
   *"One voice, it was the commanding general, the four-star at the back of the room, he said, go on. As if to say, go on, we are with you, you are safe."*
   *(When Kindness Means Go On, 24/12/2025)*
   Às vezes ser gentil é dizer 'siga', não 'leve o tempo que precisar'.
+
+- **Uma bailarina de 12 anos, estrela do Instagram, perdeu uma competição e pediu chorando para a mãe: por favor, não posta isso, eu não quero que meus seguidores saibam que eu falhei.**
+  *"A 12-year-old Instagram star ballerina didn't win a competition, and she said, crying, to her mother: please don't post this, I don't want my followers to know that I failed."*
+  *(Process Builds Confidence, 10/11/2026)* · fala de Isabella McGuire Mayes
+  Cena concreta e incômoda que mostra o custo de viver de resultado.
+

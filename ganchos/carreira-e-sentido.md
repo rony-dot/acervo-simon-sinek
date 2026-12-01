@@ -1,6 +1,6 @@
 # Banco de ganchos — Carreira e Sentido
 
-Todos os 149 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/carreira-e-sentido.md`.
+Todos os 178 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/carreira-e-sentido.md`.
 
 
 ## Aberturas — para a primeira frase do vídeo
@@ -122,6 +122,11 @@ Todos os 149 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"Are you investing too much of your time into things that are too easy to measure?"*
   *(What If We Measured Success Differently? | A Bit of Optimism #Podcast, 26/03/2026)* · força 4
   O que é difícil de medir costuma importar mais.
+
+- **Muita gente desiste antes mesmo de começar. Você pelo menos tentou? Como é que a gente vai saber até onde consegue ir se nem começa o processo?**
+  *"A lot of people give up before they've even started. Have you even tried? How do we know how far we can go if we don't even start the process?"*
+  *(Process Builds Confidence, 10/11/2026)* · força 3 · fala de Isabella McGuire Mayes
+  Pergunta que desarma o 'para você é fácil'.
 
 
 ## Contraintuitivos
@@ -261,6 +266,41 @@ Todos os 149 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Trust Yourself, 25/08/2026)* · força 4
   Um antídoto prático para a síndrome do impostor.
 
+- **Ser inautêntico é tentar dizer e fazer o que vai fazer os outros gostarem de mim. Não sobra espaço para crescer, porque a gente está ocupado demais com o que os outros estão pensando.**
+  *"Being inauthentic means I'm trying to say and do the things that will make other people like me. There's literally no space for growth because we're so preoccupied with what other people are thinking."*
+  *(Hard to Be Yourself, 18/11/2026)* · força 4
+  Liga agradar os outros a parar de crescer, o que pouca gente percebe.
+
+- **O mentor não tem nenhum poder de ajudar a sua carreira. Ele não consegue dar uma palavrinha por você naquela promoção. Isso é um champion, um padrinho. Mentor é outro bicho.**
+  *"A mentor has no ability to help your career. They can't put in a good word for you for that promotion. That's a champion. Mentors are completely different animals."*
+  *(Finding a Good Mentor, 30/10/2026)* · força 4
+  Separa dois papéis que quase todo mundo confunde.
+
+- **Algumas das pessoas mais bem-sucedidas que eu conheci estão entre as mais infelizes que eu já conheci. E não é por causa da riqueza. É a falta de propósito de tudo aquilo.**
+  *"Some of the most successful people I've met are some of the unhappiest people I've ever met. And I think it's not because of their wealth. It's the purposelessness of it all."*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  Tira a culpa do dinheiro e põe na falta de sentido.
+
+- **Se não é a sua identidade, com certeza é um ativo. Você tem fama, em vez de você é famoso.**
+  *"If it's not your identity, it's certainly an asset. You have fame versus you are famous."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4
+  Troca de verbo que separa posse de identidade.
+
+- **O sucesso é um jogo mais difícil que o fracasso.**
+  *"Success is a harder game than failure."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4
+  Contraria o senso comum em seis palavras.
+
+- **O estresse não era fracassar. O estresse era dar certo.**
+  *"The stress wasn't failing. The stress was succeeding."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4
+  Reconta a origem do Golden Circle por um ângulo novo.
+
+- **O foco vira ser melhor do que o outro. E isso não cria um artista lendário. Você vai resistir ao tempo se esse for o seu foco?**
+  *"The focus becomes on being better than somebody else. And that doesn't create a legendary artist. Are you going to stand the test of time if that's your focus?"*
+  *(Remember Why You Started |  Simon Sinek + Isabella McGuire Mayes | A Bit of Optimism #Podcast, 12/11/2026)* · força 4 · fala de Isabella McGuire Mayes
+  Competir com o outro não gera grandeza; serve para qualquer carreira.
+
 - **Eu não acredito em fingir até conseguir. Acredito em prometer além e depois entregar de verdade. Forçar os seus limites e descobrir que você é capaz de mais.**
   *"I don't believe in fake it till you make it. I do believe in over-promising and then actually delivering. Push your boundaries and realize you're capable of more."*
   *(Fake it till you make it?, 03/03/2023)* · força 3
@@ -295,6 +335,21 @@ Todos os 149 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"You could go from TV to movies, but you would never go from movies to TV. If you did a TV series, you were admitting defeat."*
   *(The Power of "Screw-It" | A Bit of Optimism, 01/10/2026)* · força 3 · fala de Rob Lowe
   Quem quebra o estigma tira o peso para os outros.
+
+- **No esporte, o atleta mostra como é difícil. No balé, a gente treina tanto para parecer fácil que você não faz ideia de como é difícil.**
+  *"In sport, the athlete shows how difficult it is. In ballet, we train so hard to make it look so easy that you have no idea how difficult it is."*
+  *(Process Builds Confidence, 10/11/2026)* · força 3 · fala de Isabella McGuire Mayes
+  Contraste que revela o trabalho invisível por trás do que parece leve.
+
+- **No sucesso, eu começo a questionar a mim mesmo. No fracasso, eu questiono o problema.**
+  *"I start to question myself when it comes to success. In failure, I'm questioning the problem."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 3 · fala de Jefferson Fisher
+  Distinção precisa de onde vai a dúvida em cada caso.
+
+- **Não é zero de medo, porque você pode fracassar, e é esse o ponto. Se não tem risco nenhum, vai ser chato. Você vai ser chato.**
+  *"It's not 0% fear, because you might fail, but that's the point. If there's no risk associated with it, it's going to be boring. You're going to be boring."*
+  *(How To Make the Best Decision | Arthur Brooks and Simon Sinek | A Bit of Optimism, 06/10/2026)* · força 3 · fala de Arthur Brooks
+  Vira o medo em sinal de que a escolha vale a pena.
 
 
 ## Frases de veredito
@@ -499,6 +554,16 @@ Todos os 149 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(The Power of "Screw-It" | A Bit of Optimism, 01/10/2026)* · força 4 · fala de Rob Lowe
   Não ligar para o estigma abre caminhos que outros evitam.
 
+- **Uma pessoa só vai ter tempo para você se ela se importar com você pessoalmente.**
+  *"Someone will only have time for you if they care about you personally."*
+  *(Finding a Good Mentor, 30/10/2026)* · força 4
+  Explica por que mentoria não se pede a um estranho.
+
+- **No instante em que você sente que merece, é exatamente o momento em que você não merece.**
+  *"As soon as you feel like you deserve it is the very moment you don't."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4 · fala de Jefferson Fisher
+  Aforismo curto sobre fama e merecimento.
+
 - **As coisas em que eu tenho disciplina são aquelas em que o porquê e o prazer da jornada estão presentes, e o atrito é baixo.**
   *"The things I'm disciplined on are when the why and the enjoyment of the pursuit are there, and the friction is low."*
   *(Steven Bartlett's Formula for High Discipline, 31/08/2023)* · força 3 · fala de Steven Bartlett
@@ -558,6 +623,46 @@ Todos os 149 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"Wherever you're leaving, when you come back it's going to be the exact same, and you won't have missed anything."*
   *(You're Competing With an Imaginary Life, 20/08/2026)* · força 3 · fala de Brendan Hunt
   Não se prenda tanto ao plano a ponto de não ver uma oportunidade.
+
+- **Nas mentorias que dão certo, o mentor não só sempre tem tempo para você. Um dos motivos de ele aparecer é que ele recebe tanto quanto dá.**
+  *"In successful mentor relationships, the mentor not only always has time for you. One of the reasons they show up is they are getting something as much as they're giving."*
+  *(Finding a Good Mentor, 30/10/2026)* · força 3
+  Tira a culpa de quem acha que só está tomando o tempo do outro.
+
+- **O seu mentor tem que ser alguém que gosta de você e se importa com você.**
+  *"You should have somebody who loves you and cares about you as your mentor."*
+  *(Finding a Good Mentor, 30/10/2026)* · força 3
+  Critério simples para escolher mentor.
+
+- **A gente se considera sortudo por ter aprendido essa lição no meio da vida, e não no fim.**
+  *"We count ourselves as lucky that we learned this lesson in the middle of our lives, not the end of our lives."*
+  *(Change That Lasts, 17/11/2026)* · força 3
+  Dá urgência sem sermão.
+
+- **Eu morro de medo de amarrar a minha identidade nisso, porque isso tem prazo de validade. Eu vou ser substituído pela próxima novidade.**
+  *"I'm deathly afraid of wrapping my identity up into that, because it has an expiration date. I'll get replaced by whatever the next thing is."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 3
+  Confissão pessoal sobre a própria fama.
+
+- **O fracasso faz você procurar os outros. Te deixa humilde. Te obriga a pedir ajuda.**
+  *"Failure makes you reach out. It humbles you. It forces you to ask for help."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 3
+  Explica por que o fracasso ensina o que o sucesso não ensina.
+
+- **Todo negócio que nasce precisa ter mais empolgação do que medo, porque a chance de dar errado é muito, muito alta. Você precisa de uma empolgação irracional pra passar por cima desse medo.**
+  *"Every entrepreneurial venture has to be more excitement than fear, because the chances of you failing are very, very high. You have to have the irrational excitement to get over that fear."*
+  *(How To Make the Best Decision | Arthur Brooks and Simon Sinek | A Bit of Optimism, 06/10/2026)* · força 3
+  Dá nome ao combustível do empreendedor: empolgação irracional.
+
+- **Os profissionais de verdade focam no processo.**
+  *"The real professionals focus on process."*
+  *(The Secret to Confidence That Lasts | A Bit of Optimism #Podcast, 15/11/2026)* · força 3 · fala de Isabella McGuire Mayes
+  Veredito curto de quem viveu o alto nível.
+
+- **A gente está colocando a moeda suprema, que é realização, propósito e alegria, abaixo daquilo que a gente acha que é a moeda suprema: sucesso, bens materiais e dinheiro.**
+  *"We're putting the ultimate currency of fulfillment, purpose and joy below what we're actually thinking the ultimate currency is: success, material items and money."*
+  *(What is the ultimate currency? | Simon Sinek + Jim Curtis | A Bit of Optimism, 19/11/2026)* · força 3 · fala de Jim Curtis
+  Imagem da 'moeda' para reordenar prioridades.
 
 
 ## Analogias e imagens
@@ -641,6 +746,11 @@ Todos os 149 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"You couldn't go up to a stranger on the street and say, will you be my friend? It's the same with a mentor relationship."*
   *(Don Yaeger Leadership, 21/04/2026)* · força 4
   Pedir mentoria no primeiro encontro cria uma relação transacional.
+
+- **O Gonzo é o meu animal espiritual. O Kermit era um sapo, a Miss Piggy era uma porca, o Rowlf era um cachorro, e o Gonzo eles definiam como esquisito.**
+  *"Gonzo is my spirit animal. Kermit was a frog, Miss Piggy was a pig, Rowlf was a dog, and the way they defined Gonzo was weirdo."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 3
+  Imagem pop para quem nunca se encaixou.
 
 
 ## Casos e histórias
@@ -745,6 +855,21 @@ Todos os 149 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(What Makes Someone Reliable?, 16/07/2026)* · força 4
   Excesso de sim gera falta de confiança.
 
+- **Eu quero contar as histórias que fazem bem. Quero provar que elas dão audiência. Vocês não podem me deixar fazer isso, então gostem de mim o bastante para me deixar ir.**
+  *"I want to tell the feel-good stories. I want to prove they can rate well. You can't let me do it, so love me enough to let me go."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4 · fala de David Begnaud
+  Jeito raro de pedir mudança ao chefe: com afeto e com saída.
+
+- **Nas matérias que eu fazia antes, eu batia na porta e as pessoas corriam ou ligavam para o advogado. Hoje eu entro na casa das pessoas e elas me recebem com um abraço.**
+  *"The stories I used to do, when I would knock on people's door, they would run or call their criminal defense attorney. I walk in people's houses now and they greet me with a hug."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4 · fala de David Begnaud
+  Antes e depois de uma mudança de carreira em duas imagens.
+
+- **Eu pus o braço no ombro dele e falei: que bom que você é meu mentor. E ele respondeu uma coisa que eu não esperava: e que bom que você é o meu.**
+  *"I put my arm around him and said, I'm really glad you're my mentor. And he said something I didn't expect: and I'm really glad you're mine."*
+  *(Finding a Good Mentor, 30/10/2026)* · força 4
+  Virada de uma linha que redefine mentoria como relação mútua.
+
 - **Quando você senta pra escrever, está entrando num espaço sagrado. Você faz uma prece pra deusa: estou aqui pra trabalhar pra você, me ajuda. E ela nunca me deixou na mão.**
   *"When you sit down to write, you're entering a sacred space. You say a prayer to the goddess: I'm here to work for you, help me. And she has never let me down."*
   *(Determination with Steven Pressfield, 06/06/2023)* · força 3 · fala de Steven Pressfield
@@ -760,7 +885,28 @@ Todos os 149 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Facing an Identity Crisis | A Bit of Optimism #Podcast, 29/04/2025)* · força 3 · fala de Cory Richards
   A crise de identidade de quem largou o que o definia.
 
+- **Eu já bati na porta de mais mães que perderam o filho baleado na escola do que consigo lembrar.**
+  *"I've knocked on more doors of mothers whose kids have had their heads blown off at school than I can remember."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 3 · fala de David Begnaud
+  Dá o peso do trabalho que ele largou; imagem dura, use com cuidado.
+
+- **Não é que esse trabalho pagasse melhor. Não pagava. Nem que desse status. Não dava. Eu só sabia que via o impacto que eu tinha na vida dos outros, e gostava muito disso.**
+  *"It's not that this work paid better, it did not. And it's not that this work had status. It did not. All I knew is that I would see the impact that I was having in the lives of others, and I really liked it."*
+  *(Change That Lasts, 17/11/2026)* · força 3
+  Origem do Start With Why contada sem glamour.
+
+- **Eu achava que tinha que dar o dinheiro pra caridade. Que essa era a regra. Até alguém me dizer: você sabe que pode ficar com o dinheiro, né?**
+  *"I thought you had to give the money to charity. That's the rule. And somebody said: you know you're allowed to keep the money."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 3
+  Humor e ingenuidade na origem da carreira de palestrante.
+
+- **Eles treinam a mesma variação seis meses por ano, então ficam ótimos naquela única coisa. Peça uma aula de balé normal e eu fico: por que você não consegue fazer um tendu?**
+  *"They train the same variation for six months of the year, so they look really good doing that one thing. Ask them to do a standard ballet class and I'll be like: why can't you do a tendu?"*
+  *(The Secret to Confidence That Lasts | A Bit of Optimism #Podcast, 15/11/2026)* · força 3 · fala de Isabella McGuire Mayes
+  Quem treina para o concurso não sabe o básico; vale para qualquer ofício.
+
 - **Eu tenho três poses de tapete vermelho: homem do povo, blue steel e icônico.**
   *"I've got three red carpet looks: man of the people, blue steel, and iconic."*
   *(Rob Lowe's Three Red Carpet Poses, 29/09/2026)* · força 2 · fala de Rob Lowe
   Entender a indústria como um jogo ajuda a durar.
+

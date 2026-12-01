@@ -1,6 +1,6 @@
 # Ganchos — Propósito e Por Quê
 
-Os 12 mais fortes do tema, de 86 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/proposito-e-por-que.md` na raiz do repositório.
+Os 13 mais fortes do tema, de 121 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/proposito-e-por-que.md` na raiz do repositório.
 
 **Crédito:** ao usar, cite o Simon Sinek (ou o convidado indicado). As adaptações em português não acrescentam ideia ao original.
 
@@ -81,3 +81,9 @@ Os 12 mais fortes do tema, de 86 garimpados nos vídeos do Simon. Cada um traz a
   *"Michael Phelps becomes the most medaled Olympian in history, immediately depression. Because they confuse purpose with a goal."*
   *(Climb Out of Pain Pt1, 22/04/2025)*
   Meta atingida não sustenta sentido.
+
+- **Foi a maior honra da minha vida: tendo acabado de aprender o que é servir de verdade, poder levar para casa alguém que entende de serviço mais do que eu jamais vou entender.**
+  *"It was the greatest honor of my life: having just learned what true service means, getting to bring home someone who understands service more than I ever will."*
+  *(Leaders Eat Last Journey, 11/11/2026)*
+  Clímax emocional da história do Afeganistão.
+

@@ -1,6 +1,6 @@
 # Perguntas e respostas — Cultura e Time (2/2)
 
-Fichas CT-017 a CT-029. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
+Fichas CT-017 a CT-031. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
 
 ---
 ## CT-017 — Por que algumas pessoas aceitam trabalhar com um chefe muito exigente e até disputam a vaga?
@@ -383,3 +383,63 @@ Fichas CT-017 a CT-029. Cada ficha traz a pergunta, as formas parecidas de pergu
 **Princípio.** Interromper avaliações de caráter com outras explicações possíveis protege as pessoas e a cultura.
 
 **Fonte.** *(Say the Hard Thing, 11/08/2026)* — `transcricoes/texto/20260811-how-to-say-the-hard-thing-and-keep-the-relationship.txt`
+
+---
+## CT-030 — Qual é o padrão que mais pesa para montar e manter um time de alto desempenho?
+
+**Também perguntam assim:**
+  - O que os times de alta performance têm em comum?
+  - Devo juntar meus melhores talentos no mesmo time?
+  - Bônus individual ajuda ou atrapalha o trabalho em equipe?
+  - Por que os Navy SEALs rendem tanto?
+
+**Quem perguntou.** Pergunta do entrevistador (não identificado; executivo da empresa anfitriã) no palco de uma conferência para cerca de 2.500 líderes de RH. Quem responde é o Simon. O entrevistador depois lembra a história da turma em que Simon dava aula.
+
+**A resposta, completa:**
+
+1. A resposta está na palavra: time. Simon acha graça que fala de times de alto desempenho e as pessoas tentam aplicar a indivíduos.
+2. A maioria dos incentivos é individual ('bata sua meta e ganhe o bônus'). Algumas das melhores empresas que ele viu desligam o bônus do desempenho individual: se a empresa bate os números, todos recebem, porque todos tiveram um papel; a meta de cada um não vale dinheiro. O resultado é trabalho em equipe.
+3. O exemplo extremo são os Navy SEALs. Não é coragem interior: eles têm mais medo de decepcionar os companheiros do que de morrer.
+4. O que os faz render é amor: ver o colega dar certo, fazer do outro o herói, dar o crédito, gratidão por trabalhar junto.
+5. A prova caseira: quando dava aula numa pós de comunicação de marketing, ele pôs todos os melhores alunos num grupo só no trabalho final. A turma reclamou que o jogo estava viciado, e em nenhum ano esse grupo ficou em primeiro.
+6. Motivo: os melhores estavam ali por si ('você vai estragar minha média'). Os medianos sabiam que não eram os mais brilhantes e tinham de contar uns com os outros.
+7. Conclusão: gente mediana com objetivo comum supera o time dos sonhos. (Ele cita o Dream Team olímpico como exemplo, dizendo que ficou em segundo; o fato é incerto e precisa ser conferido.)
+
+**Frases originais:**
+  - *"They fear letting down their teammates more than death."*
+  - *"It's the love of making somebody else the hero. It's the love of giving away the credit."*
+  - *"A team of middle performers with a common goal will always outperform a dream team."*
+
+**Princípio.** Alto desempenho é propriedade do time, não de indivíduos: nasce de objetivo comum, incentivo coletivo e amor entre colegas.
+
+**Fonte.** *(Leading Through Complexity Pt1, 04/11/2026)* — `transcricoes/texto/20261104-leading-through-complexity-part-1-simon-sinek.txt`
+
+---
+## CT-031 — Os mais jovens do meu time têm pavor de errar em público. Como criar um ambiente em que eles arrisquem?
+
+**Também perguntam assim:**
+  - Por que a nova geração arrisca tão pouco?
+  - Como tirar o medo de exposição do time?
+  - Competição interna e prêmios ajudam ou atrapalham o aprendizado?
+  - Como fazer as pessoas experimentarem sem medo de passar vergonha?
+
+**Quem perguntou.** Simon levanta a questão da tolerância ao risco da geração mais jovem; a solução prática (o 'ballet lab') é de Isabella McGuire Mayes.
+
+**A resposta, completa:**
+
+1. Simon compara: quando ele era jovem, tropeçar no refeitório rendia risada e humilhação, e em dois dias todos tinham esquecido. Hoje as câmeras saem do bolso e o tropeço fica registrado para sempre.
+2. Ele diz ter ouvido que jovens em festas não dançam, ficam em volta da pista com medo de serem filmados. A tolerância ao risco de experimentar caiu, foi trocada por medo, e isso contamina tudo, até o 'nem vou tentar'.
+3. [Isabella McGuire Mayes] No balé, até cursos de verão que deveriam ser diversão terminam com bolsa ou prêmio. Ela tira tudo isso dos intensivos dela, de propósito: nada em jogo.
+4. [Isabella] Ela chama o curso de 'ballet lab', laboratório: quer que experimentem, errem e tentem o que nunca tentaram. 'Pode cair na minha frente. Você não precisa me impressionar nem provar nada.'
+5. [Isabella] O resultado: saem mais confiantes e dizem que foi o melhor curso que fizeram, porque o foco era aprender e não vencer.
+6. [Isabella] O caso que mostra o problema: uma bailarina de 12 anos, estrela no Instagram, perdeu uma competição e pediu chorando que a mãe não postasse, para os seguidores não saberem que ela falhou.
+7. Simon amarra: ficamos tão obcecados com resultado e vitória que esquecemos processo e melhora; crescer, experimentar e arriscar estão sendo tirados de nós.
+
+**Frases originais:**
+  - *"Their risk tolerance for experimentation or just having fun has declined. It's been replaced by fear."*
+  - *"You can fall over in front of me. That's fine. You don't need to impress me."*
+  - *"The focus is on learning and not winning."*
+
+**Princípio.** Para as pessoas arriscarem, tire o que está em jogo: sem plateia para impressionar, o erro vira experimento.
+
+**Fonte.** *(Process Builds Confidence, 10/11/2026)* — `transcricoes/texto/20261110-what-confident-people-focus-on-instead-of-winning-ballerina.txt`

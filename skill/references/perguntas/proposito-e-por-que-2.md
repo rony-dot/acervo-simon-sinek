@@ -1,6 +1,6 @@
 # Perguntas e respostas — Propósito e Por Quê (2/2)
 
-Fichas PW-016 a PW-023. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
+Fichas PW-016 a PW-027. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
 
 ---
 ## PW-016 — O que o WHY de uma empresa realmente significa e como achá-lo?
@@ -232,3 +232,127 @@ Fichas PW-016 a PW-023. Cada ficha traz a pergunta, as formas parecidas de pergu
 **Princípio.** Propósito só é real quando orienta decisões caras; a dor de curto prazo se paga em lealdade e orgulho.
 
 **Fonte.** *(Short-Term Mistake CVS, 25/09/2026)* — `transcricoes/texto/20260925-the-short-term-mistake-that-made-long-term-impact.txt`
+
+---
+## PW-024 — Se eu pudesse levar um único comportamento de liderança para o meu time, qual deveria ser?
+
+**Também perguntam assim:**
+  - Qual é a mentalidade mais importante para quem lidera gente?
+  - O que significa ter uma mentalidade de serviço?
+  - Como quero ser lembrado pelas pessoas que liderei?
+  - O que faz uma vida valer a pena?
+
+**Quem perguntou.** Pergunta do entrevistador (não identificado; executivo da empresa anfitriã) no palco de uma conferência para cerca de 2.500 líderes de RH. Quem responde é o Simon. O entrevistador pede 'uma mentalidade ou comportamento'; Simon brinca que esperavam 'infinite mindset' e responde outra coisa.
+
+**A resposta, completa:**
+
+1. A resposta é serviço: tenha uma mentalidade de serviço. Você está ali para servir seres humanos que servem seres humanos.
+2. O argumento: no leito de morte, ninguém vai achar que a vida valeu pelo carro, pelo saldo ou pelo cargo no cartão; vai achar que valeu porque pôde servir quem serve os outros e porque os outros o valorizaram.
+3. Serviço não é necessariamente caridade. É aparecer todo dia para ajudar quem está à sua volta a subir.
+4. Ser servo não é fazer pelo outro. É cuidar, ajudar a crescer, mostrar os pontos cegos e dar feedback de um jeito que a pessoa consiga ouvir, não só para constar no relatório.
+5. É também ficar ao lado enquanto a pessoa tropeça, cai e pega o caminho mais torto; quando ela conseguir, será o maior presente para ela e para você.
+6. A 'prova': pense num professor ou treinador do ginásio ou do colégio que acreditou em você e viu o que os outros não viam. Diga o nome. É fácil. Agora diga o nome de todos os outros professores daquele ano. Não dá.
+7. Você é quem é por causa dessa pessoa. Ela talvez tenha esquecido você, e você nunca vai esquecê-la.
+8. A pergunta final: você não quer ser essa pessoa para todo mundo com quem trabalha?
+
+**Frases originais:**
+  - *"You're here to serve human beings who are serving human beings."*
+  - *"Become a servant to the people around you, which doesn't mean do it for them."*
+  - *"Don't you want to be that person to everyone you work with?"*
+
+**Princípio.** Liderar é servir quem serve: ser, para quem trabalha com você, o professor de quem ninguém esquece o nome.
+
+**Fonte.** *(Leading Through Complexity Pt2, 06/11/2026)* — `transcricoes/texto/20261106-leading-through-complexity-part-2-simon-sinek.txt`
+
+---
+## PW-025 — A ideia do propósito nasceu de uma dor sua? Como ela saiu de um problema pessoal e virou o seu trabalho?
+
+**Também perguntam assim:**
+  - De onde veio o Start With Why?
+  - Como o Simon descobriu o próprio porquê?
+  - Como saber se o que eu faço tem propósito ou só meta?
+  - Como uma solução pessoal vira um negócio?
+
+**Quem perguntou.** Jim Curtis, convidado, pergunta a Simon se a ideia de propósito nasceu da dor e quanto tempo depois veio a palestra do TED. Quem responde é Simon.
+
+**A resposta, completa:**
+
+1. Por fora, vivia o sonho americano: uma pequena agência de marketing, clientes maiores do que 'merecia', alguns funcionários. Por dentro, não queria mais ir trabalhar.
+2. Teve vergonha e não contou a ninguém; quem está num lugar escuro e não conta vê o lugar escurecer. Fingiu felicidade todo dia por uns três meses, e era bom em mentir, esconder e fingir.
+3. Uma amiga interrompeu: 'tem algo errado, não sei o quê'. Deu a ele porto seguro para dizer como se sentia. Saiu um peso, e a energia que ia para fingir foi para buscar solução.
+4. A solução: ele sabia o que fazia e como fazia, mas não por quê. Ficou viciado na pergunta. 'Sempre quis ser meu próprio chefe' é uma boa meta, não um propósito.
+5. Ele vê o mesmo nas empresas: por que vocês existem? Crescimento. Para quê? Valor ao acionista. Para quê? Dever fiduciário. Para quê? No fim é uma roda de hamster: dá para contar os passos sem sair do lugar, contar o dinheiro e não sentir nada.
+6. O why era só para ele e o salvou: deu propósito, paixão, energia e confiança. Fez o que todo mundo faz com um bom filme: contou aos amigos, que acharam os próprios whys e pediram que ele mostrasse a outros, em salas de estar.
+7. Preferiu esse trabalho ao da agência embora não pagasse melhor nem desse status: via o impacto na vida dos outros e 'it feels really good to serve'. Tudo foi orgânico; o TED veio três anos depois.
+8. Fecho: algumas das pessoas mais bem-sucedidas que conheceu são das mais infelizes, não pela riqueza, mas pela falta de propósito; ele se considera sortudo por ter aprendido isso no meio da vida.
+
+**Frases originais:**
+  - *"If you're in a dark place and you don't tell anybody, it gets darker."*
+  - *"You can count the steps but go nowhere. Count the money and feel nothing."*
+  - *"It feels really good to serve."*
+
+**Princípio.** O propósito de Simon não foi um projeto: foi a saída de uma crise pessoal, que ele passou adiante porque servir fazia bem.
+
+**Fonte.** *(Change That Lasts, 17/11/2026)* — `transcricoes/texto/20261117-the-secret-to-change-that-lasts-transformational-coach-jim-c.txt`
+
+---
+## PW-026 — Para que serve ter propósito na empresa, na prática, se no fim o que cobram de mim é o número?
+
+**Também perguntam assim:**
+  - Propósito é só discurso bonito?
+  - Como fazer o time recusar o que é errado mesmo sob pressão de meta?
+  - É errado querer ganhar dinheiro?
+  - Qual é o propósito de um negócio, se não é dar lucro?
+
+**Quem perguntou.** Jim Curtis, convidado, pergunta a Simon por que ele tem dificuldade com espiritualidade. Simon responde redefinindo fé e chega ao papel do propósito e do dinheiro; os comentários de Jim estão marcados.
+
+**A resposta, completa:**
+
+1. Simon diz que não é desdenhoso: acha espiritualidade boa e tem inveja de quem tem fé profunda. Mas redefine fé: um senso profundo de obrigação e serviço a uma crença, causa ou poder maior do que todos nós.
+2. Esse algo maior dá um código moral e ético: fazer o certo porque é o certo. Tanto faz se é Deus, uma causa ou o propósito da empresa, religioso ou secular.
+3. Daí a função prática do propósito no trabalho: ele fica acima de qualquer autoridade, dever fiduciário ou investidor. Sob pressão para abrir contas falsas e bater a meta (Wells Fargo) ou para subir milhares por cento o preço de um remédio essencial (EpiPen), as pessoas recusam, porque há uma autoridade mais alta que o chefe e o medo de perder o emprego pesa menos.
+4. Jim Curtis objeta: as pessoas recusam pouco. Simon: recusam pouco justamente porque não se sentem ligadas a uma causa maior. Jim acrescenta que a maioria tem um 'algo maior', só que é o dinheiro.
+5. Simon: dinheiro é um bezerro de ouro, um falso ídolo. Quem faz dele o propósito chega ao fim da vida sozinho e sem realização.
+6. A prova que ele dá: o manobrista de um centro de tratamento de câncer, de uma reportagem da CBS, que só abre a porta e leva o carro, diz 'I'm here to serve' e a quem pacientes atribuem parte da força para enfrentar a doença. Simon garante que ele tem mais alegria do que a maioria dos bilionários.
+7. O contrapeso: ninguém precisa virar monge. Dinheiro compra liberdade e opções, 'money is good'. Só não é o propósito; é o subproduto não planejado de fazer parte de algo maior.
+8. E o propósito de um negócio não é ganhar dinheiro, como diz o pessoal de finanças: é produzir produtos e serviços que tragam alegria, aliviem uma dor ou facilitem a vida. Quem faz isso pensando no cliente faz produto melhor, e o dinheiro vem.
+
+**Frases originais:**
+  - *"Money is a golden calf. It is a false idol."*
+  - *"Money is the unintended byproduct of being a part of something larger than yourself."*
+  - *"The purpose of our company is bigger than any authority, any fiduciary duty, any investor."*
+
+**Princípio.** Propósito é a autoridade acima do chefe: é o que permite dizer não ao número, e o dinheiro vem como subproduto de servir a ele.
+
+**Fonte.** *(Change That Lasts, 17/11/2026)* — `transcricoes/texto/20261117-the-secret-to-change-that-lasts-transformational-coach-jim-c.txt`
+
+---
+## PW-027 — Meu conteúdo vai mal de números e as críticas me derrubam. Como sei que vale a pena continuar?
+
+**Também perguntam assim:**
+  - Comentários negativos te afetam? Você lê avaliações?
+  - Como não depender de curtidas e visualizações?
+  - Ajudar uma pessoa só é suficiente?
+  - Como medir o impacto do meu trabalho?
+
+**Quem perguntou.** Simon pergunta a Jefferson Fisher se comentários negativos o afetam e se ele lê avaliações; mais adiante pede uma história da carreira que ele gostaria de repetir sempre. Os passos 1 a 5 são de Fisher (convidado); 6 a 8 são a conclusão de Simon no fim do episódio.
+
+**A resposta, completa:**
+
+1. [Jefferson Fisher] Ele se queimou cedo: antes de o livro sair, apareceram resenhas falsas de quem dizia ter recebido cópias antecipadas. Parou de olhar: 'por que estar de mau humor enquanto faço o macarrão dos meus filhos?'.
+2. Recebe poucos comentários ruins e atribui ao tipo de conteúdo: quem publica para causar confusão atrai gente assim.
+3. Tirou as redes do celular há um ano, depois de notar que fechava o Instagram e abria o mesmo aplicativo em seguida.
+4. A história que o reorientou: um vídeo sobre desacelerar foi mal, e ele passou um dia abatido, sentindo que tinha perdido a chance de ajudar alguém. No dia seguinte leu um comentário: era exatamente o que eu precisava ver neste momento.
+5. A conclusão dele: se ajudar uma pessoa hoje, basta; muita gente passa a vida querendo significar algo para uma única pessoa. As métricas não importam todas.
+6. [Simon] Ele sempre implicou com palestrante que, diante de 5 mil pessoas, diz 'se eu ajudar uma, meu trabalho está feito': nesse caso o padrão tem de ser maior que um, e ele ainda acha isso.
+7. Mas nas redes é diferente: para cada pessoa que levanta a mão e agradece, há dezenas, centenas ou milhares que sentiram o mesmo e não escreveram.
+8. O que ele leva: não se preocupe com números, cliques e curtidas; você só precisa de um pouco de reforço de que fez bem hoje, para fazer de novo amanhã.
+
+**Frases originais:**
+  - *"Why do I need to be in a bad mood when I'm making my kids mac and cheese?"*
+  - *"If I can just help one person today then that's enough."*
+  - *"All you need is a little reinforcement that you done good today. So go do good again tomorrow."*
+
+**Princípio.** Um retorno sincero é sinal de muitos que não escreveram; ele basta como reforço, a métrica não.
+
+**Fonte.** *(Stop Winning Arguments, 24/11/2026)* — `transcricoes/texto/20261124-the-mindset-shift-that-makes-hard-conversations-easier-commu.txt`

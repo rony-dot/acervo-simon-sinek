@@ -1,6 +1,6 @@
 # Ganchos — Confiança e Segurança
 
-Os 12 mais fortes do tema, de 50 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/confianca-e-seguranca.md` na raiz do repositório.
+Os 13 mais fortes do tema, de 71 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/confianca-e-seguranca.md` na raiz do repositório.
 
 **Crédito:** ao usar, cite o Simon Sinek (ou o convidado indicado). As adaptações em português não acrescentam ideia ao original.
 
@@ -16,6 +16,11 @@ Os 12 mais fortes do tema, de 50 garimpados nos vídeos do Simon. Cada um traz a
   *"We don't build trust by offering help. We build trust by asking for it."*
   *(How to Build Trust: Ask for Help | Simon Sinek, 15/08/2024)*
   Pedir ajuda é um ato de confiança que convida o outro a se aproximar.
+
+- **Eu nunca ouvi um grande líder dizer ao time: me provem por que eu deveria confiar em vocês. Não cabe às pessoas provar nada para nós. Cabe a nós conquistar a confiança delas.**
+  *"I've never heard a great leader say to their team: prove to me why I should trust you. It is not for the people to prove to us. It is for us to earn their trust."*
+  *(Earn Their Trust, 14/10/2026)*
+  Inverte a direção da confiança entre chefe e time.
 
 
 ## Contraintuitivos

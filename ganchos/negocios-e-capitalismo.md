@@ -1,6 +1,6 @@
 # Banco de ganchos — Negócios e Capitalismo
 
-Todos os 113 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/negocios-e-capitalismo.md`.
+Todos os 136 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/negocios-e-capitalismo.md`.
 
 
 ## Aberturas — para a primeira frase do vídeo
@@ -176,6 +176,31 @@ Todos os 113 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Choose Your Employees Over Your Shareholders, 03/10/2026)* · força 4
   O curto prazo virou o fim, em vez de meio.
 
+- **Muitas vezes elas dobram a aposta no modelo de negócio antigo. Não porque ele está certo. Porque é o que elas conhecem.**
+  *"Very often they double down on old business models, not because they're right, it's because they're familiar."*
+  *(Legacy Companies Problem, 09/10/2026)* · força 4
+  Troca 'certo' por 'familiar' e explica a teimosia de qualquer empresa antiga.
+
+- **Quando você inventa o canal de notícia 24 horas, não existem 24 horas de notícia.**
+  *"When you invent the concept of 24-hour news, there isn't 24 hours of news."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4
+  Uma constatação óbvia que ninguém diz e que explica o entretenimento disfarçado de notícia.
+
+- **Antes, empreender era inseguro e o emprego corporativo era seguro. Não é mais. Na verdade, é quase o contrário.**
+  *"It used to be that an entrepreneurial venture was unsafe and a corporate job was safe. No longer. In fact, it's almost the reverse."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Inversão que conversa direto com quem pensa em empreender.
+
+- **Eu cansei de gente de finanças me dizendo que o propósito de um negócio é ganhar dinheiro. Não. O propósito de um negócio é produzir produtos e serviços que nos tragam alegria, aliviem uma dor ou facilitem a nossa vida de algum jeito.**
+  *"I'm tired of people in finance telling me that the purpose of business is to make money. No. The purpose of business is to produce products and services that either bring us joy or alleviate pain or make our lives easier in some way."*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  Definição operacional de propósito de negócio em três verbos.
+
+- **A maioria dos problemas no trabalho não é de tecnologia. A maioria dos problemas no trabalho é humana.**
+  *"Most of the problems at work are not technological. Most of the problems at work are human."*
+  *(We Do Business with PEOPLE, 16/11/2026)* · força 4
+  Abertura que reposiciona onde investir.
+
 - **Eles chegam esperando que a empresa use o emprego deles em benefício próprio sem pensar duas vezes, e depois, burramente, exija lealdade. Eu não culpo eles.**
   *"They come in expecting that the company would happily use their job to help itself, and then stupidly demand loyalty back. I don't blame them."*
   *(Understanding the Next Generation, 28/12/2023)* · força 3
@@ -210,6 +235,11 @@ Todos os 113 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"Failures teach you more than successes do, because when you succeed you're not 100% certain why."*
   *(Can You Teach Entrepreneurship? | A Bit of Optimism #Podcast, 02/04/2026)* · força 3 · fala de Daniel Lubetzky
   Com autorreflexão, o erro vira lição.
+
+- **Ao rebaixar o jornalista, elevaram o blogueiro.**
+  *"By bringing the journalists down, it elevated the blogger."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 3
+  Mostra o custo de imitar quem tem padrão mais baixo.
 
 
 ## Frases de veredito
@@ -248,6 +278,11 @@ Todos os 113 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"What do you do when your investor is putting pressure on you to make decisions that are bad for the business? I always give the same answer: you took the money."*
   *(Trust Yourself, 25/08/2026)* · força 5
   Dinheiro externo traz influência externa; a escolha do investidor é sua.
+
+- **Me diz como a pessoa é paga que eu te digo como ela se comporta.**
+  *"Tell me how somebody's paid, I'll tell you how they behave."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 5
+  Regra de incentivo em uma linha, serve para qualquer empresa.
 
 - **Muita gente não sabe direito por que está abrindo um negócio e acaba trabalhando mais horas pra ganhar menos. Fica no emprego.**
   *"Many aren't sure why they're going into business, and they end up working more hours to make less money. Just keep your job."*
@@ -354,6 +389,51 @@ Todos os 113 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Choose Your Employees Over Your Shareholders, 03/10/2026)* · força 4
   Cuidar de funcionários e clientes é o que beneficia o acionista no longo prazo.
 
+- **Quase todo mundo que lidera o movimento da longevidade tem alguma coisa pra te vender.**
+  *"Almost everybody who's leading the longevity movement has something to sell you."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4
+  Segue o dinheiro em uma linha.
+
+- **A gente dava às pessoas a notícia de que elas precisavam, quisessem ou não. Agora a gente dá a notícia que elas querem, precisem ou não.**
+  *"We used to give people the news they needed whether they wanted it or not. And now we give people the news they want whether they need it or not."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4
+  Simon citando Ted Koppel: o espelhamento da frase resume a virada do jornalismo.
+
+- **É importante ser informado por dados. Você não deveria ser guiado por dados.**
+  *"It's important to be data informed. You shouldn't be data driven."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Troca de uma palavra que muda quem decide.
+
+- **Usar o sustento das pessoas para fechar as contas do ano: essa ideia não existia nos Estados Unidos antes dos anos 1980.**
+  *"Using people's livelihoods to balance the annual books: that idea didn't exist in the United States prior to the 1980s."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Mostra que demissão em massa de rotina é invenção recente.
+
+- **A gente volta àquele hotel e paga caro demais pelo quarto por causa de como o Noah nos faz sentir, porque os líderes fizeram bem o trabalho de fazer o Noah gostar de ir trabalhar.**
+  *"The reason we go back to that hotel and pay too much money for a room is because of the way Noah makes us feel, because the leaders did a good job of making Noah feel good about coming to work."*
+  *(Good vs Bad Management, 13/11/2026)* · força 4
+  Fecha a cadeia liderança → funcionário → cliente → preço.
+
+- **O dinheiro é um bezerro de ouro. É um falso ídolo.**
+  *"Money is a golden calf. It is a false idol."*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  Imagem bíblica que todo mundo entende em sete palavras.
+
+- **Dinheiro não é o propósito. Dinheiro é o subproduto não planejado de fazer parte de algo maior do que você.**
+  *"Money's not the purpose. Money is the unintended byproduct of being a part of something larger than yourself."*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  Reposiciona o dinheiro sem demonizar.
+
+- **Não dá pra escalar sem sistema. Mas se você só tem sistema e perde o instinto, a visão, a ousadia, você perde criatividade, deixa de enxergar oportunidade e vira burocracia.**
+  *"You can't scale without systems. But if you only have systems and you lose that gut and vision and moxie, you lose creativity, you lose the ability to see opportunity, and you become a bureaucracy."*
+  *(To Scale, You Need Systems. And Systems Need Vision., 02/11/2026)* · força 4
+  Resolve a briga processo × visão numa frase.
+
+- **Os melhores negócios que eu já vi são sempre parcerias que vivem em tensão: alguém que é operador e alguém um pouco mais visionário.**
+  *"The best businesses I've ever seen are always partnerships that live in tension: somebody who's an operator and somebody who's a little more visionary."*
+  *(To Scale, You Need Systems. And Systems Need Vision., 02/11/2026)* · força 4
+  Dupla operador e visionário como receita, com a tensão como virtude.
+
 - **Os melhores negócios costumam nascer porque alguém fez algo pra si mesmo ou pros amigos.**
   *"The best businesses usually start because somebody made something for themselves or their friends."*
   *(WHY are you going into business?, 19/12/2022)* · força 3
@@ -404,6 +484,16 @@ Todos os 113 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(People Over Profits, 29/04/2026)* · força 3
   O mundo copiou o curto-prazismo porque parecia funcionar.
 
+- **Se você faz do dinheiro o propósito, faz do dinheiro o ídolo, você chega ao fim da vida sozinho e sem realização.**
+  *"If you make money the purpose, you make money the idol, you will get to the end of your life lonely and unfulfilled."*
+  *(Change That Lasts, 17/11/2026)* · força 3
+  Consequência dita sem rodeio.
+
+- **Um está cansado, outro está se divorciando, outro quer mudar de emprego, um odeia o chefe, outro odeia o colega. Quase todos os problemas com que a gente lida são humanos.**
+  *"Somebody's tired, somebody's going through a divorce, somebody wants a new job, somebody hates their boss, somebody hates their colleague. Almost all the problems we deal with are human."*
+  *(We Do Business with PEOPLE, 16/11/2026)* · força 3
+  Lista em ritmo que qualquer gestor reconhece.
+
 
 ## Analogias e imagens
 
@@ -437,6 +527,11 @@ Todos os 113 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(The Best Mindset for Entrepreneurs | Simon Sinek and Mary Holland Nader | A Bit of Optimism, 25/08/2026)* · força 5
   Hipercrescimento serve ao investidor, não à empresa.
 
+- **As pessoas usam mal os advogados. 'O jurídico disse que não pode.' Não. Advogado não decide. Advogado aconselha sobre risco. Quem decide é você.**
+  *"People misuse lawyers. 'The lawyer said we can't do it.' No. Lawyers don't make decisions. They advise on risk. You get to make the decision."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 5
+  Todo empresário já ouviu 'o jurídico não deixou'; devolve a decisão ao dono.
+
 - **Um engenheiro vitoriano olharia satélites, celulares, aviões e diria: incrível. Aí olharia nossos prédios e diria: o que aconteceu? No que vocês estavam pensando?**
   *"A Victorian engineer would look at satellites, phones, airplanes and say: amazing. Then they'd look at our buildings and say: what happened? What were you thinking?"*
   *(Humanize with designer Thomas Heatherwick | A Bit of Optimism, 07/11/2023)* · força 4 · fala de Thomas Heatherwick
@@ -462,6 +557,16 @@ Todos os 113 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Remembering Bob Chapman, 23/06/2026)* · força 4 · fala de Bob Chapman
   Cuidado com pessoas é tão básico quanto capacete; não exige ROI.
 
+- **Por que a gente tirou os nutrientes da maçã pra vender de volta pras pessoas, quando dava pra simplesmente dar a maçã?**
+  *"Why have we taken the nutrients out of an apple and sold it back to people when we could give them the apple?"*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4 · fala de Kerry Burnight
+  Imagem simples para a indústria do suplemento.
+
+- **A nota existe para medir o quanto você está aprendendo. Mas as pessoas esquecem o aprendizado e só ligam para a nota. A gente confunde a métrica com a meta.**
+  *"Grades are supposed to measure how much you're learning. But people forget about the learning and only care about the grades. We confuse the metric as the goal."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Exemplo de escola que explica o vício em indicador.
+
 - **Tocar um negócio é muito mais parecido com tentar ser saudável. Comer bem, se exercitar, dormir, cuidar das relações. É muito difícil fazer tudo bem o tempo todo. Mas é uma busca.**
   *"Running a business is much more like trying to be healthy. Eat right, exercise, sleep, nurse relationships. It's very hard to do all those things well all the time. But it's a striving."*
   *(Keeping a Business Healthy, 25/07/2023)* · força 3
@@ -471,6 +576,11 @@ Todos os 113 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"When you write a book about an idea, it's like a magician having someone else do their own magic trick on them."*
   *(This Is What UNREASONABLE HOSPITALITY Looks Like | A Bit of Optimism #Podcast, 28/03/2026)* · força 3 · fala de Will Guidara
   Ver a ideia aplicada por outros é a maior prova.
+
+- **Para ser jornalista, você tinha que estudar jornalismo. Para ser blogueiro, bastava um e-mail e um sinal de Wi-Fi. Só isso.**
+  *"To be a journalist, you traditionally had to study journalism. To be a blogger, you needed an email address and a Wi-Fi signal. And that was it."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 3
+  Contraste concreto entre padrão profissional e barreira zero.
 
 
 ## Casos e histórias
@@ -560,6 +670,11 @@ Todos os 113 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Share Your Secrets to Success, 12/09/2026)* · força 4
   Quem achou um jeito melhor de trabalhar tem o dever de compartilhar.
 
+- **O manobrista de um centro de tratamento de câncer. Ele abre a porta e leva o seu carro. Só isso. Quando entrevistam, ele diz: eu estou aqui para servir. Eu garanto que esse cara tem mais alegria e realização na vida do que a maioria dos bilionários.**
+  *"The valet at a cancer treatment center. He opens the door and takes your car. That's all he does. When they talk to him, he says: I'm here to serve. I guarantee you this guy has more joy and fulfillment in his life than most of the billionaires."*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  Contraste manobrista × bilionário; fala condensada de um relato mais longo (reportagem da CBS).
+
 - **Nosso relatório anual parece uma atualização de startup escrita pelo fundador, não um monte de fotos bonitas e um vídeo pra fazer chorar e abrir a carteira.**
   *"Our annual report reads like a startup update from a founder, not pretty pictures and a tearjerker video to get you to open your purse."*
   *(A Better Blueprint for Transparency | A Bit of Optimism #Podcast, 24/01/2025)* · força 3 · fala de John Mills
@@ -584,3 +699,4 @@ Todos os 113 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"I say look at what your company's become. They've changed the ingredients. And they all are able to rationalize it away. Basically what they did is they took the money."*
   *(One Thing Exceptionally Well, 27/08/2025)* · força 3
   O teste do propósito é o que sobra da empresa depois que você sai.
+

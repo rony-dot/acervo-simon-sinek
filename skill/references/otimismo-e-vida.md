@@ -2,6 +2,8 @@
 
 O lado pessoal do pensamento de Simon, parte 1: otimismo, adversidade, felicidade, gratidão, morte e finitude. A tese central: otimismo não é achar que está tudo bem, é a crença inabalável de que o futuro é bom, e ela se sustenta em relações, em abraçar o processo em vez do desfecho e em lembrar que a vida acaba. Serviço, comunidade, hábitos, criatividade e a biografia dele estão em `servir-e-viver.md`.
 
+**Continua em `otimismo-e-vida-2.md`** (segunda metade deste tema): Pouca dor agora em vez de muita dor depois · Quem chegou ao fundo não teme perder · Conte os fracassos dos heróis · A felicidade não está na linha de chegada · No topo do Everest você está só na metade · Sorte não é gratidão · A gratidão de quem pode perder tudo, e o esquecimento depois · Gratidão sem tragédia: lembre que você vai morrer · Agradeça a quem acredita em você e ignore quem não acredita · Planejamos como nascer, nunca como morrer · Longevidade como negação da morte · Joyspan: para que servem os anos a mais · Por que a longevidade se perdeu: competição, venda e o vício do mensurável · O que você acredita sobre envelhecer muda como você envelhece · As três perguntas do aniversário e os quatro verbos do joyspan · Viva como se tivesse dois anos · "Se eu morresse amanhã, eu ia querer que este negócio continuasse?"
+
 ## Otimismo não é positividade
 
 É a ideia que ele mais repete neste tema, sempre com a mesma definição: otimismo é "the undying belief that the future is bright" (a crença inabalável de que o futuro é brilhante), e ele aceita a escuridão no presente. Não é ingênuo nem cego.
@@ -10,9 +12,11 @@ A positividade faz mal. O líder sempre positivo não está dizendo a verdade, e
 
 Como soa o líder otimista, em versões quase idênticas em 2025 e 2026: "Este é um dos desafios mais difíceis que já enfrentamos, o mais difícil da minha carreira. Não sei quanto vai durar nem exatamente como vamos sair. É horrível. Mas sei uma coisa: se ficarmos juntos e cuidarmos uns dos outros, vamos atravessar e sair mais fortes." Bons líderes nos ajudam a trabalhar juntos no escuro sem fingir que não está escuro.
 
+A história que prova o "o problema deve ser eu", contada em 11/2026. Líder pela primeira vez, Simon tinha uma única subordinada, Cynthia, e a deixava assistir a reuniões seniores só para aprender. Uma conference call com um cliente importante foi muito mal; ao desligar, ele desabafou diante do chefe, do chefe do chefe e dos pares, e só depois lembrou que ela estava na sala. No corredor pediu desculpas: "você não devia ter ouvido aquilo". Ela: "não, que bom que ouvi. Estou penando tanto com esse cliente, e você é sempre tão positivo, que achei que havia algo errado comigo. Ver que você também está frustrado me fez relaxar: não estou louca". Otimismo, para ele, é chamar as coisas pelo nome sem ser derrotista ("calling a spade a spade, but it's not defeatist").
+
 Para manter o otimismo em períodos longos e difíceis: dobrar a aposta nas relações e nos princípios de boa liderança, com ou sem cargo formal ("todos podemos ser os líderes que gostaríamos de ter"). E usar o humor, que ele considera uma habilidade de liderança subestimada, porque é muito difícil ficar com raiva ou triste enquanto se ri.
 
-*(How to Stay Optimistic, 02/05/2025; What Keeps Me Optimistic, 13/06/2025; Building Real Trust, 13/05/2026; Chaotic World Part 1, 15/07/2026)*
+*(How to Stay Optimistic, 02/05/2025; What Keeps Me Optimistic, 13/06/2025; Building Real Trust, 13/05/2026; Chaotic World Part 1, 15/07/2026; Leading Through Complexity Pt1, 04/11/2026)*
 
 ## Pessoas tendem ao bem
 
@@ -20,7 +24,21 @@ A base do otimismo dele, contada em dois eventos com o mesmo exemplo. Perguntado
 
 Às vezes temos dificuldade de nos comunicar, somos ruins sob pressão, e estruturas de incentivo e ambientes de trabalho podem nos sequestrar e nos fazer agir no pior de nós. Mas no mundo todo as pessoas querem pertencer, ser vistas, sentir que importam e que o trabalho importa, ganhar a vida, estar seguras e ver os filhos seguros e estudando. "People tend to good", e se as pessoas tendem ao bem, o mundo tende ao bem. Por isso ele pode dizer "isso é horrível e estou estressado" e ainda acreditar que, cuidando uns dos outros, sairemos mais fortes.
 
-*(What Keeps Me Optimistic, 13/06/2025; Inspiration for Business Leadership, 08/10/2025)*
+Em 11/2026, depois de uma hora criticando a mídia, ele nota a ironia (a empresa se chama The Optimism Company) e responde: "I can be cynical and optimistic at the same time". Não é Pollyanna; acredita que o mundo tende ao bem e que os seres humanos são como os EUA na frase que ele atribui a Churchill: fazem a coisa certa depois de esgotar todas as outras opções.
+
+*(What Keeps Me Optimistic, 13/06/2025; Inspiration for Business Leadership, 08/10/2025; Good News Worth the Effort, 03/11/2026)*
+
+## O medo fala mais alto que a esperança: por que notícia boa perde
+
+"Fear is louder than hope." Simon explica pela biologia: uma história de assassinato atrai mais que a de um casamento porque medo e paranoia nos mantinham vivos no tempo das cavernas. O barulho nas folhas que pode ser um tigre importa mais que o pôr do sol: um mantém você vivo, o outro é só agradável. O mundo mudou, a biologia não, e as empresas de notícia exploram isso por audiência. A ironia que ele aponta: quem se alimenta de histórias estressantes injeta estresse no próprio corpo, fica com raiva e paranoico, e isso faz mal.
+
+[Fala de David Begnaud, jornalista; por 20 anos cobriu massacres e desastres como correspondente nacional da CBS e hoje conta histórias boas no quadro Begnaud's America e na empresa Do Good Crew] O paradoxo de quem vive disso: todo dia alguém lhe diz na rua "não aguento mais o noticiário, só quero coisa boa", e essas pessoas não assistem em volume que dê audiência ou dinheiro; clicam na cena do crime. "You got to put your money where your mouth is." Ele não pode mudar o algoritmo; o que pode é aprender a acioná-lo como o ódio e a raiva acionam. Duas regras do ofício dele: a história boa não pode ser tão açucarada que enjoe ("it can't be too sweet"), precisa de tratamento realista; e as melhores têm o que as matérias de tragédia tinham, tensão e dor. Ele fez até matéria sobre a morte na TV matinal, para provar que dá para falar de coisa difícil "without gutting people emotionally".
+
+Simon tem uma hipótese para o conteúdo de bondade das redes (gente dando dinheiro, surpreendendo estranhos) não competir com o negativo: é repetitivo. Begnaud rebate que a tragédia também é: em 20 anos cobriu "a mesma história de 50 jeitos", com um roteiro de tiroteio em que bastava trocar nome, cidade e dia. Os dois terminam na biologia. E Simon repara num padrão nas histórias que Begnaud conta: em todas há quem fez o bem e há quem se pôs no caminho e avisou que fazer o bem teria custo. É essa oposição que dá história.
+
+Por que ele trocou de lado. [Fala de David Begnaud] Depois de 25 anos de "resposta de cortisol", ele não quer viver o resto da vida assim e acha que o trabalho atual vai lhe alongar a vida. Hoje não assiste a noticiário (lê jornais) e não quer nem série de ficção pesada: "I protect my peace now". Antes, batia na porta e as pessoas corriam ou ligavam para o advogado; agora o recebem com um abraço e mandam notícia dez anos depois. E onde ele encontrou algumas das pessoas mais felizes foi no leito de morte, inclusive gente de vida difícil: nos últimos dias fala-se do que deu alegria, não de raiva, e tudo fica simples. Simon: "Nobody wants to die angry."
+
+*(Good News Worth the Effort, 03/11/2026)*
 
 ## Otimismo é efeito de estar presente para os outros
 
@@ -58,7 +76,9 @@ Simon defende a ingenuidade (naivete) como superpoder: disposição para acredit
 
 [Fala de Daniel Lubetzky, fundador da KIND] Um rabino (Brian Lurie, nome incerto) o chamou de ingênuo como elogio, e ele levou décadas para aceitar; muitos empreendedores não começariam se soubessem quão difícil é. Não é só não saber: é gostar de resolver quebra-cabeças e não se deixar dissuadir por um "não". Simon pergunta se empreendedorismo se ensina ou se é "um defeito mental" de escolher algo com enorme chance de fracasso e achar divertido. Os dois concordam que a cultura pesa: nos EUA é aceitável cair e levantar, há quem ponha empresa falida no currículo; em muitas culturas, fracassar envergonha a família.
 
-*(KIND Founder Naivete, 31/03/2026)*
+[Fala de David Begnaud, jornalista] A melhor coisa que ele tinha ao cobrir o furacão Maria em Porto Rico (2017) era a ignorância: não sabia do histórico de descaso com a ilha e reagiu como se aquilo fosse inédito e inaceitável, e foi isso que tornou a cobertura eficaz. Conselho dele a quem ouve "sempre foi assim, você chegou atrasado": continue dando testemunho. Simon fecha com as duas faces: "naivete and ignorance is the thing that gets us in trouble, but it's also the thing that solves the problem".
+
+*(KIND Founder Naivete, 31/03/2026; Good News Worth the Effort, 03/11/2026)*
 
 ## Os EUA comemoram o dia em que quiseram a independência
 
@@ -84,7 +104,11 @@ Em 05/2026 e 09/2026 ele explica como usa isso. Toda coisa boa tem custo ("parab
 
 Foi essa prática que o fez perguntar a Amy Morin o que mudou nela, por causa das tragédias, que lá no fundo a deixa feliz que tenham acontecido. [Fala de Amy Morin, psicoterapeuta] Ela era tão tímida que talvez tivesse mutismo seletivo; fez o elogio fúnebre do marido sem se importar em tropeçar nas palavras, e hoje falar em público e receber críticas não a abalam: "já passei pelo pior".
 
-*(Climb Out of Pain Pt2, 29/04/2025; Everything Happens for a Reason, 12/05/2026; Mentally Strong Worst Days, 22/09/2026)*
+Em 10/2026 ele dá à pergunta a forma de uma frase para completar: "I wish this never happened, but I'm secretly glad it did because..." (queria que nunca tivesse acontecido, mas no fundo fico feliz que aconteceu porque...). Fez isso com uma amiga de 40 e poucos anos que teve um AVC e ficou cega por um tempo; mais de um ano depois, avisou que a pergunta seria desconfortável e perguntou. Ela respondeu sem pensar muito: "sou uma pessoa melhor, gosto mais de mim"; era crítica e impaciente, hoje tem "toda a paciência do mundo" e é mais gentil consigo e com os outros. Ele insiste em três ressalvas: não é prática de gratidão nem "que bom que aconteceu", é só um "forcing mechanism" (um mecanismo que obriga) para enxergar os dois lados da equação; nunca se pergunta no dia, só depois do luto, da raiva e da tristeza; e a maior parte do que chamamos de ruim é pequeno (um término, uma demissão, uma briga, um plano que falhou, a perda de um parente idoso que, como dizem os ingleses, "had a good innings"). As tragédias inesperadas de verdade, a maioria de nós vive três ou quatro numa vida inteira. O pano de fundo: passamos a tratar dor e dificuldade como inimigas, e "you don't become a better fighter when you win all your fights" (ninguém vira lutador melhor ganhando todas as lutas).
+
+[Fala de Kerry Burnight, gerontologista] Ela diz que isso é o que viu repetidas vezes em décadas com idosos: não existe vida sem dor, a dor "não é um erro". No caminho para a gravação, soube que a mãe, de quase 98 anos e com insuficiência cardíaca, precisava de uma decisão sobre cirurgia; e a filha recebeu o diagnóstico de tumor cerebral pouco antes de começar a faculdade de medicina, teve de mudar de escola para ficar perto do neurocirurgião e, dois anos depois, tem "muito mais empatia do que teria". Para ela, isso não é positividade tóxica, porque se admite que é ruim, dói e isola; e é ali que está "a beleza do que significa ser humano".
+
+*(Climb Out of Pain Pt2, 29/04/2025; Everything Happens for a Reason, 12/05/2026; Mentally Strong Worst Days, 22/09/2026; Best Years Yet to Come, 27/10/2026)*
 
 ## Nos extremos as lições gritam
 
@@ -138,106 +162,12 @@ Simon admite que talvez a resposta seja "não dá": aprende-se um pouco num livr
 
 *(Unhappy Brain, Mo Gawdat, 24/06/2025; Conversation About Dying, 18/02/2025)*
 
-## Pouca dor agora em vez de muita dor depois
+## A dor toma a decisão; o propósito faz a mudança durar
 
-[Fala de Lewis Howes, ex-atleta e podcaster] Aos 16, tirou oito dentes de uma vez para colocar aparelho. Veio a temporada de futebol americano e ele adiou o aparelho por seis meses, que viraram 20 anos: só os dois dentes da frente se tocavam, ele não mastigava direito e teve problemas digestivos. Os últimos seis anos foram de correção dolorosa. A lição dele: a vida melhora quando você encara primeiro o medo, a dor e o desconforto.
+A abertura de Simon para o episódio com o coach Jim Curtis (11/2026): a maioria só muda quando dói. Começamos a nos exercitar depois do susto de saúde, saímos do emprego depois do burnout, tentamos consertar a relação quando ela já está desmoronando; nesses pontos, a dor escolheu por nós. A dor ajuda a mudar, mas a mudança só se sustenta quando é feita com propósito. É a leitura que ele faz da própria história: foi a dor que o tirou do lugar e o why que o manteve no caminho novo (ver `start-with-why.md`).
 
-Simon aplica às relações: é o mesmo que adiar a conversa difícil com alguém que amamos. O que ele diz aos amigos: "there's going to be pain, better a little pain now than a lot of pain later". Ninguém evita a dor, mas dá para evitar mais dor. E põe um contrapeso de autocompaixão: tire a pressão de você e encontre o que é sustentável nesta fase. Para ele, com TDAH, isso significa aceitar que um método funcione só por dois meses e depois trocar.
+[Fala de Jim Curtis, coach e hipnoterapeuta, ex-executivo de startups] Simon pergunta se é preciso estar em dor para escolher se afastar do dinheiro ou se dá para fazer isso de um lugar saudável. A resposta de Jim é que a dor decide tudo: "when's the last time you made a really good decision that stuck based on pleasure?". Ele malha, muda a alimentação, entra e sai de relações, troca de emprego, ganha mais (ou menos) dinheiro por dor; ela move tanto a sabotagem quanto o sucesso. O caso dele: depois de 25 anos como executivo contratado por fundos para levantar receita, uma sequência de golpes na pandemia (prédio condenado, morte da mãe, cachorro doente, comida ruim e álcool) terminou numa madrugada de pronto-socorro em Nova York, de onde saiu dizendo "tomorrow everything changes". Mudou dieta, médicos e rotina, largou o salário e as opções de ações e voltou a estudar para trabalhar com algo que tinha propósito (case em `cases.md`).
 
-*(Search for Self-Love, 01/04/2025)*
+Aplicação: a dor serve de gatilho, não de combustível. Se a mudança que você fez depois de um susto não tiver um "para quê", ela dura o tempo do susto.
 
-## Quem chegou ao fundo não teme perder
-
-[Fala de Jesse Cole, dono dos Savannah Bananas] Nos três primeiros meses venderam dois ingressos; ele e a esposa, recém-casados, venderam a casa, esvaziaram a poupança, dormiram num colchão inflável e faziam compras com US$ 30 por semana. O pai dele dizia "swing hard in case you hit it" (rebata forte, caso acerte).
-
-Simon: todo empreendedor bem-sucedido que ele conhece quase faliu ou faliu de vez, e quem chega ao fundo "não teme tanto", não porque goste, mas porque sobreviveu. Os maiores rebatedores eram também os mais eliminados: Babe Ruth bateu o recorde de home runs e de strikeouts no mesmo ano, e Pete Rose teve muito mais chances de rebater que todos. Jesse aplica isso pedindo de 10 a 20 coisas novas por noite, sabendo que metade vai falhar e algumas serão ouro. O lema: "get to the next at bat".
-
-*(Savannah Bananas Waitlist, 14/04/2026)*
-
-## Conte os fracassos dos heróis
-
-[Fala de Brad Meltzer, escritor] A primeira história de herói que Simon contou a Brad foi a dos irmãos Wright: toda vez que saíam para voar, levavam material extra para vários acidentes, ou seja, já sabiam que iam falhar; caíam, reconstruíam e por isso decolaram. Sonhar grande e trabalhar duro são "a parte brega"; o que faz diferença é "uma porção extra de teimosia". Por isso, em todo livro infantil, ele mostra os fracassos: quantas eleições Abraham Lincoln perdeu, a derrota de George Washington. Esculpimos heróis em granito como "deuses com g minúsculo", mas "o final é a parte inútil, o importante é a luta no meio". O Batman sabe que vai falhar todo dia em acabar com o crime e volta no dia seguinte.
-
-Simon concorda: quem sobe ao palco para contar seu sucesso fala de garra e de nunca desistir, mas a gente aprende e se sente humano quando contam onde falharam e quiseram desistir. Aplicação: ao contar sua história para inspirar, inclua o meio feio.
-
-*(Magic of Ordinary People, 10/06/2025)*
-
-## A felicidade não está na linha de chegada
-
-Três convidados chegam ao mesmo ponto, e Simon o liga à sua ideia do despeito.
-
-[Fala de Brad Meltzer] Um amigo sempre dizia "se eu conseguir isto, serei feliz"; conseguia e vinha "se eu transformar isto em série de TV, aí sim". Brad lhe disse: qualquer frase que começa com "se eu conseguir X, serei feliz" não é felicidade. O que importa é por que você está fazendo.
-
-[Fala de Arthur Brooks, professor de Harvard] O medo de "ficar para trás" supõe uma corrida com linha de chegada, e aí mora a "arrival fallacy" (falácia da chegada): progredir é bom, então chegar seria ótimo, e não é. Muitos campeões olímpicos entram em depressão clínica cerca de uma semana depois do ouro, porque a emoção foi feita para dar um pico e voltar à linha de base. "Mother nature doesn't care if you're happy. She just wants you to win." Das tradições estoicas às budistas tibetanas, o conceito é o mesmo: intenção sem apego. Na vela, a "rhumb line" é a linha reta entre partida e destino; você não vai ficar nela, vai ser desviado e pode, como Colombo, parar no continente errado, mas precisa dela para ter direção. A satisfação vem do progresso em ser uma pessoa melhor, criar coisas melhores e elevar os outros.
-
-Simon confirma com a própria relação com o fracasso. Numa discussão, alguém da equipe disse que não gosta de falhar "e você também não"; ele respondeu que se vê como um fracasso em quase tudo, porque só uma ou duas coisas na vida saíram como sonhava. Por isso é confortável com o fracasso: os sonhos são maiores que a habilidade. Quem precisa provar algo a alguém nunca chega; quem tem uma causa tem motivação infinita. Aplicação: troque metas que condicionam a felicidade por uma direção que valha a pena mesmo quando você não chega.
-
-*(Magic of Ordinary People, 10/06/2025; Instincts Know What You Want, 02/09/2025)*
-
-## No topo do Everest você está só na metade
-
-[Fala de Mike Posner, músico] Aos 30, com hits, milhões no banco e uma indicação ao Grammy, ele se perguntava "é só isso?". Havia uma assimetria entre o que tinha para dar e o que tinha dado, e seguir o roteiro (disco, turnê, disco) nunca fecharia esse "peace gap". Atravessou os EUA a pé, foi picado por uma cascavel, passou três noites na UTI, escalou o Everest. E admite: arriscou a vida por autoaperfeiçoamento, o que é egoísta; todas as razões dignas para morrer envolvem outras pessoas.
-
-Simon desconfia do "busque o sofrimento" dito por quem já fez a façanha e reformula: o ponto não é desconforto nem garra, é calma, uma mente em paz. O oposto da calma é a ansiedade de quantos seguidores e quanto dinheiro. E não precisa atravessar o país: dá para injetar pequenos riscos na carreira e nas relações. A sabedoria, diz ele, não vem de ser velho, mas da maior chance de já ter sofrido um pouco; um jovem de 18 anos que passou por coisas difíceis pode ser tão sábio quanto alguém de 70.
-
-A partir de um comentário de Posner ("chegar ao topo é só metade"), Simon cria o que chama de "aforismo acidental": ao chegar ao topo de qualquer montanha (carreira, casamento, meta), você está na metade, e o único caminho é para baixo. Se achava que o objetivo era o topo, perdeu o ponto: o objetivo é ter paz na subida e na descida, e as vistas da descida são tão bonitas quanto. Todo aforismo fala da subida; ninguém aconselha a descida ("consegui a relação; e agora? agora começa o trabalho duro"). No Everest se morre mais na descida, exausto, pensando mal. E quem fica tempo demais no topo fica sem tempo e sem oxigênio: uma metáfora da humildade, porque talvez você não precise ficar lá a vida toda.
-
-*(Real Reason You Feel Empty, 05/05/2026)*
-
-## Sorte não é gratidão
-
-Phil Rosenthal diz que se sente muito sortudo e fala em começar do "plateau of gratitude" (patamar de gratidão). Simon separa: "the plateau of gratitude is not the plateau of luck". Sorte é ganhar na loteria; você pode ter tido sorte e timing, e tudo bem. Mas, quando alguém tem algo que os outros desejam ou admiram, ele não quer ouvir "sou sortudo", quer saber que a pessoa valoriza o que tem: "I just want to hear them say: I'm grateful."
-
-[Fala de Phil Rosenthal, criador de *Everybody Loves Raymond*] A ordem é: você começa grato (a esposa ao lado há 35 anos, o cachorro na cama: "já ganhei"), a sorte se apoia na gratidão, e depois vem "e agora?": devolver e compartilhar, porque a vida é mais divertida dividida. Aplicação: troque o discurso da sorte (passivo) pelo da gratidão (ativo) e use-o como base para a generosidade.
-
-*(Somebody Feed Phil, 17/06/2025)*
-
-## A gratidão de quem pode perder tudo, e o esquecimento depois
-
-Durante os incêndios de Los Angeles, com a evacuação chegando perto, Simon andou pela casa agradecendo às coisas, como ao quadro favorito, grande demais para caber no carro: "obrigado pela alegria". Percebeu que precisa de pouco e que não tinha medo de perder; era como ficar feliz por ter estado ao lado de alguém para se despedir. A segunda experiência foi estranha: ver no app o vento mudar e sentir alívio, sabendo que outra pessoa olhava o mesmo app em pânico. "My good fortune is somebody else's ill fortune." Em 10/2025 ele acrescenta: um amigo que perdeu tudo decidiu servir, porque percebeu que tinha passado a vida sendo "taker".
-
-O medo dele é o esquecimento. No 11 de Setembro, em Nova York, a cidade virou utopia por semanas, talvez meses: o crime sumiu, e quem talvez o assaltasse antes segurava a porta para ele. Depois a cidade voltou a ser Nova York, "because we forget". Ele teme que quem promete agora devotar a vida ao serviço o faça só por um tempo.
-
-*(Spite Is the Greatest Motivator, 21/01/2025; Inspiration for Business Leadership, 08/10/2025)*
-
-## Gratidão sem tragédia: lembre que você vai morrer
-
-A pergunta de Simon a Alua Arthur: como viver com gratidão sem precisar de tragédia, se toda lição dura um dia ou uma semana? E as práticas de gratidão se esgotam ("grato pela família de novo, como ontem").
-
-[Fala de Alua Arthur, death doula] A mágica está no mundano: mandar ar aos pulmões, fazer sons que o outro entende e devolve é um milagre que acontece trilhões de vezes por dia, e nos irritamos com a marca de pasta de amendoim que faltou. Repetir todo dia é bom, desde que se vá ao detalhe: o teto sem goteira, a geladeira, os dentes, a saliva. A prática de gratidão mais eficaz é lembrar que vamos morrer. Isso tira a pessoa das pequenas irritações e traz compaixão: diante de alguém tendo um surto por leite de aveia, pensar "você vai morrer e isso não vai importar" amolece.
-
-Simon sugere dar graças antes das refeições mesmo sem religião, de forma leve e até engraçada, e embutir a gratidão na rotina, como agradecer aos dentes ao escová-los ("e, quando perdê-los, às gengivas"). Lewis Howes, em outro episódio, faz três gratidões antes de dormir, mesmo repetidas.
-
-*(Conversation About Dying, 18/02/2025; Search for Self-Love, 01/04/2025)*
-
-## Agradeça a quem acredita em você e ignore quem não acredita
-
-Um homem escrevia de tempos em tempos dizendo que Simon era hipócrita e idiota. A equipe se reunia para decidir como responder; alguém respondia; ele reclamava que Simon era "bom demais para responder pessoalmente". Simon ligava, explicava, o homem dizia "ah, entendi, você não é hipócrita", e seis semanas depois o ciclo recomeçava. Ele percebeu que gastava tempo e energia demais com um só sujeito enquanto ignorava as mensagens de quem dizia "esse trabalho me ajudou a montar meu negócio, a ganhar confiança".
-
-Passou a ligar aleatoriamente para pessoas que postavam que o trabalho as ajudara, só para agradecer. Uma das coisas que fizeram o trabalho dele crescer foi isso: agradecer a quem acreditava, ignorar quem não acreditava e perceber que o primeiro grupo é muito maior. Por que prestamos atenção ao negativo? "Porque dói." Ele ainda quer críticas para corrigir erros da empresa, mas não deixa o troll ocupar o lugar de quem apoia.
-
-*(Trust Yourself, 25/08/2026)*
-
-## Planejamos como nascer, nunca como morrer
-
-Simon observa que, na gravidez, pensa-se em tudo: parto natural, peridural, banheira, casa ou hospital, cesárea. Sobre como queremos deixar o mundo, quase nada: "I've never thought about it." Testamento, seguro e a pasta de documentos são planejamento financeiro; ninguém planeja o cuidado emocional de quem fica, que vai "passar por um inferno". Lembrando que estudou antropologia, ele diz que o sepultamento cerimonial é universal e já aparece nos primeiros Homo sapiens, e se pergunta se a death doula não é uma construção moderna para uma sociedade sem comunidade.
-
-[Fala de Alua Arthur, death doula] Tratar a morte como assunto financeiro espelha uma sociedade capitalista e mostra onde estão nossos valores. Morrer é um evento social e comunitário, não médico nem financeiro. Muitas culturas o tratam assim (no judaísmo, a chevra kadisha prepara o corpo, e o luto tem ritual escrito); sem uma cultura que dite o que fazer, mandamos a morte para hospitais estéreis e damos três dias de licença por luto. Doulas também ajudam pessoas saudáveis a fazer planos de fim de vida.
-
-*(Conversation About Dying, 18/02/2025)*
-
-## Longevidade como negação da morte
-
-[Fala de Alua Arthur] A obsessão por longevidade é, no fundo, negação da morte numa cultura que tem fobia dela: "tome suplementos suficientes, beba sangue de bebê e viva até 117". Mas para quê? O que você faria com o tempo extra que não faz agora com o tempo finito? Desde uma conversa num ônibus em Cuba, ela come o que quer (batata frita e bolo, e também couve), porque amanhã pode ser o último dia. A paciente Miss Bobby, aos 95, depois de uma vida enorme, resumiu: "nada fez sentido, mas que viagem". Quem passa a vida resistindo à morte não tem essa viagem.
-
-Simon vê a mesma lógica em "vou ganhar muito dinheiro para doar depois": por que não doar agora e depois também? E nunca entendeu os aposentados que juntam de 30 a 50 anos para uma grande volta ao mundo no fim, em vez de uma viagem pequena por ano. Alua: comece com o que tem; ninguém sabe quanto tempo tem.
-
-*(Conversation About Dying, 18/02/2025)*
-
-## Viva como se tivesse dois anos
-
-[Fala de Angela Trimbur, dançarina e sobrevivente de câncer] Diagnosticada com câncer de mama em 2018 (com gene BRCA), ouvia de desconhecidos que a doença da mãe "voltou dois anos depois". Decidiu viver como se tivesse dois anos. Com seis meses você faz lista de desejos e esvazia a conta; com cinco anos você adia; dois anos não deixam estagnar nem desesperar. A pergunta que se fez: com dois anos, eu ia querer dizer que fiquei no meu apartamento de aluguel controlado em Los Angeles? Não. Vendeu tudo e mudou-se para Nova York com cerca de US$ 3.000 para dar aulas de dança; em dois meses saiu uma matéria no *New York Times*, e as aulas lotam desde então.
-
-Simon já tinha levado a ideia a Mo Gawdat como antídoto ao falso conselho "viva como se fosse seu último dia": dois anos dão urgência sem desespero e levam a escolhas que são investimento, não evento. (Mo respondeu que uma amiga, Alexandra, o lembrou de que ele tinha só de 7 a 9 anos bons para as viagens de carro que sonhava: "chop chop".) Quando Angela diz que hoje, com dois anos, não sairia da comunidade que construiu, Simon devolve: "if I only had two years left, I would change nothing", e chama isso de definição de uma vida maravilhosa. No máximo ajustar, dizer sim a umas coisas e não a outras. Aplicação: pergunte o que faria com dois anos e viva assim todo dia.
-
-*(Unhappy Brain, Mo Gawdat, 24/06/2025; Two Years Left, Angela Trimbur, 08/07/2025)*
+*(Change That Lasts, 17/11/2026)*

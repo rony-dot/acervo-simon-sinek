@@ -8,7 +8,9 @@ A crise pessoal de onde nasceu Start With Why (comece pelo porquê). Simon abriu
 
 Uma amiga muito próxima disse "algo está errado" e criou um espaço seguro para ele "come clean" (abrir o jogo). O peso saiu não porque houvesse solução, mas porque ele deixou de se sentir sozinho, e a energia que ia para "lying, hiding and faking" foi para buscar uma saída. A saída veio da biologia da decisão: ele sabia o que fazia e como, mas não por quê. Achou o próprio why, ajudou amigos a acharem os deles (cobrando US$ 100 por fora) e sempre disse sim aos convites que vieram. Ele se descreve como "living proof that not having a plan for life works out just fine".
 
-*(My Origin Story, 21/11/2025; Inspiration for Business Leadership, 08/10/2025)*
+Em 11/2026 ele resume a regra: "if you're in a dark place and you don't tell anybody, it gets darker". Ficou uns três meses deprimido e fingindo felicidade todo dia, tão bem que só essa amiga notou. [Fala de Jim Curtis, coach] É o velho ditado do AA: "you're only as sick as your secrets".
+
+*(My Origin Story, 21/11/2025; Inspiration for Business Leadership, 08/10/2025; Change That Lasts, 17/11/2026)*
 
 ## Solidão se disfarça de exaustão
 
@@ -54,7 +56,7 @@ Simon usa a definição de Susan Cain: introversão e extroversão têm a ver co
 
 Confundimos volume de trabalho com burnout. Dá para trabalhar muitas horas com paixão, o que revigora, ou sem paixão nenhuma, o que queima. Simon admite que errou por anos: proibia a equipe de trabalhar à noite e no fim de semana em nome do equilíbrio. Uma empresa que prevê burnout (Water Cooler, nome incerto) mostrou dados: quem nunca trabalha à noite nem no fim de semana tem alto risco de burnout ou de sair, por tédio e baixo engajamento; quem trabalha nesses horários demais também, por excesso; quem trabalha neles de vez em quando, por escolha, porque se importa, é muito feliz. Hoje ele não se incomoda, mas monitora a frequência e faz check-in: "você está bem? como está se sentindo?". O teste de liderança do amigo George Flynn, general de três estrelas dos Marines: se alguém pergunta "você está bem?" e realmente se importa com a resposta, isso é um líder.
 
-*(Employees Weekends, 08/05/2026)*
+*(Employees Weekends, 08/05/2026; Leading Through Complexity Pt2, 06/11/2026)*
 
 ## Burnout é autotraição: a torre de Jenga
 
@@ -72,9 +74,11 @@ A história de Randall Fleming, soldador da Barry-Wehmiller que se identificava 
 
 Separamos vida pessoal e trabalho como dois mundos, mas é um só. Um chefe que só se importa com produtividade, mesmo sem gritar, gera estresse que vira insônia, pressão alta e pavio curto em casa, e afeta as notas e a autoconfiança dos filhos. Simon queria que o MBA ensinasse que liderar mal, por uma cadeia curta de lógica (cortisol, sistema imunológico), adoece e mata. Ele quer empresas "healthy and prosperous", não uma ou outra.
 
+Em 11/2026 ele descreve a ligação nos dois sentidos ("they're inextricably linked"). De casa para o trabalho: quem brigou com o cônjuge ou tem um filho indo mal na escola leva esse estresse para o escritório, e ele afeta o trato com os colegas e a qualidade do trabalho; "you'd be inhuman if it didn't". Do trabalho para casa: quem se sente pequeno, desmoralizado e desumanizado, e vai trabalhar todo dia com medo de ser demitido porque a empresa errou "projeções arbitrárias", grita com os filhos, fica ríspido com a esposa e chuta o cachorro. O efeito em cascata do lado bom: quem tem segurança psicológica no trabalho chega em casa mais feliz, é melhor cônjuge e melhor pai, trata melhor o vizinho e o barista, e estes tratam melhor os seus. Ele brinca que assim se chega à paz mundial e logo diz que a piada é verdadeira: quando nos sentimos bem tratamos bem os outros, quando estamos estressados ou ansiosos tratamos mal. Para o dono, a consequência é que a forma de liderar não fica dentro da empresa: ela aparece na casa de cada funcionário.
+
 [Fala de Bob Chapman, CEO da Barry-Wehmiller] "We have a very prosperous economy but we do not have a healthy economy." Segundo ele, 74% das doenças são crônicas, a maior causa é o estresse e a maior fonte de estresse é o trabalho; Jeffrey Pfeffer, de Stanford (*Dying for a Paycheck*), estima 120 mil mortes por ano nos EUA ligadas ao estresse no trabalho; 88% sentem que a empresa não se importa com eles.
 
-*(Man Who Proved Me Right, 04/11/2025; Remembering Bob Chapman, 23/06/2026)*
+*(Man Who Proved Me Right, 04/11/2025; Remembering Bob Chapman, 23/06/2026; Work and Home Linked, 25/11/2026)*
 
 ## Alguém tem que ir primeiro: burnout na saúde
 
@@ -88,7 +92,9 @@ Por que hospitais não têm profissionais dedicados à saúde mental da equipe? 
 
 Simon aplica sua crítica à mentalidade de metas à obsessão por longevidade. Quem mede inflamação celular (raiz de doença cardíaca e câncer) lhe disse que não é preciso exagerar nos mirtilos, basta reduzir estresse. Atletas de elite não vivem mais que os outros. Os obcecados que fazem jejum intermitente, treino extremo, sauna e banho gelado todo dia praticam "stress stacking" (empilhamento de estresse): certo estresse fortalece, empilhar adoece. E o estresse de não bater a meta de passos piora tudo. Um estudo que ele leu: o cortisol da culpa por comer o bolo de chocolate faz mais mal que o bolo. "Have a piece of chocolate cake, enjoy it." Relaxar e estar com amigos é o que faz viver mais (Will Guidara cita Bob Waldinger, do estudo de Harvard sobre felicidade).
 
-*(Humans Still Win, Will Guidara, 24/03/2026)*
+Em 10/2026 ele detalha o que ouviu na GlycanAge, o teste de inflamação que fez: três coisas pesam no resultado, genética (cerca de um terço, a mão que cada um recebe), estilo de vida e estresse, e as duas últimas dá para controlar. A ironia é que boa parte do movimento da longevidade tem estilo de vida ótimo e estresse péssimo: segundo o CEO da empresa, muitos deles saem no teste mais velhos que a idade cronológica. Ele repete o bolo de chocolate (coma um pedaço, com alegria, "damn, that was a good chocolate cake", e siga em frente) e estende a regra: preocupar-se com a coisa costuma fazer mais mal que a coisa. A crítica mais ampla à longevidade como competição está em `otimismo-e-vida.md`.
+
+*(Humans Still Win, Will Guidara, 24/03/2026; Best Years Yet to Come, 27/10/2026)*
 
 ## O direito de não fazer nada sem culpa
 
@@ -140,7 +146,9 @@ A gentileza superficial (educação, agradecimento, elogio) todos entendem. A ma
 
 A história: Simon voltou de uma viagem com a Força Aérea ao Afeganistão num avião de transporte, nove horas e meia ao lado de um caixão coberto pela bandeira. Uma semana depois, contando a viagem a generais e coronéis na base Scott, em Illinois, travou nessa parte, emocionado. No setor privado, alguém sempre diz "tudo bem, leve o tempo que precisar". Ali, do fundo da sala, o general de quatro estrelas disse só: "Go on". Siga, estamos com você, você está seguro. Simon chora ao contar. Raramente pensamos que pode ser gentil dizer "vá em frente", com a mensagem por baixo: "e eu estarei com você".
 
-*(When Kindness Means Go On, 24/12/2025; Kindness Is Not Empathy, 07/01/2026)*
+Em 11/2026 (versão em que o relato acontece "cerca de duas semanas depois", não uma) ele acrescenta três coisas. Hesitou até a última hora se contaria a parte do caixão. Ainda na base afegã, sentado no meio-fio à espera do voo, ele tinha chorado ao contar aos dois oficiais que o escoltavam o que acabara de viver: nas Forças Armadas, diz, chorar "is just fine". E o que fez com a lição: "from that day on, when my friends struggle, I say: go on". É também, segundo ele, a razão de *Leaders Eat Last* existir (ver `lideranca.md`).
+
+*(When Kindness Means Go On, 24/12/2025; Kindness Is Not Empathy, 07/01/2026; Leaders Eat Last Journey, 11/11/2026)*
 
 ## Luto: encontre-se no meio do caminho
 

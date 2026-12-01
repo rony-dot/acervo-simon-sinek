@@ -1,6 +1,6 @@
 # Ganchos — Negócios e Capitalismo
 
-Os 12 mais fortes do tema, de 113 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/negocios-e-capitalismo.md` na raiz do repositório.
+Os 14 mais fortes do tema, de 136 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/negocios-e-capitalismo.md` na raiz do repositório.
 
 **Crédito:** ao usar, cite o Simon Sinek (ou o convidado indicado). As adaptações em português não acrescentam ideia ao original.
 
@@ -48,6 +48,11 @@ Os 12 mais fortes do tema, de 113 garimpados nos vídeos do Simon. Cada um traz 
   *(Building Real Trust, 13/05/2026)*
   O que parece entitlement é resposta racional ao curto-prazismo.
 
+- **Me diz como a pessoa é paga que eu te digo como ela se comporta.**
+  *"Tell me how somebody's paid, I'll tell you how they behave."*
+  *(Good News Worth the Effort, 03/11/2026)*
+  Regra de incentivo em uma linha, serve para qualquer empresa.
+
 
 ## Analogias e imagens
 
@@ -65,6 +70,11 @@ Os 12 mais fortes do tema, de 113 garimpados nos vídeos do Simon. Cada um traz 
   *"If you work out every single day for 20 minutes, 100% of people will get into shape. When? I don't know, and neither does any doctor."*
   *(Humans Still Win, Will Guidara, 24/03/2026)*
   Cultura e propósito funcionam como exercício, sem data marcada.
+
+- **As pessoas usam mal os advogados. 'O jurídico disse que não pode.' Não. Advogado não decide. Advogado aconselha sobre risco. Quem decide é você.**
+  *"People misuse lawyers. 'The lawyer said we can't do it.' No. Lawyers don't make decisions. They advise on risk. You get to make the decision."*
+  *(Leading Through Complexity Pt2, 06/11/2026)*
+  Todo empresário já ouviu 'o jurídico não deixou'; devolve a decisão ao dono.
 
 
 ## Casos e histórias

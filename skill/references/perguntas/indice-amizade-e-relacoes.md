@@ -1,6 +1,6 @@
 # Índice de perguntas — Amizade e Relações
 
-26 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
+30 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
 
 - **AR-001** Por que você ficou tão obcecado por amizade? Somos mesmo bons amigos? — *amizade, biohack, saúde mental, vício, Rat Park, solidão, redes sociais* → `amizade-e-relacoes-1.md`
 - **AR-002** Qual é a característica que todo grande líder tem, e de onde ela vem? — *coragem, amizade, liderança, desistir, Leaders Eat Last, apoio, paraquedas* → `amizade-e-relacoes-1.md`
@@ -28,3 +28,7 @@
 - **AR-024** Quando alguém me procura num momento difícil, devo dar conselhos ou só escutar? — *escutar, conselho, apoio, amizade, ler mentes, consertar, desabafo* → `amizade-e-relacoes-2.md`
 - **AR-025** Tenho tendências evitativas e, quando alguém me dá atenção demais no começo, quero fugir. O que fazer? — *apego evitativo, evitação, love bombing, ghosting, responsabilidade, relacionamento, TDAH* → `amizade-e-relacoes-2.md`
 - **AR-026** Devo procurar um amigo quando estou mal, mesmo com medo de incomodar? — *amizade, pedir ajuda, apoio, sentar na lama, chorar, solidão, vulnerabilidade* → `amizade-e-relacoes-2.md`
+- **AR-027** Como ajudar alguém que ficou preso na reclamação ou na dor a seguir em frente? — *reclamação, sentar na lama, permissão, verdade dura, vitimismo, ajudar amigo, seguir em frente, pais idosos* → `amizade-e-relacoes-2.md`
+- **AR-028** Como saber por quais amizades vale lutar e quais é melhor deixar ir? — *amizade morna, conveniência, afastar, reparo, quebra de confiança, elogio fúnebre, padrão de amizade, portfólio social* → `amizade-e-relacoes-2.md`
+- **AR-029** Se relação se conquista todo dia, quando é que eu posso me sentir amado sem precisar provar nada? — *relacionamento, conquistar, earn, merecer amor, esforço, casal, amizade, carência* → `amizade-e-relacoes-2.md`
+- **AR-030** O que dizer a um filho ou irmão com quem não falo há anos? — *afastamento, família, filho, irmão, reconciliação, rompimento, porta aberta, ressentimento* → `amizade-e-relacoes-2.md`

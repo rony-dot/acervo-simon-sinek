@@ -1,6 +1,6 @@
 # Perguntas e respostas — Confiança e Segurança (1/1)
 
-Fichas CF-001 a CF-010. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
+Fichas CF-001 a CF-012. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
 
 ---
 ## CF-001 — O que é segurança psicológica de verdade e como começo a construí-la no meu time?
@@ -293,3 +293,63 @@ Fichas CF-001 a CF-010. Cada ficha traz a pergunta, as formas parecidas de pergu
 **Princípio.** Assumir sua parte primeiro cria as condições para o outro fazer o mesmo e, mesmo quando ele não faz, liberta você.
 
 **Fonte.** *(Being Right Costing Trust, 04/08/2026)* — `transcricoes/texto/20260804-why-being-right-is-costing-you-trust.txt`
+
+---
+## CF-011 — Como criar um time que experimenta e aceita errar rápido, se muita gente tem medo de falhar?
+
+**Também perguntam assim:**
+  - 'Fail fast' funciona em qualquer empresa?
+  - Como incentivar o time a testar coisas novas?
+  - O que fazer quando o experimento de alguém dá errado?
+  - Como ter inovação sem punir quem erra?
+
+**Quem perguntou.** Pergunta do entrevistador (não identificado; executivo da empresa anfitriã) no palco de uma conferência para cerca de 2.500 líderes de RH. Quem responde é o Simon. O entrevistador nota que ele usou várias vezes a palavra 'experimentar' e pede para falar de 'failing fast'.
+
+**A resposta, completa:**
+
+1. Simon rejeita a expressão 'fail fast', porque 'fracasso' cobre coisas demais. É como 'câncer': estágio 4 no fígado e um melanoma leve têm o mesmo nome.
+2. Fracasso pode ser catastrófico ou um soluço. E cada pessoa tem uma história: umas foram criadas para temê-lo, e há funções em que não se pode falhar; essas respondem 'eu não posso falhar rápido'.
+3. A palavra dele é 'cair' (fall): fracasso a gente evita a todo custo; cair, levantar depressa e voltar a correr a gente deve fazer muito. A imagem também pede o time, que te levanta e diz 'vai'.
+4. Para haver experimentação, as pessoas precisam sentir que podem cair, inclusive quando a métrica cai ou quando a ideia de que você duvidava não funciona.
+5. O modelo vem dos Fuzileiros: na formação de líderes, avaliam se os liderados dão as melhores ideias, e se, tomada a decisão, largam a própria opinião e trabalham para ela dar certo. Se falha, ninguém diz 'eu avisei'; todos ajudam a juntar os pedaços. Liderar bem é saber seguir bem.
+6. Aplicando: deixou alguém testar, mesmo discordando? Se não der certo: 'sem problema. O que você aprendeu? O que acha que devemos fazer agora?'. E a pessoa continua dona do problema.
+7. Se você explode quando dá errado, desincentiva ideia e risco. Inovação não acontece onde falta segurança psicológica.
+
+**Frases originais:**
+  - *"We try to avoid failure at all costs, but we should be comfortable falling and picking ourselves back up as quickly as possible."*
+  - *"Good leadership is good followership."*
+  - *"Innovation does not happen in places that lack psychological safety."*
+
+**Princípio.** Não peça às pessoas que fracassem rápido; crie um ambiente em que elas possam cair e ser levantadas pelo time.
+
+**Fonte.** *(Leading Through Complexity Pt1, 04/11/2026)* — `transcricoes/texto/20261104-leading-through-complexity-part-1-simon-sinek.txt`
+
+---
+## CF-012 — Qual é o jeito mais rápido de um líder quebrar a confiança do time sem querer?
+
+**Também perguntam assim:**
+  - Como os líderes destroem a confiança sem perceber?
+  - O que mata a confiança de uma equipe?
+  - Por que meu time parou de trazer ideias?
+  - Como pedir ideias sem desmotivar as pessoas?
+
+**Quem perguntou.** Pergunta do entrevistador (não identificado; executivo da empresa anfitriã) no palco de uma conferência para cerca de 2.500 líderes de RH. Quem responde é o Simon.
+
+**A resposta, completa:**
+
+1. Qualquer relacionamento dá as pistas: mentir; humilhar alguém em público; dizer uma coisa e fazer outra.
+2. E um quarto, menos óbvio: pedir ideias às pessoas e derrubá-las antes de sequer tentar.
+3. Por isso, nas sessões de ideias dele, a regra dita em voz alta é que não existe ideia ruim. Ele não pede 'as melhores ideias', porque viriam duas; ele mesmo só tem ideias pela metade, e gosta delas porque dá para construir em cima da ideia pela metade de outro.
+4. Não existe 'não' na sala. Há mil razões para não fazer (caro, sem tempo, impossível) e sobra tempo para dizer não depois. É como quem desiste de pedir algo porque 'vão dizer não': deixe que digam, não diga não por eles.
+5. Depois, todos constroem sobre as ideias de todos, e no fim elas são classificadas não em boas e ruins, mas em verde (uma semana, pouco dinheiro), amarelo (mais tempo e dinheiro) e vermelho (muito tempo e dinheiro). Decide-se primeiro entre as verdes.
+6. Todos viram heróis do processo. Ele descobriu que os melhores de ideia são os piores de execução e vice-versa, e passou a formar duplas.
+7. E o líder sênior não participa: já fala quando quer. Para quem pensa em voz alta, como ele, calar exige esforço.
+
+**Frases originais:**
+  - *"Asking people for their ideas and shooting them down before you've even tried it."*
+  - *"There's plenty of time to say no. Let them say no. Don't say no for them."*
+  - *"If you're a senior leader, don't participate in the meeting. They get to talk whenever they want."*
+
+**Princípio.** Confiança quebra como em qualquer relação: com mentira, humilhação, incoerência e ideias derrubadas antes de nascer.
+
+**Fonte.** *(Leading Through Complexity Pt1, 04/11/2026)* — `transcricoes/texto/20261104-leading-through-complexity-part-1-simon-sinek.txt`

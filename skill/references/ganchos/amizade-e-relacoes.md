@@ -1,6 +1,6 @@
 # Ganchos — Amizade e Relações
 
-Os 12 mais fortes do tema, de 184 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/amizade-e-relacoes.md` na raiz do repositório.
+Os 15 mais fortes do tema, de 196 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/amizade-e-relacoes.md` na raiz do repositório.
 
 **Crédito:** ao usar, cite o Simon Sinek (ou o convidado indicado). As adaptações em português não acrescentam ideia ao original.
 
@@ -29,6 +29,11 @@ Os 12 mais fortes do tema, de 184 garimpados nos vídeos do Simon. Cada um traz 
   *"Would you cancel on a friend for a meeting? Would you cancel a meeting for a friend? Turns out we're actually pretty crap friends."*
   *(How to Stay Optimistic, 02/05/2025)*
   Pergunta que expõe a prioridade real.
+
+- **Você não quer ter tanto valor na vida de alguém que a família te peça pra fazer o discurso no velório? Esse é um bom padrão pra uma amizade.**
+  *"Don't you want to have so much value in someone's life that the family asks you to give a eulogy? That's a good standard for a friendship."*
+  *(Best Years Yet to Come, 27/10/2026)*
+  Régua concreta e inesperada para medir amizade.
 
 
 ## Contraintuitivos
@@ -74,6 +79,11 @@ Os 12 mais fortes do tema, de 184 garimpados nos vídeos do Simon. Cada um traz 
   *(Being Present for Friends in Pain | A Bit of Optimism #Podcast, 11/04/2024)*
   Diante da dor, presença em vez de conserto.
 
+- **O Ozempic da longevidade é a amizade. Se desse pra pôr numa injeção, todo mundo estaria correndo atrás.**
+  *"The Ozempic of longevity is friendship. If we could put it into a shot, we would all be running around doing that."*
+  *(Best Years Yet to Come, 27/10/2026)* · fala de Kerry Burnight
+  Analogia atual que se explica sozinha.
+
 
 ## Casos e histórias
 
@@ -81,3 +91,9 @@ Os 12 mais fortes do tema, de 184 garimpados nos vídeos do Simon. Cada um traz 
   *"I discovered I'm a fantastic listener with people I will never see again for the rest of my life. But with the people who are close to me, who I love, terrible."*
   *(Search for Self-Love, 01/04/2025)*
   Relações próximas exigem a energia que gastamos com estranhos.
+
+- **Como gerontologista, eu vou a um monte de velórios. Ninguém nunca fala do cargo, do dinheiro ou do carro. Falam: ele me enxergava de verdade. Ele estava lá quando ninguém mais estava.**
+  *"As a gerontologist, I go to a ton of funerals. No one ever talks about their job titles, their money or their car. They talk about: he really saw me. He was there when no one else was."*
+  *(Best Years Yet to Come, 27/10/2026)* · fala de Kerry Burnight
+  Autoridade de quem viu muitos fins de vida, com contraste concreto.
+

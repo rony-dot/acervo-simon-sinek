@@ -86,7 +86,9 @@ Com John Mills, ele diz que na Segunda Guerra houve rapazes que se mataram por n
 
 Os dados mostram a religião em declínio, mas Simon acha a pergunta falha. "Você é religioso?" Não. "Você acredita em Deus?" Sim. As pessoas chamam de religião a instituição, a igreja, e muitas foram feridas por igrejas, mas mantêm fé e prática pessoais. [Fala de John Fox, capelão] Quase ninguém vive sem alguma conexão com algo maior e imaterial, e o cristianismo cresce no Sul Global; mas viver a fé sozinho é menos enriquecedor: "precisamos fazer isso juntos e moldar uns aos outros". Simon liga isso à solidão moderna: parte do que se perdeu com a saída das instituições foi a comunidade.
 
-*(Chaplain John Fox, 16/12/2025)*
+Em 11/2026, diante do coach Jim Curtis, que fala em mente universal e consciência coletiva, Simon situa a própria posição: tem dificuldade com esse vocabulário, mas não o descarta nem critica quem crê; acha espiritualidade uma coisa boa e diz ter "inveja" de quem tem fé profunda, seja ela qual for. A definição de fé que ele usa dispensa religião: obrigação e serviço a uma crença, causa ou poder maior do que todos nós (desdobrada em `start-with-why.md`). E pede que ninguém perca o lado prático de um trabalho útil por tropeçar no "woo-woo": não é preciso acreditar na explicação para a prática funcionar.
+
+*(Chaplain John Fox, 16/12/2025; Change That Lasts, 17/11/2026)*
 
 ## Viajar talvez seja a receita da paz mundial
 
@@ -185,9 +187,10 @@ Os traços biográficos que ele usa para explicar o próprio jeito, além dos j�
 - **TDAH como origem do método.** Não conseguia ler nem estudar; aprendeu a perguntar e ouvir. Seres humanos, para ele, são simples, previsíveis e consistentes; complicamos para parecer inteligentes.
 - **"Nós", nunca "você".** Ele se treinou para nunca dizer "você precisa" no palco, e sim "nós precisamos" ("quem sou eu?"), sempre se incluindo.
 - **O papel de quem tira a neve.** Ele define Mel Robbins com uma imagem que também vale para o que admira: como a mãe dela, que limpava a neve do lago congelado para as filhas inventarem coreografias de patinação, ela "remove a neve" para os outros criarem; um personagem menor que faz algo grande.
+- **Misfit com orgulho.** Chegou aos EUA aos 10 anos e não se sente de lá nem de cá. Queria ser promotor criminal; saiu da faculdade na época do caso O. J. Simpson, desiludido com um sistema que lhe pareceu mais de ganhar e perder do que de verdade e justiça, foi estudar direito na Inglaterra e largou no meio: era "inglês demais", e ir à entrevista sem terno risca de giz podia custar a vaga. Nos EUA o deslocado desperta curiosidade; no Reino Unido, não sabem onde pôr. "Gonzo is my spirit animal": nos Muppets, Kermit é sapo, Piggy é porca, e Gonzo é definido como "weirdo". Não se encaixa em lugar nenhum e está contente com isso.
 - **Um fracasso em quase tudo.** Só uma ou duas coisas saíram como sonhava; por isso é confortável com o fracasso.
 - **Um idiota com uma ideia.** Sem seguidores nem livro, achava que podia mudar os negócios; a ingenuidade foi o motor.
 - **Sem força de vontade.** Em vez de disciplina, barreiras: celular entregue a outro, sextas sem agenda, caminhadas sem aparelho.
 - **Esquecido como todos.** Toda lição sobre a fragilidade da vida dura nele um dia ou uma semana; por isso as práticas embutidas na rotina (agradecer aos dentes, a equação de ganhos e custos).
 
-*(Reducing Your Anxiety, 14/01/2025; Magic of Ordinary People, 10/06/2025; KIND Founder Naivete, 31/03/2026; Brilliance of Boredom, 12/08/2025; Conversation About Dying, 18/02/2025)*
+*(Stop Winning Arguments, 24/11/2026; Reducing Your Anxiety, 14/01/2025; Magic of Ordinary People, 10/06/2025; KIND Founder Naivete, 31/03/2026; Brilliance of Boredom, 12/08/2025; Conversation About Dying, 18/02/2025)*

@@ -1,6 +1,6 @@
 # Banco de ganchos — Comunicação e Conversas
 
-Todos os 155 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/comunicacao-e-conversas.md`.
+Todos os 189 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/comunicacao-e-conversas.md`.
 
 
 ## Aberturas — para a primeira frase do vídeo
@@ -65,6 +65,11 @@ Todos os 155 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Sound Smart Losing Room, 08/09/2026)* · força 4
   Mais informação não gera mais credibilidade.
 
+- **A briga pela última palavra. É como se quem fala por último fosse declarado o vencedor. Do quê, eu não sei muito bem.**
+  *"The battle to have the last word. It's like if we get the last word, we'll be declared the winner. Of what, I don't exactly know."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4
+  Ironiza um hábito que todo mundo reconhece em si.
+
 - **Não foi isso que aconteceu. Eu vou te contar o que aconteceu. Porque o meu cérebro é mais preciso que o seu.**
   *"That's not what happened. I'll tell you what happened. Because my brain is more accurate than yours."*
   *(Love Life and Work, 09/09/2025)* · força 3 · fala de Esther Perel
@@ -103,6 +108,11 @@ Todos os 155 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(The Truth About Being Present, 03/08/2026)* · força 4
   Perguntar o que o outro precisa evita o desencontro.
 
+- **Posso fazer uma observação que talvez seja desconfortável de ouvir? Eu sempre peço permissão, porque aí a pessoa vira cúmplice da minha observação.**
+  *"Can I make an observation that might be uncomfortable to hear? I always ask permission, so that they're complicit in my observation."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4
+  Dá a frase pronta e o motivo de ela funcionar.
+
 - **Obrigado por dizer que eu fui bem. Onde eu posso melhorar?**
   *"Thank you for telling me I was good. Where can I be better?"*
   *(Discomfort is Necessary for Growth, 13/06/2022)* · força 3
@@ -112,6 +122,21 @@ Todos os 155 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"Am I listening so I can prove why they're wrong and I'm right, or because I genuinely want to understand where they're coming from?"*
   *(Are You Listening To Understand?, 23/07/2026)* · força 3
   A intenção da escuta muda a conversa.
+
+- **Tem um jeito de você ser um pouco mais rápido em não falar? Tem um jeito de desacelerar aquilo que você fala?**
+  *"Is there a way you can be a little bit quicker on not talking? Is there a way you can slow down what you do say?"*
+  *(Stop Winning Arguments, 24/11/2026)* · força 3 · fala de Jefferson Fisher
+  Transforma 'quick to listen, slow to speak' em duas perguntas práticas.
+
+- **Eu preciso ter uma conversa difícil com você. Agora é uma boa hora?**
+  *"I have to have a tough conversation with you. Is now a good time?"*
+  *(How To Give Effective Feedback, 25/10/2026)* · força 3
+  Frase pronta para abrir qualquer feedback.
+
+- **Você ainda é advogado e discute pra viver. Por que você manda todo mundo parar de tentar ganhar discussão?**
+  *"You're still a practicing attorney and argue for a living. Why do you tell everyone else to stop trying to win arguments?"*
+  *(What We LOSE When We WIN Every Argument | Jefferson Fisher + Simon Sinek | A Bit of Optimism Podcast, 24/11/2026)* · força 3
+  Pergunta que expõe a contradição e abre o tema.
 
 
 ## Contraintuitivos
@@ -190,6 +215,11 @@ Todos os 155 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"It's very important to me that I'm not the smartest guy in the room. I want my audience to come to my conclusion one slide, one paragraph, one sentence before I do."*
   *(Sound Smart Losing Room, 08/09/2026)* · força 5
   Persuasão é conduzir o público até a conclusão, não exibir conhecimento.
+
+- **Se você quer se comunicar melhor, precisa aprender a habilidade de decepcionar as pessoas.**
+  *"If you want to become a better communicator, you have to learn the skill of disappointing people."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 5 · fala de Jefferson Fisher
+  Inverte a ideia de que comunicar bem é agradar.
 
 - **Acredite ou não, o telefone é um jeito muito melhor de se conectar. No Zoom eu fico olhando pra um ponto no alto da tela pra você achar que estou te olhando nos olhos.**
   *"A telephone, believe it or not, is a much better way to connect. On Zoom I'm staring at a dot at the top of my screen so you'll think I'm making eye contact."*
@@ -291,6 +321,36 @@ Todos os 155 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(WHAT You Do Is Not the Same As WHO You Are | A Bit of Optimism Podcast, 24/09/2026)* · força 4
   A linguagem molda a narrativa sobre nós.
 
+- **A notícia não foi feita para você gostar. E também não foi feita para você concordar.**
+  *"The news is not meant for you to like. It is also not meant for you to agree with."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4 · fala de David Begnaud
+  Corrige a expectativa do público em duas frases.
+
+- **Antes de você reconstruir a confiança dela, qualquer feedback, mesmo honesto, ela recebia como crítica. Quando você reconstruiu a confiança, ela passou a receber a crítica como feedback.**
+  *"Before you built her confidence back up, any feedback you gave, even if it was honest, she took as criticism. When you built her confidence, she took the criticism as feedback."*
+  *(Process Builds Confidence, 10/11/2026)* · força 4
+  Explica por que feedback bem dado às vezes não entra.
+
+- **Não tem uma única pessoa ali que faça o que faz movida por ódio. Elas são movidas por amor. Amor à raça, amor ao deus delas, ao país.**
+  *"There's not a single person who does what they do motivated by hate. They're motivated by love. Love of their race, love of their god, of their country."*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  Simon relatando a conclusão de Deeyah Khan sobre extremistas; credite a ela a ideia.
+
+- **Quando você tenta ganhar uma discussão, você perde relações.**
+  *"When you try to win an argument, you lose relationships."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4 · fala de Jefferson Fisher
+  Vem de um advogado pago para vencer discussões.
+
+- **Eu não vou brigar com você, porque eu não acho que estou certo. Eu só acho que tenho um ponto de vista.**
+  *"I'm not going to fight with you, because I don't think I'm right. I just think I have a point of view."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4
+  Quem não reivindica a verdade não tem o que defender.
+
+- **No fim das contas, ela aguentava feedback mais duro do que quase todo mundo do time, desde que eu marcasse a conversa e preparasse ela antes.**
+  *"It turned out she could actually take more brutal feedback than almost anybody on the team, as long as I scheduled it and prepared her for it."*
+  *(How To Give Effective Feedback, 25/10/2026)* · força 4
+  Quem parece frágil só precisava de aviso; inverte o diagnóstico.
+
 - **A gente olha pra nossa política, e a política reflete a sociedade, não o contrário.**
   *"We look at our politics, and our politics reflect our society, not the other way around."*
   *(The Biggest Skillset Missing in America, 12/12/2022)* · força 3
@@ -330,6 +390,11 @@ Todos os 155 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"Guessing is really important, as long as you leave space to be corrected. If my guess is wrong, great, now I have the information I need."*
   *(Two Things Every Real Apology Needs, 04/08/2026)* · força 3 · fala de Alex Simon
   Curiosidade supera o ego no pedido de desculpas.
+
+- **Um jeito de começar agora a ganhar mais dinheiro no trabalho, ser promovido ou só fazer mais amigos: largue os pensamentos sobre você e fique curioso sobre a outra pessoa.**
+  *"Here's a way to immediately start to make more money at work, get promoted, or just make more friends: release the thoughts about yourself and just be curious about the other person."*
+  *(Change That Lasts, 17/11/2026)* · força 3 · fala de Jim Curtis
+  Promessa concreta com instrução simples.
 
 
 ## Frases de veredito
@@ -373,6 +438,11 @@ Todos os 155 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"Conflict is a team sport for mutual understanding."*
   *(Say the Hard Thing, 11/08/2026)* · força 5 · fala de Alex Simon
   Sair do modelo vencedor e perdedor permite que os dois ganhem.
+
+- **Ganhar a discussão é, na verdade, ganhar desprezo. Você ganhou ressentimento. Ganhou aquele silêncio constrangedor da próxima vez que vocês se encontrarem.**
+  *"Winning the argument is really you just won contempt. You won resentment. You won awkward silence the next time you see each other."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 5 · fala de Jefferson Fisher
+  Lista concreta do prêmio de quem vence; a cena do silêncio é reconhecível.
 
 - **Tem uma diferença enorme entre escutar e esperar sua vez de falar. Às vezes a pessoa só quer se sentir ouvida. Só isso.**
   *"There's a big difference between listening and waiting for your turn to speak. Sometimes somebody just wants to feel heard. That's all they want."*
@@ -504,6 +574,16 @@ Todos os 155 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(A Simple Hack for Presentations | Simon Sinek + Rob Willis | A Bit of Optimism, 08/09/2026)* · força 4 · fala de Rob Willis
   As pessoas querem participar da decisão.
 
+- **O que você está fazendo ali, na verdade, é decidir sentir os sentimentos da pessoa por ela. Tipo: acho que você não é forte o bastante, então deixa que eu sinto as suas emoções também.**
+  *"What you're really doing in that moment is deciding to feel their feelings for them. Hey, I don't think you're emotionally strong enough, so let me go ahead and feel your emotions too."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4 · fala de Jefferson Fisher
+  Revela a arrogância escondida em poupar o outro.
+
+- **Pra quem dá conselho em público, ou essas lições custaram muito caro pra pessoa, ou ela está inventando. Não vejo outra opção.**
+  *"For the people who give advice publicly, those lessons either came from great personal cost or you're just making it up. I don't think there's another option."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4 · fala de Jefferson Fisher
+  Critério direto para separar conselho vivido de conselho inventado.
+
 - **Se você consegue ter uma conversa difícil sobre raça, consegue ter uma conversa difícil sobre praticamente qualquer coisa no trabalho.**
   *"If you can have a difficult conversation about race, you can have a difficult conversation about pretty much anything that happens at work."*
   *(It Starts with Difficult Conversations, 06/12/2022)* · força 3
@@ -584,6 +664,46 @@ Todos os 155 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Turn Data Into Stories | Simon Sinek + Rob Willis | A Bit of Optimism Podcast, 10/09/2026)* · força 3
   Toda apresentação é um passeio guiado.
 
+- **Aprenda a dar feedback de um jeito que a pessoa consiga ouvir. Não só para constar que foi dito e você preencher o relatório dizendo: dei o feedback.**
+  *"Learn how to give them feedback in a way that they can hear it. Not just that it was said and you can fill out the report that says: I gave them the feedback."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 3
+  Separa feedback de verdade de feedback burocrático.
+
+- **As pessoas gostam de ser vistas e ouvidas. É só isso que a gente quer: aceitação, segurança e amor.**
+  *"People like to be seen and heard. That's all we want: acceptance, safety, and love."*
+  *(Change That Lasts, 17/11/2026)* · força 3 · fala de Jim Curtis
+  Reduz toda relação a três necessidades.
+
+- **Os maiores momentos acontecem nas coisinhas pequenas. As grandes conversas, em geral, nem são tão transformadoras assim.**
+  *"The biggest moments really happen in the little bitty things. The big conversations usually aren't that groundbreaking."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 3 · fala de Jefferson Fisher
+  Tira o peso da 'grande conversa' e valoriza o cotidiano.
+
+- **O meu erro foi dar feedback do jeito que eu gosto de receber. Dê o feedback do jeito que a pessoa quer receber.**
+  *"The mistake I made is I gave feedback the way I like to receive it. Give people the feedback the way they want to receive it."*
+  *(How To Give Effective Feedback, 25/10/2026)* · força 3
+  Regra de ouro invertida, aplicada a feedback.
+
+- **Eu estou decidido a provar que dá pra fazer coisas difíceis e falar de coisas difíceis sem destroçar as pessoas emocionalmente.**
+  *"I am dead set on proving that we can do difficult things and we can talk about difficult things without gutting people emotionally."*
+  *(The Happiest People I’ve Met Were on Their Deathbed | Simon Sinek + David Begnaud, 08/11/2026)* · força 3 · fala de David Begnaud
+  Missão clara para quem conta histórias duras.
+
+- **O que eu faço não pode ser tão açucarado que enjoe. Não pode ser doce demais. Eu trago um olhar realista pra histórias que derretem o coração.**
+  *"What I do can't be so saccharine that it's a turn-off. It can't be too sweet. I bring a realistic approach to stories that will melt your heart."*
+  *(The Happiest People I’ve Met Were on Their Deathbed | Simon Sinek + David Begnaud, 08/11/2026)* · força 3 · fala de David Begnaud
+  Regra de tom para conteúdo positivo que não soa piegas.
+
+- **As dicas que eu dou são só o que transborda das lições que eu aprendi.**
+  *"The tips that I give are simply an overflow of the lessons I've learned."*
+  *(Do You Follow Your Own Advice? | Simon Sinek + Jefferson Fisher | A Bit of Optimism Podcast, 26/11/2026)* · força 3 · fala de Jefferson Fisher
+  Define conteúdo honesto: ensinar o que se viveu.
+
+- **Seja rápido pra ouvir, lento pra falar, lento pra se irritar. Esse sempre foi o meu norte.**
+  *"Be quick to listen, slow to speak, slow to anger. That has always been my north star."*
+  *(Do You Follow Your Own Advice? | Simon Sinek + Jefferson Fisher | A Bit of Optimism Podcast, 26/11/2026)* · força 3 · fala de Jefferson Fisher
+  Fio condutor de todo o conteúdo dele, citando o livro de Tiago.
+
 
 ## Analogias e imagens
 
@@ -642,6 +762,11 @@ Todos os 155 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Being NICE vs. Being KIND | Simon Sinek and Trevor Noah, 01/06/2026)* · força 4 · fala de Trevor Noah
   A gentileza aceita o desconforto do momento.
 
+- **Se você trata uma amizade como um processo judicial, ela vai terminar como o julgamento. Vai ter um vencedor, um perdedor, e você vai ficar sem esse amigo.**
+  *"If you treat a friendship like a legal case, it will work out like the trial. There will be a winner, a loser, and you will be absent that friend."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4
+  Aplica finito × infinito a uma briga comum.
+
 - **A especificidade é um cavalo de Troia que deixa a outra pessoa encontrar a especificidade dela.**
   *"The specificity is a Trojan horse that allows somebody to find their specificity."*
   *(The Power of Specificity | A Bit of Optimism #Podcast, 18/06/2025)* · força 3
@@ -661,6 +786,16 @@ Todos os 155 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"All ideas feel like a bolt of lightning, but they're not really. It's little bits, little bits, and then the final articulation is the bolt of lightning."*
   *(Sound Smart Losing Room, 08/09/2026)* · força 3
   Insight é acúmulo, não inspiração súbita.
+
+- **Quando você está desesperado por um relacionamento e vai a um encontro, a pessoa sente o desespero. É a mesma coisa: o desespero de precisar do negócio afastava qualquer um que quisesse me contratar.**
+  *"When you're desperate for a relationship and you go on a date, people can feel the desperation. It's the same thing: the desperation of needing the business was very unappealing to anybody who wanted to hire me."*
+  *(Change That Lasts, 17/11/2026)* · força 3
+  Venda explicada por encontro amoroso; fala levemente condensada.
+
+- **O meu cavalo de Troia é esse: se eu conseguir ensinar no trabalho as habilidades humanas de resolver conflito e pedir ajuda, isso vai melhorar de verdade os relacionamentos e as amizades das pessoas fora do trabalho.**
+  *"My Trojan horse is: if I can teach people the human skills of conflict resolution and asking for help at work, it'll fundamentally improve their relationships and friendships outside of work."*
+  *(Work Skills Are Life Skills (and Vice Versa) | Simon Sinek + Esther Perel, 13/10/2026)* · força 3
+  Revela a estratégia dele: usar o trabalho para consertar a vida.
 
 
 ## Casos e histórias
@@ -704,6 +839,11 @@ Todos os 155 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"I changed all of my goals for first-time meetings. My goal of every first meeting was simply to create the conditions that I could get a second meeting. And it changed everything."*
   *(Sound Smart Losing Room, 08/09/2026)* · força 5
   Objetivo realista e incremental vence a tentativa de fechar tudo de uma vez.
+
+- **Ele falou: eu acho que você é ingênuo. Acho que nenhuma das suas ideias funciona no mundo real. Eu olhei pra ele e disse: então não use. Próxima pergunta.**
+  *"He goes: I think you're naive. I don't think any of your ideas are going to work in the real world. And I looked at him and said: so don't use them. Next question."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 5
+  Resposta desarmada a um ataque público; abre um vídeo sozinha.
 
 - **Eu e o John McCain brigávamos feio, mas éramos amigos. Nunca atacamos o caráter um do outro. E isso faz muita diferença.**
   *"John McCain and I argued like hell, but we were friends. We never attacked one another's character. And it really matters."*
@@ -780,6 +920,26 @@ Todos os 155 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Turn Data Into Stories | Simon Sinek + Rob Willis | A Bit of Optimism Podcast, 10/09/2026)* · força 4 · fala de Rob Willis
   Gorjeta medida mostrou que histórias vencem dados.
 
+- **Eu perguntei: por que eu estou arrasado e você não? E ele respondeu: porque é a primeira vez que você vê.**
+  *"I said, how come I'm upset and you're not? And he goes, because this is the first time you've seen it."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4
+  Sobre George Floyd: uma resposta que muda a perspectiva de quem ouve.
+
+- **Ela começou a ser atacada por supremacistas brancos a ponto de a polícia mandar ficar longe de janela aberta. A reação dela foi se mudar para os Estados Unidos para conhecer os supremacistas brancos. Não para confrontar. Para entender.**
+  *"She started to be trolled by white supremacists to the point where the police advised her to stay away from open windows. The way she reacted was she moved to the United States to meet the white supremacists, not to confront them, to understand them."*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  Caso Deeyah Khan, documentarista; virada inesperada na terceira frase.
+
+- **Um advogado adversário me disse: cara, eu odeio pegar caso contra você. Perguntei por quê. Ele falou: porque eu não consigo fazer de você o vilão. Preciso que você seja mais malvado.**
+  *"An opposing attorney told me: man, I hate having cases with you. I said why? He goes: because I can't make you a bad guy. I need you to be meaner."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4 · fala de Jefferson Fisher
+  Mostra a gentileza como vantagem até no tribunal.
+
+- **Eu pensei: o que eu estou fazendo? Eu estou parecendo um advogado. Não estou sendo um advogado. Não estou ajudando ninguém.**
+  *"I said: what am I doing? I'm looking like a lawyer. I'm not being a lawyer. I'm not helping people."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4 · fala de Jefferson Fisher
+  Parecer × ser, na virada que tirou o vídeo do zero.
+
 - **O que é visão? É por que a gente levanta de manhã. E missão? É por que fazemos o que fazemos. Ótimo, vamos chamar de por quê. Agora todo mundo concorda.**
   *"What's vision? It's why we get out of bed. What's mission? It's why we do what we do. Great, let's call it the why. Now we can all agree."*
   *(Wrong Mindset Hurting Business, 05/12/2025)* · força 3
@@ -794,3 +954,14 @@ Todos os 155 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"When I'm in an intense conflict, it's tunnel vision. I look at someone I may love, and I see a monster in front of me."*
   *(How to Start the Hard Conversation | A Bit of Optimism, 13/08/2026)* · força 3 · fala de Alex Simon
   Lembrar que é uma pessoa, não um vilão, muda tudo.
+
+- **No mundo dos negócios, alguém passa duas semanas num PowerPoint e no fim solta: ficou bom, né? A gente quer que digam que fomos bem.**
+  *"In the business world, somebody spends two weeks on their PowerPoint, and at the end they go: pretty good, right? We want people to tell us we did well."*
+  *(Can't Incentivize Performance, 29/10/2026)* · força 3
+  Retrato da reunião corporativa que prepara o contraste com spears.
+
+- **Eu disse pro meu pai: a pessoa vai ficar muito decepcionada. E ele respondeu: É? Então ela vai ficar decepcionada.**
+  *"I told my dad: they're just going to be really disappointed. And he goes: Yeah? And they're going to feel disappointed."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 3 · fala de Jefferson Fisher
+  Resposta seca que devolve ao outro a própria emoção.
+

@@ -1,6 +1,6 @@
 # Perguntas e respostas — Negócios e Capitalismo (1/1)
 
-Fichas NC-001 a NC-014. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
+Fichas NC-001 a NC-015. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
 
 ---
 ## NC-001 — Devo aceitar todo cliente que aparece, mesmo quando não combino com ele?
@@ -408,3 +408,34 @@ Fichas NC-001 a NC-014. Cada ficha traz a pergunta, as formas parecidas de pergu
 **Princípio.** Dinheiro externo compra velocidade ao preço de controle e de pressão de curto prazo; decida conscientemente quanto, de quem e por quê.
 
 **Fonte.** *(Trust Yourself, 25/08/2026)* — `transcricoes/texto/20260825-how-to-trust-yourself-when-everyone-has-an-opinion.txt`
+
+---
+## NC-015 — Meu setor inteiro perdeu a confiança do público. Se eu assumisse o comando, por onde começaria?
+
+**Também perguntam assim:**
+  - Se você dirigisse a CBS News, o que faria?
+  - Como recuperar a credibilidade de uma empresa ou de uma categoria desacreditada?
+  - Qual o primeiro ato de um novo chefe num negócio em que ninguém confia mais?
+  - Como tirar o incentivo errado de um negócio sem abrir mão da receita?
+
+**Quem perguntou.** David Begnaud, jornalista da CBS, pergunta ao Simon o que ele faria se dirigisse a CBS News. Quem responde é o Simon (opinião de 11/2026, contexto da mídia americana).
+
+**A resposta, completa:**
+
+1. Antes, o diagnóstico: a notícia era a contrapartida cívica pelo uso das ondas públicas; quando passou a ser medida e a vender anúncio pela audiência, nasceu o incentivo de fazer mais gente assistir em vez de informar. 'Tell me how somebody's paid, I'll tell you how they behave.'
+2. Ninguém planejou: foi um 'slow, steady drumbeat' de decisões razoáveis no curto prazo, como o que tornou o capitalismo excessivamente de curto prazo. Somaram-se o canal de 24 horas (não existem 24 horas de notícia, então vira 'newsertainment') e a pressão para o jornalista blogar, que borrou a linha entre profissional e amador.
+3. Primeiro ato como novo chefe: uma prestação de contas pública, para dentro e para fora. Dizer que a categoria virou controversa, que para muitos perdeu relevância e confiança, e que, verdade ou não, 'perception is truth'.
+4. Assumir a própria parte: 'we got us here'. É como num casamento: não foi só o marido ou a mulher que criou a tensão.
+5. Comprometer-se a devolver legitimidade e nobreza à profissão, para que as pessoas procurem jornalistas treinados pela verdade, mesmo sabendo que às vezes erram.
+6. Fazer isso junto com os concorrentes: se o objetivo é restaurar a integridade da categoria, a categoria inteira precisa cooperar.
+7. Mexer no incentivo: cada emissora escolhe um programa, uma hora por dia, e vende a publicidade a preço fixo, que não varia com a audiência, com um selo de 'free press broadcast'. Ganha-se dinheiro, mas ninguém pressiona por audiência; ela pode cair, a qualidade sobe.
+8. Ele reconhece a objeção (por que aceitar preço fixo se dá para ganhar mais?) e o conflito de qualquer dono de negócio entre resultado e cliente; na empresa dele, quando saíram do equilíbrio, voltaram perguntando 'por que estamos neste negócio?'.
+
+**Frases originais:**
+  - *"Tell me how somebody's paid, I'll tell you how they behave."*
+  - *"We have to own that we find ourselves in this situation in part because we got us here."*
+  - *"It might mean that the ratings go down, but the quality goes up."*
+
+**Princípio.** Confiança perdida se recupera assumindo em público a própria parte e tirando o incentivo que causou o desvio.
+
+**Fonte.** *(Good News Worth the Effort, 03/11/2026)* — `transcricoes/texto/20261103-why-good-news-is-worth-the-effort-journalist-david-begnaud.txt`

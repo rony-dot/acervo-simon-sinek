@@ -1,6 +1,6 @@
 # Ganchos — Cultura e Time
 
-Os 12 mais fortes do tema, de 108 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/cultura-e-time.md` na raiz do repositório.
+Os 14 mais fortes do tema, de 146 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/cultura-e-time.md` na raiz do repositório.
 
 **Crédito:** ao usar, cite o Simon Sinek (ou o convidado indicado). As adaptações em português não acrescentam ideia ao original.
 
@@ -38,6 +38,11 @@ Os 12 mais fortes do tema, de 108 garimpados nos vídeos do Simon. Cada um traz 
   *(Passion and Purpose, 17/03/2026)*
   Paixão nasce da cultura e dos valores, não da contratação.
 
+- **Não é que os Navy SEALs tenham coragem de fazer loucuras. Eles têm mais medo de decepcionar os companheiros do que de morrer.**
+  *"It's not that Navy SEALs have courage to do crazy things. They fear letting down their teammates more than death."*
+  *(Leading Through Complexity Pt1, 04/11/2026)*
+  Redefine coragem como vínculo, com uma imagem extrema.
+
 
 ## Frases de veredito
 
@@ -63,6 +68,11 @@ Os 12 mais fortes do tema, de 108 garimpados nos vídeos do Simon. Cada um traz 
   *"We can't judge the quality of a crew by how a ship performs in calm waters. We can only judge it by how the ship performs in rough waters."*
   *(Difficulty Is The Test, 04/06/2024)*
   A dificuldade é o verdadeiro teste de um time.
+
+- **Existe uma diferença entre tirar férias e ir trabalhar a partir da praia.**
+  *"There's a difference between taking a vacation and commuting from a beach."*
+  *(Leading Through Complexity Pt2, 06/11/2026)*
+  Imagem que todo mundo reconhece na hora.
 
 
 ## Casos e histórias

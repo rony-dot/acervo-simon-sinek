@@ -1,6 +1,6 @@
 # Banco de ganchos — Amizade e Relações
 
-Todos os 184 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/amizade-e-relacoes.md`.
+Todos os 196 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/amizade-e-relacoes.md`.
 
 
 ## Aberturas — para a primeira frase do vídeo
@@ -113,6 +113,11 @@ Todos os 184 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Building Real Trust, 13/05/2026)* · força 5
   Tratamos amizade como garantida e por isso somos maus amigos.
 
+- **Você não quer ter tanto valor na vida de alguém que a família te peça pra fazer o discurso no velório? Esse é um bom padrão pra uma amizade.**
+  *"Don't you want to have so much value in someone's life that the family asks you to give a eulogy? That's a good standard for a friendship."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 5
+  Régua concreta e inesperada para medir amizade.
+
 - **A gente sempre fala de amigo próximo como quem você chama quando precisa de ajuda. Mas pra quem você pode ligar quando acontece algo incrível, sem que a pessoa sinta inveja?**
   *"We always talk about close friends as the people you call when you need help. But who can you call when something amazing happened, and they're not jealous?"*
   *(Who can you call with GOOD news? | A Bit of Optimism #Podcast, 21/11/2024)* · força 4
@@ -167,6 +172,11 @@ Todos os 184 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"Why are there no friendship therapists? Why are there no friendship coaches?"*
   *(Skill Adults Never Learn, 17/04/2026)* · força 3
   Amizades longas acabam numa briga porque ninguém aprende a atravessar a tensão nelas.
+
+- **Eu estou me esforçando demais porque não acredito que mereço o amor e por isso preciso conquistar todo dia? Ou eu mereço o amor e conquisto porque o esforço em si me dá alegria?**
+  *"Am I working too hard because I don't believe that I'm worthy of the love, so I have to keep earning it every day? Versus: I'm worthy of the love, and I'm earning it because the effort is actually joyful."*
+  *(Change That Lasts, 17/11/2026)* · força 3
+  Separa esforço saudável de carência.
 
 
 ## Contraintuitivos
@@ -401,6 +411,16 @@ Todos os 184 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(The Quiet Qualities That Last | A Bit of Optimism, 17/09/2026)* · força 4 · fala de Amy Chan
   Compromisso, apreço e como lidam com conflito predizem relações felizes.
 
+- **Quando você tira um pouquinho de energia, descobre que elas simplesmente somem, e ninguém fica bravo. É a prova de que não valia a briga pra nenhum dos dois, porque nenhum dos dois brigou por ela.**
+  *"By divesting a little bit of energy, you find out that they just fade, and nobody's angry. It's proof that it wasn't worth fighting for on either side, because neither person fought for it."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4
+  Teste simples para amizades de conveniência.
+
+- **Você se esforça muito para ganhar a pessoa. E aí acabou. Essa mentalidade só serve para ganhar. Para ficar numa relação feliz, numa amizade feliz, você conquista a relação todo dia.**
+  *"You work really hard to win the person. And then it's over. That mentality is good just for winning. To stay in a happy relationship, a happy friendship, you earn your relationship every day."*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  Win × earn: jogo finito contra infinito aplicado ao casal; fala condensada.
+
 - **Meus filhos disseram que término tem que ser por mensagem. Obrigar alguém a reagir na sua frente a uma rejeição dessas seria a maior crueldade.**
   *"My children said you have to break up by text. Putting someone in the position of reacting to your face to that level of rejection would be the ultimate cruelty."*
   *(Richard Curtis on Online Dating, 22/02/2023)* · força 3 · fala de Richard Curtis
@@ -430,6 +450,11 @@ Todos os 184 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"We so often think we're being kind by giving people space. We very rarely think it's a kind thing to say: move forward."*
   *(When Kindness Means "Go On" | Simon Sinek and Trevor Noah, 25/05/2026)* · força 3
   Encorajar também é cuidar.
+
+- **Na verdade não é que a tristeza adora companhia. A tristeza encontra companhia.**
+  *"It's actually not misery loves company. Misery finds company."*
+  *(Change That Lasts, 17/11/2026)* · força 3
+  Corrige um ditado com uma palavra; ele diz que ouviu a correção de alguém.
 
 
 ## Frases de veredito
@@ -664,6 +689,21 @@ Todos os 184 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Get Better at Love, 15/09/2026)* · força 4
   A linguagem que usamos sobre nós cria ou fecha a porta da mudança.
 
+- **Daquele dia em diante, quando um amigo meu está em dificuldade, eu digo: continua.**
+  *"From that day on, when my friends struggle, I say: go on."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 4
+  Transforma a história do general numa prática de amizade.
+
+- **Uma relação que dá certo é isso: eu não sou mais movido pela minha alegria, eu sou movido pela nossa alegria.**
+  *"A successful relationship is: I'm no longer motivated by my joy, I'm motivated by our joy."*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  Definição de relação em uma troca de pronome.
+
+- **Você deixa a luz acesa porque você deixa a luz acesa. Não precisa de outro motivo.**
+  *"You keep the light on because you keep the light on. You don't really need any other reason."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4 · fala de Jefferson Fisher
+  Postura simples para quem está afastado de um filho ou irmão.
+
 - **Quem acha que dá conta sozinho dessa coisa chamada vida, ou carreira, está numa missão de tolo.**
   *"Anybody who thinks they can manage this thing called life or career alone, it's a fool's errand."*
   *(You Can't Do It Alone, 25/07/2022)* · força 3
@@ -734,6 +774,11 @@ Todos os 184 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(The Truth About Being Present, 03/08/2026)* · força 3
   Dá para pedir o que se precisa.
 
+- **Amizade também passa por quebra de confiança, como o trabalho e o casamento. Não quer dizer que não tem conserto. Existe uma coisa chamada reparo.**
+  *"Friendships run into violations of trust, just like professional and romantic relationships. It doesn't mean they're irreparable. There is such a thing called repair."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 3
+  Lembra que amizade também se conserta.
+
 - **Eu sou de gato e não quero cachorro. Que dica de vida horrível. Ninguém deveria seguir isso.**
   *"I am a cat person and I do not want a dog. What a terrible life hack. No one should obey this life hack."*
   *(Suzy Welch, Mosaic, 25/07/2025)* · força 2
@@ -751,6 +796,11 @@ Todos os 184 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"The problem with the word friend is it's like the word cancer. Stage four liver cancer or a mild melanoma, both are called cancer. They are not the same thing."*
   *(Three Words Friendships, 19/03/2026)* · força 5
   Usamos 'amigo' frouxamente e confundimos níveis de relação.
+
+- **O Ozempic da longevidade é a amizade. Se desse pra pôr numa injeção, todo mundo estaria correndo atrás.**
+  *"The Ozempic of longevity is friendship. If we could put it into a shot, we would all be running around doing that."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 5 · fala de Kerry Burnight
+  Analogia atual que se explica sozinha.
 
 - **Você tem coragem de pular do avião por causa do paraquedas nas costas. O trapezista tenta o número novo por causa da rede.**
   *"The reason you have the courage to jump out of an airplane is the parachute on your back. The reason a trapeze artist tries a new act is the net."*
@@ -844,6 +894,11 @@ Todos os 184 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"I'm going to call you every single day at 9:45 a.m. You do not have to pick up, but you can always expect a call from me."*
   *(Show Up for Friends, 08/07/2026)* · força 5
   Regularidade vale mais que duração para mostrar presença.
+
+- **Como gerontologista, eu vou a um monte de velórios. Ninguém nunca fala do cargo, do dinheiro ou do carro. Falam: ele me enxergava de verdade. Ele estava lá quando ninguém mais estava.**
+  *"As a gerontologist, I go to a ton of funerals. No one ever talks about their job titles, their money or their car. They talk about: he really saw me. He was there when no one else was."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 5 · fala de Kerry Burnight
+  Autoridade de quem viu muitos fins de vida, com contraste concreto.
 
 - **Ela disse: eu te procurei. A mensagem era: quer passar aqui? Como é que eu ia saber que era um pedido de socorro e não um convite como todos os outros, que soam exatamente igual?**
   *"She said: I reached out to you. The text said: want to come over? How the hell do I know that's a cry for help versus every other time you ask me over, which sounds exactly the same?"*
@@ -939,3 +994,9 @@ Todos os 184 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"Rather than risk rejection at a coffee shop, why would I bother? I'd rather doom scroll for a hit of dopamine."*
   *(Get Comfortable with Discomfort | Simon Sinek + Amy Chan | A Bit of Optimism, 15/09/2026)* · força 3 · fala de Amy Chan
   A ansiedade está fazendo jovens desistirem de se conhecer pessoalmente.
+
+- **Aconteceu numa terça, e três semanas depois eu ainda não tinha contado pra nenhum amigo, porque tinha medo de acharem que eu estava me gabando.**
+  *"It happened on a Tuesday, and three weeks later I still hadn't told any of my friends, because I was afraid they'd think I was bragging."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 3 · fala de Jefferson Fisher
+  Exemplo concreto da falta de amigos para contar vitórias.
+

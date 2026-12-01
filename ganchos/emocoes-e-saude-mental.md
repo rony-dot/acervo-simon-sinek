@@ -1,6 +1,6 @@
 # Banco de ganchos — Emoções e Saúde Mental
 
-Todos os 153 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/emocoes-e-saude-mental.md`.
+Todos os 179 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/emocoes-e-saude-mental.md`.
 
 
 ## Aberturas — para a primeira frase do vídeo
@@ -63,6 +63,11 @@ Todos os 153 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Mentally Strong Worst Days, 22/09/2026)* · força 5
   Talvez o conselho popular sobre saúde mental esteja errado.
 
+- **Autoconfiança vem de vencer? Parece que sim. A gente se sente ótimo, se sente forte, por mais ou menos um dia. Uma semana, no máximo.**
+  *"Does self-confidence come from winning? It certainly appears that way. We feel great, we feel strong, for about a day. A week at most."*
+  *(Process Builds Confidence, 10/11/2026)* · força 5
+  Pergunta que todo mundo responde 'sim' e que ele derruba na frase seguinte.
+
 - **Todo jovem me diz: se eu tirar um ano sabático, vou ficar para trás. Para trás de quê? Para trás de quem?**
   *"Every young person tells me: if I take a gap year, I'll fall behind. Fall behind what? Fall behind whom?"*
   *(Myth of Perfect Meditator, 11/03/2025)* · força 4
@@ -92,6 +97,11 @@ Todos os 153 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"Why do we fight with our parents, or get triggered by our parents, in a way that nobody else triggers us?"*
   *(Why We Get Triggered | A Bit of Optimism #Podcast, 31/01/2025)* · força 3 · fala de Becky Kennedy
   Os pais acionam os circuitos formados na primeira infância.
+
+- **Por que eu preciso estar de mau humor enquanto faço o macarrão com queijo dos meus filhos?**
+  *"Why do I need to be in a bad mood when I'm making my kids mac and cheese?"*
+  *(Stop Winning Arguments, 24/11/2026)* · força 3 · fala de Jefferson Fisher
+  Cena doméstica que justifica não ler críticas.
 
 
 ## Contraintuitivos
@@ -296,6 +306,31 @@ Todos os 153 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Schedule Time To Worry (Yes, Really) | Simon Sinek + Amy Morin | A Bit of Optimism, 22/09/2026)* · força 4 · fala de Amy Morin
   Dar espaço para a preocupação diminui o peso dela no resto do dia.
 
+- **Se preocupar com a coisa faz mais mal do que a coisa. Se preocupar em envelhecer faz mais mal do que envelhecer.**
+  *"Worrying about the thing is actually worse for you than the thing. Worrying about getting older is worse for you than getting older."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4
+  Paralelismo fácil de repetir e de aplicar a qualquer medo.
+
+- **Numa zona de guerra você tem todos os sentimentos que deveria ter, só que não na hora certa.**
+  *"In a war zone you have all the feelings you're supposed to have, but you don't have them at the right times."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 4
+  Observação precisa sobre medo atrasado.
+
+- **Correr atrás de vitórias pode, na verdade, destruir a nossa confiança.**
+  *"Chasing wins can actually destroy our confidence."*
+  *(Process Builds Confidence, 10/11/2026)* · força 4
+  Inverte a crença de que vitória constrói confiança.
+
+- **Quem é perfeccionista em recuperação, ou perfeccionista sofrendo, vai fazer aula de balé, porque no primeiro dia você vai ser péssimo.**
+  *"Anybody who's a recovering perfectionist or a struggling perfectionist, go take some ballet classes, because on day one you will suck."*
+  *(Process Builds Confidence, 10/11/2026)* · força 4
+  Receita inesperada e com humor.
+
+- **Dizem que o oposto do medo não é a coragem, é o amor. Então, se você tenta trocar o medo por garra, por ir na marra, a pergunta na verdade é: como eu posso amar isso tanto que eu consigo atravessar?**
+  *"They say that the opposite of fear is not courage, it's love. So if you're trying to replace your fear with hustle through it, battle through it, it's really: how can I love this so much that it gives me the ability to move through it?"*
+  *(Change That Lasts, 17/11/2026)* · força 4 · fala de Jim Curtis
+  Vira um par conhecido (medo × coragem); é o trecho que abre o próprio episódio.
+
 - **Sinceramente, eu sou grata pelo medo. Porque no medo tem energia. Se a gente deixar esse medo nos guiar e nos informar, melhor ainda.**
   *"Honestly, I'm grateful for the fear. Because in fear is energy. If we allow that fear to guide us and inform us, it's all the better."*
   *(Preparing for Change with Cassandra Worthy, 27/06/2023)* · força 3 · fala de Cassandra Worthy
@@ -310,6 +345,11 @@ Todos os 153 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"I don't even like the term mental health. I like the term mental fitness. It's something you're constantly working on."*
   *(How to Stay Optimistic, 02/05/2025)* · força 3
   Saúde mental como prática, não estado.
+
+- **Uma coisa que as pessoas não sabem sobre os militares: chorar é normal. Chora-se muito, e tudo bem.**
+  *"One of the things people don't realize about the military is crying is just fine. There's a lot of crying and it's just fine."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 3
+  Quebra o estereótipo do militar que não sente.
 
 
 ## Frases de veredito
@@ -499,6 +539,31 @@ Todos os 153 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(WHAT You Do Is Not the Same As WHO You Are | A Bit of Optimism Podcast, 24/09/2026)* · força 4 · fala de Amy Morin
   Rótulos com o verbo ser viram profecia.
 
+- **A gente ficou tão obcecado com o resultado que esqueceu o processo. Tão obcecado com vencer que esqueceu de melhorar.**
+  *"We've become so obsessed with outcome we've forgotten process. So obsessed with winning we've forgotten improvement."*
+  *(Process Builds Confidence, 10/11/2026)* · força 4
+  Paralelismo curto que resume a tese do episódio.
+
+- **Não dá para viver das vitórias passadas para sempre. A confiança começa a cair, e aí você precisa desesperadamente de outra vitória.**
+  *"You can't live off those past wins forever. The confidence starts to go down, and so you desperately need another win."*
+  *(Process Builds Confidence, 10/11/2026)* · força 4
+  Descreve o ciclo de dependência que muita gente reconhece em si.
+
+- **Foque no processo e você constrói confiança de verdade, não confiança falsa nem confiança temporária.**
+  *"Focus on process and you build real confidence, not fake confidence or temporary confidence."*
+  *(Process Builds Confidence, 10/11/2026)* · força 4
+  A conclusão prática do episódio numa linha.
+
+- **Se você sair desta sala só um pouquinho melhor do que ontem, você está indo muito bem. Você não precisa ser o seu ideal de perfeição agora.**
+  *"If you leave this room just slightly better than yesterday, then you're doing great. You don't need to be your ideal of perfection right now."*
+  *(Process Builds Confidence, 10/11/2026)* · força 4 · fala de Isabella McGuire Mayes
+  Antídoto direto para o perfeccionista.
+
+- **Você ganha a corrida, é promovido, recebe um monte de curtidas. A confiança dispara, até que a vitória já foi semana passada. Todo mundo já esqueceu o seu post. E aí você precisa desesperadamente de outra vitória, outra dose.**
+  *"You win the race, you get the promotion, you get lots of likes. The confidence spikes, until the win was last week. Everybody's moved on from your post. And so you desperately need another win, another hit."*
+  *(The Secret to Confidence That Lasts | A Bit of Optimism #Podcast, 15/11/2026)* · força 4
+  Descreve a confiança movida a vitória como dependência.
+
 - **Eu posso estar triste e feliz ao mesmo tempo. A gente pode sentir várias emoções juntas e não precisa sentir culpa por estar sentindo uma boa.**
   *"I can be sad and happy at the same time. We can have multiple simultaneous emotions and we don't have to feel guilty for having a good one."*
   *(The Silver Linings of COVID, 06/06/2022)* · força 3
@@ -609,6 +674,36 @@ Todos os 153 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Mentally Strong Worst Days, 22/09/2026)* · força 3 · fala de Amy Morin
   Saber não basta; a mudança vem quando o custo de ficar fica alto.
 
+- **É a dor que move tudo: a nossa sabotagem e o nosso sucesso.**
+  *"It's this pain that drives everything, both our sabotage and our success."*
+  *(Change That Lasts, 17/11/2026)* · força 3 · fala de Jim Curtis
+  Mesma força para os dois lados; curto e simétrico.
+
+- **É o velho ditado do AA: você é tão doente quanto os seus segredos.**
+  *"The old AA saying: you're only as sick as your secrets."*
+  *(Change That Lasts, 17/11/2026)* · força 3 · fala de Jim Curtis
+  Ditado do AA citado por Jim; resume por que esconder piora.
+
+- **Você muda a história na nossa cabeça para que a gente deixe de ser a vítima das nossas experiências e passe a ser o herói delas.**
+  *"You're changing the story in our head so that we are no longer the victims of our experiences, but the heroes of our experiences."*
+  *(Change That Lasts, 17/11/2026)* · força 3
+  Síntese do Simon para o método do convidado.
+
+- **Depois de 25 anos vivendo à base de cortisol, eu não quero passar o resto da vida assim. Eu já vi o pior da humanidade. Mas hoje eu protejo a minha paz, e levo isso muito a sério.**
+  *"After 25 years of a cortisol response, I don't want to live the rest of my life like that. I've seen the worst of humanity. But I protect my peace now, and I'm very serious about it."*
+  *(We Crave Good News. Why Don't We Watch It? | David Begnaud + Simon Sinek, 03/11/2026)* · força 3 · fala de David Begnaud
+  Repórter de tragédia escolhendo a paz dá peso à decisão.
+
+- **Quem fica ligado em notícia estressante está injetando estresse no próprio corpo. Está se deixando com raiva, se deixando paranoico.**
+  *"People who tune into stressful stories are injecting stress in their bodies. They're making themselves angry, they're making themselves paranoid."*
+  *(We Crave Good News. Why Don't We Watch It? | David Begnaud + Simon Sinek, 03/11/2026)* · força 3
+  Consumo de notícia como autoenvenenamento.
+
+- **Tem uma geração jovem chegando com uma tolerância muito baixa ao risco de tentar coisa nova. E isso hoje afeta tudo na vida deles.**
+  *"You have a young generation coming up with a very low risk tolerance to try new things. And that risk tolerance now affects everything in their lives."*
+  *(Dance Like Nobody’s Filming | Isabella McGuire Mayes + #simonsinek | A Bit of Optimism, 10/11/2026)* · força 3
+  Liga o medo de ser filmado a um traço geracional.
+
 
 ## Analogias e imagens
 
@@ -657,6 +752,26 @@ Todos os 153 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Why Saying Yes Worse, 14/07/2026)* · força 4 · fala de Alex Simon
   Burnout é acúmulo de autotraições, não só cansaço.
 
+- **Bailarinas treinam a vida inteira por uma coisa que elas sabem que nunca vão alcançar. Toda aula, todo ensaio, todo espetáculo termina do mesmo jeito: imperfeito.**
+  *"Ballerinas train their entire lives to strive for something they know they'll never reach. Every class, every rehearsal, every performance ends the same way: imperfect."*
+  *(Process Builds Confidence, 10/11/2026)* · força 4
+  O balé como caso extremo que ensina a amar o processo.
+
+- **O barulho nas folhas, que pode ser um tigre-dentes-de-sabre, importa mais do que o pôr do sol bonito. Um te mantém vivo e o outro é só agradável.**
+  *"The rustle in the leaves that could be a saber-tooth tiger is more important than the beautiful sunset. One keeps you alive and the other one is just nice."*
+  *(We Crave Good News. Why Don't We Watch It? | David Begnaud + Simon Sinek, 03/11/2026)* · força 4
+  Explica em uma imagem por que notícia ruim prende mais.
+
+- **Dá pra passar o dia inteiro no recital de órgãos: a lista do que não funciona mais.**
+  *"You can go all day with the organ recital of what's not working."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 3 · fala de Kerry Burnight
+  Trocadilho que nomeia a conversa de reclamação sobre saúde.
+
+- **Os picos e vales de vencer continuam existindo. Você ainda sente o barato quando ganha. Mas o vale não é fundo. Você desce para um platô mais alto.**
+  *"The peaks and valleys of winning still exist. You still get the hit when you win. But the valley is not deep. You come down to a higher plateau."*
+  *(Process Builds Confidence, 10/11/2026)* · força 3
+  Imagem visual do que o processo faz com a confiança.
+
 
 ## Casos e histórias
 
@@ -679,6 +794,11 @@ Todos os 153 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"The athletes all gave the same answer. No, I'm excited. Nervousness and excitement: your heart starts pounding, your hands get clammy, you start envisioning the future."*
   *(Thoughts Make You Sick, 09/06/2026)* · força 5
   O mesmo sinal físico pode ser lido como medo ou como empolgação.
+
+- **Uma bailarina de 12 anos, estrela do Instagram, perdeu uma competição e pediu chorando para a mãe: por favor, não posta isso, eu não quero que meus seguidores saibam que eu falhei.**
+  *"A 12-year-old Instagram star ballerina didn't win a competition, and she said, crying, to her mother: please don't post this, I don't want my followers to know that I failed."*
+  *(Process Builds Confidence, 10/11/2026)* · força 5 · fala de Isabella McGuire Mayes
+  Cena concreta e incômoda que mostra o custo de viver de resultado.
 
 - **O Lionel Richie diz que a diferença entre o herói e o covarde não é ter ou não ter medo. Os dois sentem medo. Um dá um passo à frente, o outro dá um passo atrás.**
   *"Lionel Richie says the difference between the hero and the coward is not the presence or absence of fear. They both feel fear. One steps forward and the other steps back."*
@@ -775,6 +895,16 @@ Todos os 153 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Get Better at Love, 15/09/2026)* · força 4
   Ser completo inclui sentir emoções difíceis.
 
+- **Quem engole a história de que velho é igual a ruim vive, em média, sete anos e meio a menos do que quem entende que envelhecer também traz coisa boa.**
+  *"If we drink the Kool-Aid that old equals bad, we live on average 7.5 years less than people who understand that there are good things that come with growing older."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4 · fala de Kerry Burnight
+  Número forte (pesquisa de Yale, segundo ela; conferir).
+
+- **Eu pus o dedo na cara dele e disse: você me põe naquele avião. Eu não falo assim com ninguém. Eu virei uma pessoa que eu não sou.**
+  *"I put my finger in his face and said: you get me on that plane. I don't talk to people that way. I became a person that I am not."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 4
+  Confissão que mostra o que o medo faz com qualquer um.
+
 - **Ele pedia um ato aleatório de gentileza por semana. Não dar um sanduíche que você não quer, mas escutar. Algo que tire alguma coisa de você. Ele salvou a minha vida.**
   *"He asked for one random act of kindness a week. Not giving a sandwich you don't want, but listening. Something that takes something out of yourself. He saved my life."*
   *(Why Giving Is the Best Therapy | A Bit of Optimism #Podcast, 11/12/2025)* · força 3 · fala de Joan Howard
@@ -784,3 +914,4 @@ Todos os 153 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"I needed to take accountability. I hated myself, and I didn't want to fight for myself anymore, and this almost delusional confidence that I'd always had was gone."*
   *(Molly's Game, 09/05/2023)* · força 2 · fala de Molly Bloom
   Assumir responsabilidade começa quando a autoconfiança desmorona.
+

@@ -1,6 +1,6 @@
 # Perguntas e respostas — IA e Futuro (1/1)
 
-Fichas IA-001 a IA-012. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
+Fichas IA-001 a IA-015. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
 
 ---
 ## IA-001 — Quais empregos a IA vai afetar, e devo ter medo?
@@ -352,3 +352,96 @@ Fichas IA-001 a IA-012. Cada ficha traz a pergunta, as formas parecidas de pergu
 **Princípio.** A IA pode superar humanos em informação, mas o que transforma e cuida das pessoas é a presença humana.
 
 **Fonte.** *(Limits Are Learned, 01/09/2026)* — `transcricoes/texto/20260901-your-limits-are-learned-and-they-can-be-unlearned.txt`
+
+---
+## IA-013 — Qual é a responsabilidade do líder com o time num momento de disrupção como a IA, quando nem ele tem as respostas?
+
+**Também perguntam assim:**
+  - Como conduzir o time na adoção de IA sem gerar pânico?
+  - Devo esperar ter um plano antes de falar de IA com a equipe?
+  - Como ser transparente quando não sei o que vai acontecer?
+  - Como fazer uma reestruturação dar certo?
+
+**Quem perguntou.** Pergunta do entrevistador (não identificado; executivo da empresa anfitriã) no palco de uma conferência para cerca de 2.500 líderes de RH. Quem responde é o Simon. São duas perguntas seguidas: a responsabilidade na disrupção e, depois, como ser transparente sem ter as respostas.
+
+**A resposta, completa:**
+
+1. Há três grupos: quem gosta de disrupção, quem espera para ver e quem teme, porque o status quo lhe serviu bem. Comece chamando os early adopters e dando chance de experimentar.
+2. O erro é dizer 'esperem, vamos entender e depois contamos'. Isso cria mais ansiedade.
+3. Como é o grande desconhecido, há espaço enorme para testar e não existe resposta errada. O discurso: seja a lâmpada, a internet ou a prensa, isso está acontecendo; concordar ou não é irrelevante; a pergunta é como queremos que aconteça. Estamos estudando como todo mundo, e queremos ouvir quem quer testar algo.
+4. Deixe tentar e reportar. Vai dar certo e errado, por isso se chama experimento. Quanto mais incluídas, menos as pessoas temem.
+5. Ajuste a expectativa: não existe home run em reestruturação; o melhor gestor de mudança do mundo bate uma tripla. Sempre haverá quem obstrua, por razões boas e ruins.
+6. Lembre que cada pessoa está tentando entender como aquilo a afeta. Ela não liga para a eficiência daqui a cinco anos; liga para como vai ser a segunda-feira dela.
+7. Sobre transparência: ser autêntico é ser honesto assumindo a situação. A mesma frase ('não faço ideia de como vai ser, talvez alguns percam o emprego, mas acho que é uma oportunidade de experimentar') dita encolhido assusta; dita com firmeza, inspira.
+8. As pessoas não seguem quem sabe tudo; seguem a confiança de quem consegue conduzi-las pelo desconhecido.
+
+**Frases originais:**
+  - *"Telling people to wait is the worst thing we can do."*
+  - *"There's no such thing as a home run in a restructure. If you're the best change manager in the world, you'll hit a triple."*
+  - *"They don't care about efficiencies five years from now. They care about: what does my Monday look like?"*
+
+**Princípio.** Na incerteza, inclua as pessoas no experimento e fale com firmeza do que não sabe: esperar em silêncio é o que mais assusta.
+
+**Fonte.** *(Leading Through Complexity Pt1, 04/11/2026)* — `transcricoes/texto/20261104-leading-through-complexity-part-1-simon-sinek.txt`
+
+---
+## IA-014 — O que muda na dinâmica de um time quando alguns dos 'colegas' são agentes de IA?
+
+**Também perguntam assim:**
+  - Como usar a IA nas decisões da empresa?
+  - Devo ser data driven?
+  - Posso deixar a IA decidir por mim?
+  - Como tratar um agente de IA dentro do time?
+
+**Quem perguntou.** Pergunta do entrevistador (não identificado; executivo da empresa anfitriã) no palco de uma conferência para cerca de 2.500 líderes de RH. Quem responde é o Simon, que começa dizendo que acha a pergunta difícil e engraçada.
+
+**A resposta, completa:**
+
+1. Ele diz que não sabe o que muda: sempre pusemos ferramentas poderosas no trabalho. O arado fez um homem com um boi cuidar do campo que pedia três com pás, em uma hora em vez de um dia.
+2. O risco real ele explica por um princípio de que esquece o nome: a métrica vira a meta. A nota existe para medir o aprendizado e o aluno passa a só querer a nota; a receita existe para indicar se o cliente vê valor e a empresa passa a só querer bater o número.
+3. Daí a regra: seja informado por dados, não guiado por dados. 'Os dados dizem, então faremos' está errado; o dado é só um ponto de informação.
+4. É o mesmo mau uso que se faz de advogados: 'o jurídico disse que não podemos'. Advogado não decide, aconselha sobre risco; a decisão é sua.
+5. Quem diz 'o advogado disse', 'a métrica disse' ou 'a IA disse' abdica da própria responsabilidade, que é decidir.
+6. O jeito certo de ver a IA: um funcionário com a melhor memória da equipe, presente em toda reunião, com todos os dados e cinco anos de histórico na ponta da língua. Você quer o conselho dele, e a decisão continua sua.
+7. Quem usa a IA para orientar decisões vai melhor do que quem faz o que o computador manda, que é mentalidade finita.
+8. O palpite dele: empresa que decide pelos dados não tem visão. Sem visão, só existe o trimestre na frente do nariz, e isso se desgasta com o tempo, com certeza na cultura.
+
+**Frases originais:**
+  - *"It's important to be data informed. You shouldn't be data driven."*
+  - *"Lawyers don't make decisions. They advise on risk. You get to make the decision."*
+  - *"Don't you want that employee on your team to give you advice? But the decision is still yours."*
+
+**Princípio.** IA, dados e advogados aconselham; decidir é responsabilidade de quem lidera, e só quem tem visão consegue usar o dado sem obedecer a ele.
+
+**Fonte.** *(Leading Through Complexity Pt2, 06/11/2026)* — `transcricoes/texto/20261106-leading-through-complexity-part-2-simon-sinek.txt`
+
+---
+## IA-015 — Vale a pena tentar prever o que a IA vai fazer com os empregos e com a cultura da empresa?
+
+**Também perguntam assim:**
+  - A IA vai acabar com os empregos de escritório?
+  - Quem deve ter medo da IA?
+  - Em que devo investir enquanto a IA avança?
+  - O que vai acontecer com o trabalho manual na era da IA?
+
+**Quem perguntou.** Pergunta do entrevistador (não identificado; executivo da empresa anfitriã) no palco de uma conferência para cerca de 2.500 líderes de RH. Quem responde é o Simon. Resposta dada em 11/2026; é opinião datada.
+
+**A resposta, completa:**
+
+1. Ele diz que não consegue prever, e que as previsões são hilárias: dois anos antes diziam que nossos filhos estudariam para ser prompt engineers, e em um ano o emprego deixou de existir.
+2. O que dá para dizer: haverá coisas ruins, disrupção, um período de incerteza e gente perdendo o emprego, como na internet e na robótica. Vai atingir sobretudo o trabalho do conhecimento.
+3. O 'palanque' dele: nos anos 70 e 80, os robôs chegaram às fábricas, os operários temeram pelo emprego, e as finanças e o colarinho branco responderam 'é o futuro, meu bem, adapte-se, requalifique-se'. O pêndulo volta.
+4. Encanador, carpinteiro e mecânico não temem a IA. Quem teme é o trabalhador do conhecimento que achava ser melhor que eles. Para esse, a resposta agora é a mesma: é o futuro, requalifique-se.
+5. Ele aposta numa 'sangria' no mundo do conhecimento e num renascimento do trabalho manual qualificado e do artesão, cujo saber vem de anos de experiência e intuição. No fim, o pêndulo para no meio.
+6. Conselho a quem vive de conhecimento: arrume um hobby manual, não porque vá perder o emprego, mas porque esse outro jeito de pensar vai valer mais do que imaginamos.
+7. Se 80% dos empregos de hoje não existiam há 30 anos, 80% dos de daqui a 30 são inconcebíveis; então por que prever?
+8. A única coisa em que vale dobrar a aposta é gente: ensinar human skills (conversas difíceis, dar e receber feedback, liderança). As organizações que fizerem isso vão durar e prosperar.
+
+**Frases originais:**
+  - *"These predictions are hilarious."*
+  - *"Your plumber doesn't fear AI. The people who fear AI are the knowledge workers who literally thought they were better than the blue-collar world."*
+  - *"The one thing we have to double down on is people."*
+
+**Princípio.** Ninguém sabe prever o efeito da IA; o que se pode fazer é investir no que não muda, as habilidades humanas.
+
+**Fonte.** *(Leading Through Complexity Pt2, 06/11/2026)* — `transcricoes/texto/20261106-leading-through-complexity-part-2-simon-sinek.txt`

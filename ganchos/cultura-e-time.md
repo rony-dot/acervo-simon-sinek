@@ -1,6 +1,6 @@
 # Banco de ganchos — Cultura e Time
 
-Todos os 108 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/cultura-e-time.md`.
+Todos os 146 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/cultura-e-time.md`.
 
 
 ## Aberturas — para a primeira frase do vídeo
@@ -39,6 +39,16 @@ Todos os 108 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"I don't believe in telling people: give me your best ideas. That's too much pressure. I want your worst ideas."*
   *("I Want Your Worst Ideas", 26/07/2026)* · força 4
   Tirar a pressão libera a criatividade.
+
+- **Quando a gente fica fisicamente separado e não conversa, vira nós e eles. A gente culpa o outro lado por todos os problemas.**
+  *"When we are physically separated and we don't talk, it becomes us and them. We blame the other side for all the problems."*
+  *(Relearning How to Connect, 23/10/2026)* · força 4
+  Diagnóstico de silo que qualquer empresa reconhece na hora.
+
+- **A gente acha que trabalho e casa são coisas separadas. Não são. Os dois estão ligados de um jeito que não dá para desfazer.**
+  *"We think work and home are separate. They're not. They're inextricably linked."*
+  *(Work and Home Linked, 25/11/2026)* · força 4
+  Abre negando uma crença comum em três frases curtas.
 
 - **A maioria das empresas não tem paciência pra deixar as pessoas crescerem.**
   *"Most companies don't have the patience for their people to grow."*
@@ -105,6 +115,11 @@ Todos os 108 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"Invariably, this person is rarely the highest individual performer. But their existence on the team makes for a higher performing team."*
   *(Identify the Best Employees, 31/07/2026)* · força 5
   Valor para o time não aparece nas métricas individuais.
+
+- **Não é que os Navy SEALs tenham coragem de fazer loucuras. Eles têm mais medo de decepcionar os companheiros do que de morrer.**
+  *"It's not that Navy SEALs have courage to do crazy things. They fear letting down their teammates more than death."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 5
+  Redefine coragem como vínculo, com uma imagem extrema.
 
 - **Antes de cortar gente, que é o caminho fácil, diga pra empresa: essa é a realidade. Se continuarmos assim, todo mundo perde o emprego. Onde a gente acha o dinheiro?**
   *"Before cutting the people, which is the easy one, say to the company: here's the reality. If we continue on this path, all of us lose our jobs. Where can we find the money?"*
@@ -191,6 +206,26 @@ Todos os 108 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(What Do Your Colleagues Think of You?, 05/09/2026)* · força 4
   Valor real está em elevar o grupo.
 
+- **Acreditar que, só de aparecer pra trabalhar, eu vou virar um pai melhor, um amigo melhor, um marido melhor. Só por causa do trabalho?**
+  *"The belief that simply because I'm showing up to work, I'm going to be a better parent, a better friend, a better spouse. Just because of work?"*
+  *(Hard to Be Human, 21/10/2026)* · força 4
+  Inverte a ideia de que o trabalho tira da vida pessoal.
+
+- **Se você está do outro lado de um 'sim, se', tudo o que você escuta é sim. E isso dá uma força enorme.**
+  *"If you're on the receiving end of yes if, all you're hearing is yes. Which is incredibly empowering."*
+  *(Disney's Yes If, 20/11/2026)* · força 4
+  Revela por que a mesma objeção, dita de outro jeito, motiva em vez de travar.
+
+- **O engraçado do meu trabalho é que eu falo de times de alto desempenho, e aí as pessoas pegam e tentam aplicar a indivíduos.**
+  *"What I think is so funny about my work is that I talk about high-performing teams, and then people take it and try to apply it to individuals."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Aponta o erro de leitura mais comum sobre alta performance.
+
+- **É raro, eu diria até impossível, eu estar odiando e a pessoa estar feliz. É como um relacionamento. Nunca é um só, são os dois.**
+  *"It's rare, I'll even go so far as impossible, that I really hate it and they're happy. It's like a relationship. It's never one person, it's both."*
+  *(Earn Their Trust, 14/10/2026)* · força 4
+  Tira a culpa de quem demite: a infelicidade é mútua.
+
 - **Agora que os millennials estão virando líderes, eles estão reclamando dos millennials. E da geração Z também. Eu adoro essa ironia.**
   *"As Millennials are entering leadership positions, they're complaining about Millennials. They're also complaining about Gen Z. I just appreciate the irony so much."*
   *(Millenial-led Cultural Shifts?, 03/02/2023)* · força 3
@@ -205,6 +240,11 @@ Todos os 108 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"People who never work on weekends or evenings: very high flight risk, because they're bored and not engaged."*
   *(Should You Tell Your Employees Not To Work on Weekends?, 30/08/2026)* · força 3
   Monitorar a frequência e perguntar 'você está bem?'.
+
+- **Os jovens são viciados em tecnologia, mas nós também somos. Eles não são obcecados por tecnologia. São eles que estão guardando o celular quando estão com os amigos.**
+  *"Younger people are technology addicted, but so are we. They're not technology obsessed. They're the ones putting their phones away with their friends."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 3
+  Desfaz um rótulo comum sobre a geração mais nova.
 
 
 ## Frases de veredito
@@ -354,6 +394,46 @@ Todos os 108 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Turn Coworkers Into Community, 05/10/2026)* · força 4
   Conexão presencial gera empatia para quando as coisas derem errado.
 
+- **É o amor de fazer do outro o herói. É o amor de dar o crédito. É isso que faz um time de alto desempenho ter alto desempenho.**
+  *"It's the love of making somebody else the hero. It's the love of giving away the credit. That's what makes high-performing teams high performing."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Explica alta performance por afeto, não por talento.
+
+- **Um time de gente mediana com um objetivo comum sempre vai superar um time dos sonhos.**
+  *"A team of middle performers with a common goal will always outperform a dream team."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Tese forte e fácil de lembrar sobre montar equipes.
+
+- **Trabalho é humano. Chama-se companhia justamente porque é um grupo de pessoas.**
+  *"Work is human. The reason they call it a company is it is a group of people."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Etimologia simples que recentra a empresa nas pessoas.
+
+- **A gente critica, mas não critica você. A gente quer melhorar o trabalho. Somos nós contra o problema, não nós uns contra os outros.**
+  *"We are criticizing, but we're not criticizing you. We want to make this better. It's us versus the problem, not us versus each other."*
+  *(Can't Incentivize Performance, 29/10/2026)* · força 4
+  Resume a regra que faz o feedback funcionar.
+
+- **Se o ambiente em que você treina gira em torno do medo, a sua performance também vai girar. Você vai ter um medo enorme de falhar.**
+  *"If your process environment is circled around fear, then so will your performance be. You will have a massive fear of failure."*
+  *(Process Builds Confidence, 10/11/2026)* · força 4 · fala de Isabella McGuire Mayes
+  Liga cultura de medo a resultado inconsistente.
+
+- **Você não quer colocar os mais seniores na torre de marfim, chegar às respostas e depois avisar todo mundo do que vai acontecer. Não faça isso.**
+  *"You don't want to put the most senior people in your ivory tower, come up with the answers and then tell everybody what's going to happen. Do not do that."*
+  *(The Power of Hackathons | Simon Sinek, 14/11/2026)* · força 4
+  Proibição direta ao jeito mais comum de decidir.
+
+- **Nenhuma receita de curto prazo vale a violação dos nossos valores.**
+  *"No amount of short-term revenue is worth violating our values."*
+  *(My Favorite Definition of Culture | Simon Sinek, 28/11/2026)* · força 4
+  Frase de princípio pronta para citar.
+
+- **Se você é o tipo de líder que esmaga qualquer pergunta sobre os nossos valores, não tem lugar pra você nesta empresa.**
+  *"If you're the kind of leader that squashes any kind of questions about our values, there's no place for you in this company."*
+  *(My Favorite Definition of Culture | Simon Sinek, 28/11/2026)* · força 4
+  Mostra o que é cobrar valores de verdade.
+
 - **Pode falar o quanto quiser do que espera das pessoas: se nada reconhece e recompensa esses comportamentos, você só vai ter os que são recompensados.**
   *"For all the talk of what we want our people to do, if there's no program that recognizes and rewards those behaviors, you're only going to get the ones that are rewarded."*
   *(Rewards and Recognition, 24/08/2022)* · força 3
@@ -389,6 +469,56 @@ Todos os 108 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Why Saying Yes Worse, 14/07/2026)* · força 3
   Limite saudável é gerenciar expectativas em equipe, não recusar tudo.
 
+- **A gente é o mesmo ser humano dentro e fora do trabalho. A única diferença é a roupa que eu visto e a mesa em que eu sento. Sou eu.**
+  *"We're the same human beings at work or outside of work. The only difference is the clothes I wear, the table I sit at. It's me."*
+  *(Hard to Be Human, 21/10/2026)* · força 3
+  Imagem simples (roupa e mesa) para uma tese repetida.
+
+- **Que tragédia se as pessoas só ficam juntas enquanto tem conteúdo no palco e, na hora do intervalo, cada uma vai olhar o celular.**
+  *"What a tragedy if they're only sitting together while there's content on the stage, and as soon as there's a break they all go off and look at their phones."*
+  *(Relearning How to Connect, 23/10/2026)* · força 3
+  Cena que todo organizador de evento já viu.
+
+- **Conheça gente de outras áreas da empresa. Porque, quando der errado ou tiver um mal-entendido, você pega o telefone e liga pra alguém que você conhece.**
+  *"Meet people you don't know across the company. Because when things go wrong or there's misunderstandings, you can pick up the phone and call somebody you know."*
+  *(Relearning How to Connect, 23/10/2026)* · força 3
+  Dá a razão prática para o encontro presencial.
+
+- **Eu quero que todo mundo, até quem deu ideia ruim, sinta que está contribuindo. É isso que cria trabalho em equipe.**
+  *"I want everybody, even people with bad ideas, to feel like they're contributing. That's what creates teamwork."*
+  *(Disney's Yes If, 20/11/2026)* · força 3
+  Desloca o objetivo do brainstorm: da ideia para o time.
+
+- **Eu gosto de ideia pela metade, porque dá para construir em cima da ideia pela metade de outra pessoa.**
+  *"I like half-baked ideas, because I can build on somebody else's half-baked idea."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 3
+  Dá permissão para mostrar ideia inacabada.
+
+- **Eu acho que o comportamento deles está correto. Eu faria igual.**
+  *"I think their behaviors are correct. I would do the same."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 3
+  Simon tomando o lado dos jovens, sem rodeio.
+
+- **Quando a gente está bem, trata bem os outros. E quando está estressado, mal ou ansioso, trata mal os outros.**
+  *"When we feel good, we treat people well. And when we feel stressed or bad or anxious, we treat other people badly."*
+  *(Work and Home Linked, 25/11/2026)* · força 3
+  Regra simples que explica o efeito em cascata.
+
+- **Eu chamo os meus intensivos pras crianças de laboratório de balé. Eu quero que elas errem. E muitas saem bem mais confiantes, porque o foco está em aprender, não em ganhar.**
+  *"I call my intensives for the kids the ballet lab. I want them to make mistakes. And they often leave feeling a lot more confident, because the focus is on learning and not winning."*
+  *(Dance Like Nobody’s Filming | Isabella McGuire Mayes + #simonsinek | A Bit of Optimism, 10/11/2026)* · força 3 · fala de Isabella McGuire Mayes
+  Ambiente sem prêmio que produz confiança; vale para times.
+
+- **Eu adoro um hackathon. E acho que eles são subestimados nas empresas em geral.**
+  *"I love a hackathon. And I think they are underappreciated in general business."*
+  *(The Power of Hackathons | Simon Sinek, 14/11/2026)* · força 3
+  Abre o tema com uma preferência clara e inesperada.
+
+- **Operadores e visionários na mesma sala, duas ou quatro pessoas. Vocês sentam com um quadro branco e resolvem no braço. Todo mundo pode falar fora da vez, e qualquer um pode contribuir com qualquer coisa.**
+  *"Operators and visionaries in the same room, two people or four people. You sit there with a whiteboard and you muscle it through. Everybody's allowed to speak out of turn, and anybody can contribute anything."*
+  *(The Power of Hackathons | Simon Sinek, 14/11/2026)* · força 3
+  Receita prática do formato da reunião.
+
 - **Ninguém sabe como vai ser o trabalho, e quem faz grandes previsões também não sabe. A única coisa que eu afirmo com segurança que veio pra ficar é a flexibilidade.**
   *"Nobody knows what work is going to look like, and anybody making a grand prediction doesn't know either. The only thing I can confidently say is here to stay is flexibility."*
   *(What Will Be 2023's workplace Trends?, 30/12/2022)* · força 2
@@ -402,10 +532,30 @@ Todos os 108 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Difficulty Is The Test, 04/06/2024)* · força 5
   A dificuldade é o verdadeiro teste de um time.
 
+- **Existe uma diferença entre tirar férias e ir trabalhar a partir da praia.**
+  *"There's a difference between taking a vacation and commuting from a beach."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 5
+  Imagem que todo mundo reconhece na hora.
+
 - **No esporte ninguém treina vencer. Treina jogada.**
   *"In sports nobody practices winning. You practice plays."*
   *(Grit with Angela Duckworth, 03/02/2026)* · força 4
   Meça a execução das jogadas, não o placar.
+
+- **Sobra tempo para dizer não. É como quando alguém quer pedir uma coisa e pensa: vão dizer não. Então deixa dizerem. Não diga não por eles.**
+  *"There's plenty of time to say no. It's like when somebody wants to ask for something and thinks: they're going to say no. Well, let them say no. Don't say no for them."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Serve para ideias e para a vida: não se autocensure.
+
+- **Nós nos chamamos de colegas. Eles se chamam de irmão e irmã. E essa relação é de verdade.**
+  *"We call each other colleagues and coworkers. They call each other brother and sister. And that relationship is real."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 4
+  Contraste de vocabulário que mostra a diferença de vínculo.
+
+- **Gostar é racional. Amar é emocional. 'Você ama sua mulher?' 'Gosto muito dela.' Não é a mesma coisa.**
+  *"Like is rational. Love is emotional. 'Do you love your wife?' 'I like her a lot.' Those are not the same thing."*
+  *(Good vs Bad Management, 13/11/2026)* · força 4
+  Piada que fixa a diferença entre gostar e amar o trabalho.
 
 - **Eu posso confiar minha vida a você. Mas confio meu dinheiro ou minha esposa?**
   *"I may trust you with my life, but do I trust you with my money or my wife?"*
@@ -550,6 +700,36 @@ Todos os 108 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(What Do Your Colleagues Think of You?, 05/09/2026)* · força 4
   A aprovação da tribo vale mais que a de um chefe.
 
+- **E se a gente fizesse isso? E você não pode responder: não vai dar, é caro demais. Você responde: sim, se a gente achar o orçamento.**
+  *"Hey, what if we did this? And you can't say, well, that wouldn't really work because it's too expensive. You say, yes, if we can find the budget."*
+  *(Disney's Yes If, 20/11/2026)* · força 4
+  Mostra a técnica em uma troca de frases que qualquer um pode copiar.
+
+- **Se eu receber um e-mail de trabalho seu enquanto você está de férias, eu te tiro do bônus.**
+  *"If I get a work email from you while you're on vacation, I take you out of the bonus pool."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Regra concreta e radical, com incentivo alinhado.
+
+- **Eu conversei com os guerreiros mais casca-grossa e pergunto: o que faz vocês serem bons no que fazem? E eles respondem: amor.**
+  *"I've talked to the hardest of hardcore warriors and I ask: what is it that makes you good at what you do? And they say: love."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 4
+  Resposta inesperada de quem menos se espera.
+
+- **Naquele hotel, eu fico abaixo do radar, só quero passar o dia e pegar meu salário. Só no Four Seasons eu sinto que posso ser eu mesmo.**
+  *"At that hotel, I keep my head below the radar and I just want to get through the day and collect my paycheck. Only at the Four Seasons do I feel I can be myself."*
+  *(Good vs Bad Management, 13/11/2026)* · força 4
+  Fala do barista Noah, relatada por Simon: o mesmo funcionário em dois ambientes.
+
+- **Eu sentei com o chefe de treinamento dos Fuzileiros Navais americanos. Veterano de combate. Se você pergunta qual é o segredo dos fuzileiros, ele diz, literalmente: o segredo dos fuzileiros é o amor.**
+  *"I sat down with the head of training for the United States Marine Corps. He's a combat veteran. If you ask him what is the secret of the Marine Corps, he literally says: the secret of the Marine Corps is love."*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  A palavra 'amor' na boca de quem menos se espera.
+
+- **Aquele funcionário júnior levou uma bronca do chefe por ter levantado o assunto na reunião. A alta liderança ficou sabendo, e demitiu aquele chefe.**
+  *"That junior person was chewed out by their boss for bringing it up in the meeting. Senior leadership found out that's what happened, and they fired that leader."*
+  *(My Favorite Definition of Culture | Simon Sinek, 28/11/2026)* · força 4
+  Virada: quem é punido é o chefe que calou a pessoa.
+
 - **Nos Fuzileiros Navais, eles tiram os melhores da linha de frente pra passar um tempo no recrutamento, pra que quem melhor encarna os valores decida quem entra.**
   *"In the Marine Corps, they take their best and brightest off the front lines to do a tour in recruiting, so the people who best embody the values decide who gets in."*
   *(About New Hires..., 13/02/2023)* · força 3
@@ -559,3 +739,14 @@ Todos os 108 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"We do it as a group. We're done every week perfectly with no mistakes in about 30 seconds."*
   *(Chaotic World Part 3, 05/08/2026)* · força 3
   Pontos de vista diferentes aceleram a solução de problemas.
+
+- **Eles criaram um curso de escuta. Por razão de negócio. E quem fez voltou dizendo: minha relação com meus filhos melhorou, meu casamento melhorou.**
+  *"They implemented a listening course. It was done for business reasons. And the response from those who took it was: my relationship with my kids is better, my marriage is better."*
+  *(Hard to Be Human, 21/10/2026)* · força 3
+  Caso real (Barry-Wehmiller) com resultado inesperado.
+
+- **Eu tiro todos os prêmios, de propósito. Você pode cair na minha frente. Tudo bem. Você não precisa me impressionar. Não precisa me provar nada.**
+  *"I very intentionally remove all prizes. You can fall over in front of me. That's fine. You don't need to impress me. You don't need to prove anything to me."*
+  *(Process Builds Confidence, 10/11/2026)* · força 3 · fala de Isabella McGuire Mayes
+  Como se desenha um ambiente em que as pessoas arriscam.
+

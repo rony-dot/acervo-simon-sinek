@@ -1,6 +1,6 @@
-# Perguntas e respostas — Otimismo e Vida (1/1)
+# Perguntas e respostas — Otimismo e Vida (1/2)
 
-Fichas OV-001 a OV-013. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
+Fichas OV-001 a OV-015. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
 
 ---
 ## OV-001 — Como trazer o serviço de volta para o centro da sociedade?
@@ -384,3 +384,64 @@ Fichas OV-001 a OV-013. Cada ficha traz a pergunta, as formas parecidas de pergu
 **Princípio.** Todo ganho tem custo e toda perda tem benefício; enxergar os dois lados mantém humildade e esperança.
 
 **Fonte.** *(Mentally Strong Worst Days, 22/09/2026)* — `transcricoes/texto/20260922-what-mentally-strong-people-do-on-their-worst-days.txt`
+
+---
+## OV-014 — Vale a pena investir tanto em viver mais? O que está errado na obsessão por longevidade?
+
+**Também perguntam assim:**
+  - Suplemento, banho gelado e VO2 máximo fazem sentido?
+  - Por que os gurus da longevidade não parecem felizes?
+  - O que importa mais: viver muito ou viver bem?
+  - O que é joyspan?
+
+**Quem perguntou.** Simon pergunta a Kerry Burnight, gerontologista, por que o movimento da longevidade se perdeu. A primeira parte da resposta é DELA; Simon acrescenta dois diagnósticos próprios (marcados).
+
+**A resposta, completa:**
+
+1. Simon parte de uma observação: conheceu líderes do movimento da longevidade e vários não lhe pareceram felizes; ninguém pergunta para que servem os anos a mais.
+2. [Kerry Burnight] Há três medidas: lifespan (quantos anos), healthspan (quantos com saúde e cognição) e joyspan (quantos aproveitando a vida). As três andam na mesma direção.
+3. [Kerry Burnight] O movimento se perdeu por falta de humildade: virou esporte competitivo, 'vou ganhar de você parecendo mais jovem', um jogo finito. Ninguém vai nunca morrer nem nunca envelhecer. Viver muito não é para ficar bem no caixão.
+4. [Simon] Entrou dinheiro: quase todo líder do movimento tem algo para vender (dieta, workshop, suplemento, barrinha) e precisa provar que o sistema dele ganha do outro.
+5. [Simon] Entrou o vício do mensurável: calorias, repetições, miligramas e anos são fáceis de contar; alegria, dar e conexão são difusos, e por isso parecem mais difíceis ou menos importantes. Os fuzileiros chamam essa parte de 'the intangibles' e dizem que a mágica está nela.
+6. [Simon] O dado que ele ouviu do CEO da GlycanAge: muita gente do movimento sai no teste de inflamação mais velha que a idade cronológica, porque tem estilo de vida ótimo e estresse péssimo. Vai bem quem treina e come direito sem obsessão e tem propósito.
+7. [Simon, respondendo a como promover os intangíveis] Falar do assunto, convidar em vez de culpar, e lembrar que intangível também dá trabalho e tem passo tangível: é preciso esforço para fazer amigos e para se adaptar.
+
+**Frases originais:**
+  - *"If we're going to live all these extra years, what are they actually for?"*
+  - *"We've made longevity a competitive sport."*
+  - *"Because they're hard to measure, some people think they're hard to do, or less important."*
+
+**Princípio.** Vida longa e corpo saudável sem alegria é um banquinho de duas pernas; o que não se mede (propósito, dar, conexão) é o que dá sentido aos anos a mais.
+
+**Fonte.** *(Best Years Yet to Come, 27/10/2026)* — `transcricoes/texto/20261027-how-to-make-sure-your-best-years-are-yet-to-come-gerontologi.txt`
+
+---
+## OV-015 — Como avaliar, de tempos em tempos, se estou vivendo e envelhecendo bem?
+
+**Também perguntam assim:**
+  - Que perguntas me fazer no meu aniversário?
+  - Quais hábitos internos fazem alguém chegar feliz aos 100?
+  - Existe um checklist para qualidade de vida além da saúde física?
+  - Como é envelhecer bem na prática?
+
+**Quem perguntou.** Simon pede a Kerry Burnight, gerontologista, o exemplo de alguém que envelhece como ela gostaria; quem RESPONDE é Kerry, com a história da mãe e o método dela. Simon só resume no fim.
+
+**A resposta, completa:**
+
+1. [Kerry Burnight] O exemplo é a mãe dela, que fará 98 anos. Vivia presa à aparência em Newport Beach; depois de viuvez, falência e a leucemia de um filho, escolheu cultivar o lado de dentro, já no fim dos 70, começo dos
+80.
+2. [Simon] Ele esperava ouvir 'aos 50': ela mudou quase no último minuto e é, com certeza, mais feliz aos 98 do que seria no outro caminho.
+3. [Kerry Burnight] Use o aniversário para três perguntas, que formam AGE. A de adapt: como estou vivendo, como caminho com o que mudou sem eu querer?
+4. G de give: o que é meu para dar e o que estou dando? Os idosos mais felizes reconhecem que têm o que dar e acham um jeito; quem acredita que vale menos para de dar.
+5. E de emotional connection: com quem estou caminhando? Por quem apareço de verdade, para quem ligo com boa notícia e num momento nada glamouroso?
+6. [Kerry Burnight] No livro, são quatro verbos, porque dão trabalho: growing, connecting, adapting, giving. Dar inclui saber receber. Quem ela atende e gosta da vida aos cem faz os quatro, em práticas pequenas.
+7. [Simon] Não há ordem, como braço, perna e core na academia: faça todos em algum momento.
+
+**Frases originais:**
+  - *"How am I living? What am I giving? Who am I walking with?"*
+  - *"The happiest older people are people who recognize that they have things to give and then find ways to give it."*
+  - *"Joy span is how you walk with the hard parts."*
+
+**Princípio.** Qualidade de vida se treina como o corpo: adaptar-se, dar, conectar e crescer, um pouco de cada, a vida inteira.
+
+**Fonte.** *(Best Years Yet to Come, 27/10/2026)* — `transcricoes/texto/20261027-how-to-make-sure-your-best-years-are-yet-to-come-gerontologi.txt`

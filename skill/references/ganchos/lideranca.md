@@ -1,6 +1,6 @@
 # Ganchos — Liderança
 
-Os 12 mais fortes do tema, de 202 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/lideranca.md` na raiz do repositório.
+Os 15 mais fortes do tema, de 246 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/lideranca.md` na raiz do repositório.
 
 **Crédito:** ao usar, cite o Simon Sinek (ou o convidado indicado). As adaptações em português não acrescentam ideia ao original.
 
@@ -21,6 +21,11 @@ Os 12 mais fortes do tema, de 202 garimpados nos vídeos do Simon. Cada um traz 
   *"No one wakes up in the morning and wants to be managed. People wake up in the morning and they want to be led."*
   *(Middle Managers True Leaders, 26/02/2025)*
   Processos se gerenciam; pessoas se lideram.
+
+- **Nas Forças Armadas, dão medalha para quem está disposto a se sacrificar para que os outros ganhem. Nos negócios, damos bônus para quem está disposto a sacrificar os outros para que a gente ganhe.**
+  *"In the military they give medals to people who are willing to sacrifice themselves so that others may gain. In business we give bonuses to people who are willing to sacrifice others so that we may gain."*
+  *(Leaders Eat Last Journey, 11/11/2026)*
+  Simetria perfeita; abre um vídeo sobre liderança sozinha.
 
 
 ## Perguntas que prendem
@@ -43,6 +48,11 @@ Os 12 mais fortes do tema, de 202 garimpados nos vídeos do Simon. Cada um traz 
   *(The Truth About Change, 07/03/2025)*
   A resistência não é à mudança em si, mas à ruptura súbita.
 
+- **Você joga para vencer, mas não treina para vencer. Você treina para melhorar.**
+  *"You play to win, but you don't train to win. You train to get better."*
+  *(Process Builds Confidence, 10/11/2026)*
+  Distinção nova, curta e aplicável a qualquer time.
+
 
 ## Frases de veredito
 
@@ -60,6 +70,11 @@ Os 12 mais fortes do tema, de 202 garimpados nos vídeos do Simon. Cada um traz 
   *"As a young leader I thought my credibility came from having answers to every question. Complete nonsense. The single best thing I ever learned is the confidence to say I don't know."*
   *(Middle Managers True Leaders, 26/02/2025)*
   Admitir ignorância constrói mais credibilidade do que fingir.
+
+- **Eles não ligam para o futuro. Não ligam para a eficiência daqui a cinco anos. Eles ligam para: como vai ser a minha segunda-feira?**
+  *"They don't care about the future. They don't care about efficiencies five years from now. They care about: what does my Monday look like?"*
+  *(Leading Through Complexity Pt1, 04/11/2026)*
+  Resume em uma pergunta o que todo funcionário quer saber numa mudança.
 
 
 ## Casos e histórias

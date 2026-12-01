@@ -1,6 +1,6 @@
 # Índice de perguntas — Liderança
 
-39 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
+44 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
 
 - **LI-001** O que faz de alguém um bom líder, já que fui promovido por ser bom no meu trabalho? — *definição de liderança, human skills, promoção, feedback, escuta ativa, aprendizado contínuo, cargo* → `lideranca-1.md`
 - **LI-002** Estamos sob pressão e não tenho tempo para cuidar da cultura e das pessoas. O que faço? — *falta de tempo, crise, cultura, microgestão, preparar, pressão, confiança* → `lideranca-1.md`
@@ -41,3 +41,8 @@
 - **LI-037** Como comunicar ao time uma mudança grande, como a adoção de IA, quando nem eu sei como vai terminar? — *comunicação de mudança, IA, positividade tóxica, confiança, incerteza, anúncio, transformação* → `lideranca-3.md`
 - **LI-038** O que é liderança, afinal? Ser promovido a chefe faz de mim um líder? — *definição de liderança, cargo, promoção, habilidade, responsabilidade, fundador, gestão* → `lideranca-3.md`
 - **LI-039** Como deixar de ser o fundador que precisa estar em toda reunião e aprender a delegar de verdade? — *delegar, microgerenciar, fundador, escala, platô, David Marquet, confiança, coaching* → `lideranca-3.md`
+- **LI-040** Um funcionário quebrou uma regra da empresa para fazer a coisa certa. Eu puno ou apoio? — *regra, procedimento, exceção, bom senso, nuance, desobediência civil, punição, compliance* → `lideranca-3.md`
+- **LI-041** Que frase os líderes dizem achando que inspira, mas que cai mal no time? — *elogio, reconhecimento, nós, vocês, linguagem do líder, comemoração, condescendente, conexão* → `lideranca-3.md`
+- **LI-042** Por que as empresas investem tanto em habilidade técnica e tão pouco em 'soft skills', e o que precisa mudar? — *soft skills, human skills, habilidades humanas, treinamento, RH, take yourself on, primeiro dia, carreira* → `lideranca-3.md`
+- **LI-043** Meu funcionário não está chegando na meta e eu já falei várias vezes. Como ajudar sem destruir a confiança dele? — *feedback, meta, coach, ensinar, como fazer, confiança, desenvolver pessoas, apresentar trabalho* → `lideranca-3.md`
+- **LI-044** O que acontece quando o perfeccionista vira chefe? Devo treinar meu time para ganhar? — *perfeccionismo, John Wooden, treinar, vencer, processo, medo, pressão, técnico* → `lideranca-3.md`

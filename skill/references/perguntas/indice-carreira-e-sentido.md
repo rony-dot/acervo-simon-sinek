@@ -1,6 +1,6 @@
 # Índice de perguntas — Carreira e Sentido
 
-29 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
+32 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
 
 - **CS-001** Como você cultiva a parte irracional e criativa que não cabe em análise, e como sai dos períodos de estagnação? — *criatividade, caos, ordem, maestria, estagnação, 10 mil horas, reinvenção* → `carreira-e-sentido-1.md`
 - **CS-002** Qual é o seu processo criativo? Como você pega as ideias? — *processo criativo, ideias, inspiração, caderno, surfe, capturar, escrita* → `carreira-e-sentido-1.md`
@@ -31,3 +31,6 @@
 - **CS-027** Como aprender a receber crítica sem ficar na defensiva? — *receber feedback, crítica, desconforto, geração, crescimento, hábito, defensividade* → `carreira-e-sentido-2.md`
 - **CS-028** Tenho medo de aceitar uma oportunidade fora do plano e ficar para trás na carreira. O que fazer? — *carreira, oportunidade, plano, ano sabático, risco, Ted Lasso, Amsterdã* → `carreira-e-sentido-2.md`
 - **CS-029** Como lidar com a síndrome do impostor quando me convidam para falar ou participar de algo? — *síndrome do impostor, credenciais, palco, identidade, why, convite, autoconfiança* → `carreira-e-sentido-2.md`
+- **CS-030** Meu trabalho está me adoecendo, mas eu gosto da empresa. Como mudar o que eu faço sem pedir demissão? — *transição de carreira, reinvenção, esgotamento, cargo, intraempreendedorismo, negociar com o chefe, propósito, CBS* → `carreira-e-sentido-2.md`
+- **CS-031** Preciso chegar ao fundo do poço para largar um caminho que dá dinheiro, ou dá para mudar antes de doer? — *dor, mudança, largar emprego, dinheiro e felicidade, propósito, crise, fundo do poço, riqueza relativa* → `carreira-e-sentido-2.md`
+- **CS-032** Foi o TED que lançou a sua carreira? Como você virou palestrante? — *TED, palestrante, carreira acidental, origem, Start With Why, cachê, MS Society, primeira palestra* → `carreira-e-sentido-3.md`

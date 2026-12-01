@@ -1,6 +1,6 @@
 # Banco de ganchos — Otimismo e Vida
 
-Todos os 122 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/otimismo-e-vida.md`.
+Todos os 156 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/otimismo-e-vida.md`.
 
 
 ## Aberturas — para a primeira frase do vídeo
@@ -14,6 +14,21 @@ Todos os 122 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"I genuinely believe that the more people that you can get to travel, we are more likely to achieve world peace. I'm being deadly serious."*
   *(Travel Infinite Mindset, 10/09/2025)* · força 4
   Conviver com quem é diferente nos torna mais tolerantes e pacientes.
+
+- **Eu conheci alguns desses obcecados por longevidade. E muitos deles não me pareceram pessoas particularmente felizes.**
+  *"I've met some of these longevity maxers, and a lot of them didn't strike me as particularly happy people."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4
+  Observação pessoal que desmonta um movimento da moda.
+
+- **O medo fala mais alto que a esperança.**
+  *"Fear is louder than hope."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4
+  Quatro palavras que explicam o noticiário e as redes.
+
+- **A maioria de nós só muda quando dói. A gente começa a se exercitar depois do susto de saúde. Sai do emprego depois do burnout. Tenta consertar a relação quando ela já está desmoronando.**
+  *"Most of us don't make a change until it hurts. We start exercising after the health scare. We leave the job after we burn out. We try to fix our relationship after it's already falling apart."*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  Três exemplos em que todo mundo se reconhece; abre vídeo sobre mudança.
 
 - **Eu tenho medo da morte porque gosto de viver. Odeio dar a notícia, mas isso aqui não acaba bem.**
   *"I'm scared of death because I like living. I hate to break it to you, but this doesn't end well."*
@@ -63,6 +78,21 @@ Todos os 122 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Search for Self-Love, 01/04/2025)* · força 5
   Amor-próprio se constrói como qualquer amor: aos poucos.
 
+- **Se a gente vai viver todos esses anos a mais, pra que eles servem?**
+  *"If we're going to live all these extra years, what are they actually for?"*
+  *(Best Years Yet to Come, 27/10/2026)* · força 5
+  Pergunta que ninguém do movimento faz; abre um vídeo sozinha.
+
+- **Completa essa frase: eu queria que isso nunca tivesse acontecido, mas no fundo eu fico feliz que aconteceu porque...**
+  *"Finish this sentence: I wish this never happened, but I'm secretly glad it did because..."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 5
+  Frase de completar que obriga a achar o ganho na perda.
+
+- **Por que você quer viver muito? Não é pra ficar bonito no caixão.**
+  *"Why do you want to live a long time? It's not so that in your casket you will look a certain way."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 5 · fala de Kerry Burnight
+  Humor negro que resume a crítica à longevidade pela aparência.
+
 - **Pergunta pra você mesmo: quem eu admiro? É mais difícil do que parece. Admirar pesa mais do que gostar ou respeitar.**
   *"Ask yourself: who do I admire? It's a harder question than you think. Admire is weightier than who I like or respect."*
   *(Who do you ADMIRE?, 04/07/2022)* · força 4
@@ -98,10 +128,25 @@ Todos os 122 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Why 1+1 Doesn't Always Equal 2 | Simon Sinek and Dr. Ellen Langer | A Bit of Optimism Podcast, 11/06/2026)* · força 4 · fala de Ellen Langer
   Certeza absoluta nos torna robôs; atenção ao contexto nos torna presentes.
 
+- **Sabe onde eu encontrei algumas das pessoas mais felizes? No leito de morte.**
+  *"Do you know where I have encountered some of the happiest people? On their deathbed."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4 · fala de David Begnaud
+  Pergunta com resposta inesperada, abre conversa sobre o que importa.
+
+- **Qual foi a última vez que você tomou uma decisão boa de verdade, que durou, por prazer? Eu, nunca. Foi sempre a dor.**
+  *"When's the last time you made a really good decision that stuck based on pleasure? For me, it's never. It was always pain."*
+  *(Change That Lasts, 17/11/2026)* · força 4 · fala de Jim Curtis
+  Pergunta que o espectador responde na hora, contra si mesmo.
+
 - **Se o mundo acabasse amanhã e você pudesse ter uma última refeição, qual seria? O que essa escolha revela sobre você?**
   *"If the world ended tomorrow and you could have one last meal, what would it be? What does that choice reveal about you?"*
   *(What Your Last Meal Actually Reveals About You | A Bit of Optimism #Podcast, 14/05/2026)* · força 3
   A última refeição costuma remeter a uma época de mais liberdade.
+
+- **Como mulher, parece que você está ganhando se aparenta não envelhecer. Mas pra quê?**
+  *"As a woman, you somehow are winning if you look like you're not growing old. But to what end?"*
+  *(Who Profits When You're Afraid of Getting Older? | Dr. Kerry Burnight + Simon Sinek, 29/10/2026)* · força 3 · fala de Kerry Burnight
+  Pergunta curta que derruba a competição pela aparência.
 
 
 ## Contraintuitivos
@@ -196,6 +241,46 @@ Todos os 122 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Mentally Strong Worst Days, 22/09/2026)* · força 4
   A equação da vida mantém humildade no sucesso e gratidão na perda.
 
+- **A gente nunca ouve ninguém dizer: eu não quero viver muito tempo num corpo saudável, deprimido, ansioso e sozinho.**
+  *"We don't hear people say: you know what, I don't want to be living a long time in a healthy body, depressed and anxious and lonely."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4
+  Expõe a perna que falta na conversa sobre viver mais.
+
+- **A tragédia não é a gente estar envelhecendo. É a gente ter transformado isso numa coisa humilhante, menor e horrível.**
+  *"The tragedy isn't that we're growing older. It's that we've made it humiliating and less than and awful."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4 · fala de Kerry Burnight
+  Desloca o problema da biologia para a cultura.
+
+- **Eu acho que dá para ser cínico e otimista ao mesmo tempo.**
+  *"I think I can be cynical and optimistic at the same time."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4
+  Quebra a ideia de que otimista é ingênuo.
+
+- **Ingenuidade e ignorância são o que nos mete em encrenca. E são também o que resolve o problema.**
+  *"Naivete and ignorance is the thing that gets us in trouble, but it's also the thing that solves the problem."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4
+  Paradoxo honesto, sem conclusão fácil.
+
+- **Vocês dizem que querem notícia boa. Mas não assistem num volume que dê audiência ou que dê dinheiro.**
+  *"You say you want it, but you guys don't watch it in a way that meaningfully rates or meaningfully makes money."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4 · fala de David Begnaud
+  Confronta o público com a diferença entre o que diz e o que clica.
+
+- **Eu não consigo mudar o algoritmo do Zuckerberg. O que eu consigo é ficar melhor em acionar esse algoritmo do mesmo jeito que o ódio e a raiva acionam.**
+  *"I can't change Zuckerberg's algorithm. But what I can do is become better at triggering it the same way hate and rage does."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4 · fala de David Begnaud
+  Estratégia prática para conteúdo positivo, sem reclamar da plataforma.
+
+- **Sabe qual era a melhor coisa em mim em Porto Rico? A minha ignorância.**
+  *"You know what the best thing about me in Puerto Rico was? My ignorance."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4 · fala de David Begnaud
+  Vira defeito em vantagem: quem não sabe que 'sempre foi assim' reage.
+
+- **As pessoas dizem: nossa, você nem parece ter a idade que tem. A gente não precisa dizer isso. Eu tenho 80. É assim que 80 anos se parecem.**
+  *"People go: you don't even look your age. We don't need to say that. I'm 80. This is what 80 looks like."*
+  *(Stop Growing Old. Start Growing WITH AGE. | Dr. Kerry Burnight + Simon Sinek | A Bit of Optimism, 27/10/2026)* · força 4 · fala de Kerry Burnight
+  Mostra o preconceito escondido dentro de um elogio.
+
 - **Eu percebo que sou mais feliz quando estou mais humilde. Não por escolha. Não é que eu seja uma pessoa humilde. É que eu acabei de fazer uma besteira enorme.**
   *"I find that I am happiest when I'm humblest. Not by choice. It's not that I'm a humble human being. It's that I just screwed something up really bad."*
   *(Supercommunicators with journalist Charles Duhigg | A Bit of Optimism, 20/02/2024)* · força 3 · fala de Convidado não identificado
@@ -220,6 +305,11 @@ Todos os 122 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"Applying pressure to the boredom is the exact problem we're trying to solve for. It's okay if nothing happens."*
   *(What's the Longest You've Gone Without Your Phone? | A Bit of Optimism #Podcast, 12/08/2025)* · força 3
   Tédio precisa de permissão, não de meta.
+
+- **A nossa ambição vai crescendo e a gente se acostuma com o que tem. E aí, se não valoriza e não agradece, volta a se sentir pobre.**
+  *"Our aspirations keep growing so that we get used to the amount of wealth that we have. And then if we don't appreciate it and be grateful for it, then we feel poor again."*
+  *(Change That Lasts, 17/11/2026)* · força 3 · fala de Jim Curtis
+  Explica por que rico também se sente pobre.
 
 
 ## Frases de veredito
@@ -409,6 +499,41 @@ Todos os 122 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Building Real Trust, 13/05/2026)* · força 4
   Otimismo convive com a dificuldade; positividade tóxica a nega.
 
+- **Essas coisas são mais difusas. E, como são difíceis de medir, tem gente que acha que são difíceis de fazer, ou menos importantes, porque não têm um número.**
+  *"Those things are more amorphous. And because they're hard to measure, I think some people think they're hard to do, or less important because it doesn't have a number."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4
+  Explica por que alegria e amizade ficam fora das planilhas.
+
+- **Eu ouvi outro dia o melhor conselho de vida que existe: só tem duas direções, pra frente e pra frente.**
+  *"I just heard this the other day, the best life advice ever: there's only two directions, forward and forward."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4
+  Humor e fecho em sete palavras (ele diz que ouviu de alguém).
+
+- **Eu acho que ninguém quer envelhecer. Mas, se vai acontecer, eu prefiro crescer com a idade a encolher com a idade.**
+  *"I don't think anybody wants to grow older. But if it's going to happen, then I'd rather grow with age than recede with age."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4
+  Honesto sobre o incômodo e cunha 'growing with age'.
+
+- **A gente transformou a longevidade num esporte competitivo.**
+  *"We've made longevity a competitive sport."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4 · fala de Kerry Burnight
+  Diagnóstico em seis palavras.
+
+- **Envelhecer é só outra palavra pra viver.**
+  *"Aging is another word for living."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4 · fala de Kerry Burnight
+  Redefine a palavra temida em seis palavras.
+
+- **Toda vida, por natureza, tem muita coisa dolorosa. Joyspan é como você caminha com as partes difíceis.**
+  *"Every single life has, by its very nature, a lot of painful things. Joy span is how you walk with the hard parts."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4 · fala de Kerry Burnight
+  Define alegria sem negar a dor.
+
+- **A gente é obrigado a viver no mundo, e tem outras pessoas nele. Por que não tentar fazer parte daquilo que faz o mundo funcionar?**
+  *"We're forced to live in the world, and there's other people there. Why not try to be part of the thing that makes it work?"*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4
+  Razão simples e bem-humorada para aprender a conversar.
+
 - **Minha carreira começou com dor de verdade, e isso acabou sendo a melhor coisa que me aconteceu. Quero passar por aquilo de novo? De jeito nenhum.**
   *"My career started with absolute pain and it turned out to be the greatest thing that ever happened to me. Do I want to go through it again? Absolutely not."*
   *(Good News Bad News, 15/08/2022)* · força 3
@@ -479,6 +604,31 @@ Todos os 122 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(The Ted Lasso "Believe" Sign Started as a Joke, 18/08/2026)* · força 3
   Histórias positivas também prendem.
 
+- **Os idosos mais felizes são os que reconhecem que têm o que dar e acham um jeito de dar.**
+  *"The happiest older people are people who recognize that they have things to give and then find ways to give it."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 3 · fala de Kerry Burnight
+  Critério observável de quem envelhece bem.
+
+- **Otimismo é chamar as coisas pelo nome, sem ser derrotista.**
+  *"Optimism is calling a spade a spade, but it's not defeatist."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 3
+  Definição curta que separa otimismo de positividade e de pessimismo.
+
+- **A gente já foi a empresa que mais cresce no Reino Unido. Mas quando você chega em casa e um filho vem correndo, te dá um abraço enorme e fica feliz porque você chegou, isso ganha de tudo.**
+  *"We've been the fastest growing company in the UK. But when you get home and one of your kids runs up to you and gives you a massive hug and is happy that you're home, it trumps all of them."*
+  *(The Gymshark CEO's Approach to Work-Life Balance: Protect Your Time at Work and Home, 20/10/2026)* · força 3 · fala de Ben Francis
+  Fundador de sucesso relativizando as próprias conquistas.
+
+- **As coisas melhoram com a idade. Você sabe quem são as suas pessoas. E resolve problema melhor, de tanto problema que já resolveu.**
+  *"Things get better as you get older. You know who your people are. You have greater problem-solving abilities as a result of solving so many problems."*
+  *(Stop Growing Old. Start Growing WITH AGE. | Dr. Kerry Burnight + Simon Sinek | A Bit of Optimism, 27/10/2026)* · força 3 · fala de Kerry Burnight
+  Lista concreta do que melhora com a idade.
+
+- **A ironia é que bastava comer verdura fresca e proteína limpa, e você ficaria bem.**
+  *"Ironically, you should just be eating fresh vegetables and clean protein and you'll be fine."*
+  *(Who Profits When You're Afraid of Getting Older? | Dr. Kerry Burnight + Simon Sinek, 29/10/2026)* · força 3
+  Simplicidade contra a indústria da longevidade.
+
 - **Há desafios enormes pela frente, e sem alegria não dá pra resolver problemas. Não sem esperança e otimismo.**
   *"There are huge challenges ahead, and without joy you can't solve problems. Unless you have hope and optimism."*
   *(Making the World Less Boring | A Bit of Optimism, 07/11/2023)* · força 2 · fala de Thomas Heatherwick
@@ -516,6 +666,11 @@ Todos os 122 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"If you're writing your own movie and you're just unhappy the whole time, it's a boring movie. What we want to watch is somebody who's gone through it and inspires us."*
   *(Mentally Strong Worst Days, 22/09/2026)* · força 4
   Escolher a história de retorno dá direção à dor.
+
+- **Você não vira um lutador melhor ganhando todas as lutas. Você vira um lutador melhor quando já levou uns socos.**
+  *"You don't become a better fighter when you win all your fights. You become a better fighter when you've taken some punches."*
+  *(Best Years Yet to Come, 27/10/2026)* · força 4
+  Imagem física para o valor da dificuldade.
 
 - **Quando você vai para os extremos, as lições não são explicadas: elas gritam com você.**
   *"When you go out to the edges, the lessons are shouted at you rather than explained to you."*
@@ -605,6 +760,11 @@ Todos os 122 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Trust Yourself, 25/08/2026)* · força 4
   Dar atenção aos críticos rouba o tempo de quem apoia você.
 
+- **Ela disse: você é sempre tão positivo que eu achei que tinha alguma coisa errada comigo. Ver que você também está frustrado me fez relaxar e perceber que eu não estou louca.**
+  *"She said: you're always so positive that I thought there was something wrong with me. Seeing that you're frustrated too made me relax and realize I'm not crazy."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Mostra o dano concreto da positividade do chefe: quem sofre conclui que o problema é ele.
+
 - **Passando por cima da minha cidade, pensei: meus pais devem estar comendo bolo de carne. Cinco minutos depois, sobre Paris, o Leo fala: os meus devem estar com vinho e queijo.**
   *"Flying over my hometown I thought my parents are probably having meatloaf. Five minutes later over Paris, Leo says: my parents are probably having wine and cheese."*
   *(Being in SPACE | Simon Sinek, 16/02/2023)* · força 3 · fala de Leland Melvin
@@ -629,3 +789,14 @@ Todos os 122 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"I recognized the value of just treating people nice. Not because that's what I wanted, but these boomerangs sometimes come back."*
   *(Fear Protecting or Holding Back, 30/06/2026)* · força 3
   Gentileza constante, sem interesse, acaba retornando.
+
+- **Eu disse aos meus pais que ia para a Alemanha. Verdade. Disse que ia ficar em muitos aviões e sem contato. Verdade. Só não contei que da Alemanha eu ia para o Afeganistão.**
+  *"I told my parents I was going to Germany. True. I told them I'd be on a lot of planes and out of touch. True. I just didn't tell them I was going from Germany to Afghanistan."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 3
+  Abertura de história com humor e tensão.
+
+- **Ele pergunta pra alguém: como você está hoje? A pessoa diz: estou sofrendo. E ele: então deixa eu trocar esse sofrimento por 'você é incrível'.**
+  *"He says to somebody: how are you doing today? They go: I'm struggling. He goes: well, let me replace that struggle with 'you're awesome.'"*
+  *(What is the ultimate currency? | Simon Sinek + Jim Curtis | A Bit of Optimism, 19/11/2026)* · força 3
+  Fala literal do manobrista; detalhe que dá vida ao caso.
+

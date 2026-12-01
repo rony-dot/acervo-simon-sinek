@@ -1,6 +1,6 @@
 # Cases: índice consultável
 
-> **Aviso:** os números vêm de legenda automática do YouTube (canal @simonsinek, vídeos de 01/2025 a 10/2026) e de falas não verificadas, do próprio Simon e de convidados, muitas vezes ditas de memória. Servem para raciocinar e ilustrar, mas **precisam ser conferidos no vídeo antes de virarem argumento público**. Valores em dólares americanos, salvo indicação. Cada bloco diz de quem é o relato; divergências entre vídeos estão registradas no texto, e "(nome incerto)" e "(número incerto)" marcam o que a legenda não permite confirmar.
+> **Aviso:** os números vêm de legenda automática do YouTube (canal @simonsinek, vídeos de 01/2025 a 11/2026) e de falas não verificadas, do próprio Simon e de convidados, muitas vezes ditas de memória. Servem para raciocinar e ilustrar, mas **precisam ser conferidos no vídeo antes de virarem argumento público**. Valores em dólares americanos, salvo indicação. Cada bloco diz de quem é o relato; divergências entre vídeos estão registradas no texto, e "(nome incerto)" e "(número incerto)" marcam o que a legenda não permite confirmar.
 
 Cada case tem um número (§N). Histórias repetidas em vários vídeos foram consolidadas num só case, com todas as fontes. A tabela indexa; os blocos detalham na mesma ordem.
 
@@ -63,6 +63,7 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 | 52 | Etiqueta (William Hanson) | Negociação de milhões perdida em Osaka | Maneiras sinalizam o outro primeiro |
 | 53 | IA de terapia e persona de Lennon (Cal Fussman) | 7 minutos x 2 a 3 sessões | IA abre portas, autenticidade em disputa |
 | 54 | Loja de cookies e restaurante cheio | 20 min no celular após pagar | O custo da eficiência é não ser visto |
+| 173 | Disney Imagineers (inovação) | A todo "what if" responde-se "yes, if" | A objeção vira desafio, e quem propôs só ouve "sim" |
 | | **Militares, polícia e serviço** | | |
 | 55 | Força Aérea: spears, Top Gun, Gaylor | "Quantas pessoas vocês decepcionaram?" | Despersonalize a crítica |
 | 56 | SEAL Team 6 | Matriz desempenho x confiança | Meça confiança, não só desempenho |
@@ -85,6 +86,8 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 | 73 | Vivek Murthy | 600 estudantes em Bangalore aos 17 | Relações amortecem a dificuldade |
 | 74 | Food on Foot e Joan Howard | US$ 5 a 6 mil guardados por pessoa | Pontes de confiança, não coisas |
 | 75 | John Fox, capelão | 25 anos em finanças; Peace Corps | Prepare a virada |
+| 185 | Manobrista de um centro de câncer (reportagem da CBS) | "I'm here to serve"; pacientes creditam a ele parte da força | Realização vem de servir, não do salário |
+| 187 | Chefe de treinamento do US Marine Corps; Navy SEALs | "The secret of the Marine Corps is love"; temem falhar com o time mais que a morte | Amor e confiança ("the intangibles") sustentam o alto desempenho |
 | | **Esporte** | | |
 | 76 | Savannah Bananas | 4,2 mi na fila; zero marketing | Experiência e preço justo |
 | 77 | Jesse Cole: Gastonia e fans first | US$ 268 na conta aos 23 | Persistir e experimentar |
@@ -118,6 +121,7 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 | 104 | Maria Shriver | Demitida da CBS | Emprego não é identidade |
 | 105 | Cory Richards | 1ª invernal do Gasherbrum II | Feito extremo não cura dor |
 | 106 | Nelly Attar | Everest e K2; 1.000 kg de lixo | Propósito pelo impacto |
+| 186 | Deeyah Khan, documentarista (BAFTA), *White Right: Meeting the Enemy* | Polícia mandou ficar longe de janelas; supremacistas saíram do movimento um a um | Escutar desarma mais que confrontar; extremismo é amor mal direcionado |
 | | **Histórias de convidados** | | |
 | 107 | Mel Robbins | Dívida de US$ 800 mil; 15 mil comentários | Dados de quem usa corrigem a teoria |
 | 108 | Becky Kennedy | Viral com ~200 seguidores | Sucesso "da noite para o dia" demora |
@@ -138,6 +142,20 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 | 123 | Rob Willis e a arte de falar | 100 vídeos em 100 dias | Pessoas lembram histórias |
 | 124 | Ellen Langer | Idosos rejuvenescem em 5 dias | A mente muda o corpo |
 | 125 | Eliza Filby | "Pessoa importante" 12% → 80% | Família substituiu a empresa |
+| 169 | Kerry Burnight, gerontologista, e a mãe | Virada no fim dos 70; 98 anos; 20 e tantos anos atendendo abuso de idosos | Nunca é tarde para mudar como se envelhece |
+| 174 | David Begnaud, CBS (jornalismo) | Furacão Maria, 20/09/2017; ~10 mil → ~100 mil seguidores numa noite; diesel para hospital infantil | Dar testemunho com urgência muda o desfecho; a ignorância ajudou |
+| 175 | David Begnaud e a CBS News | De correspondente nacional a "contributor"; quadro semanal e empresa própria (Do Good Crew) | Leve ao chefe o problema com a estrutura que o resolve |
+| 176 | Roberta Bell, guarda de prisão no Mississippi | Demitida por aceitar cuidar do bebê de uma detenta; 24 horas para buscá-lo | Fazer o certo pode custar o emprego, e a regra tinha motivo |
+| 177 | Diretor de escola em Ohio; a CBS e a vaquinha | Demitido por abrigar aluno sem-teto; US$ 55 mil arrecadados; Begnaud advertido pelo RH | Regra boa pede exame caso a caso |
+| 181 | Isabella McGuire Mayes (balé) | Entrou na Vaganova aos 15, na terceira tentativa; 4 anos na Rússia; costas fraturadas, cirurgia no quadril | Confiança vem do processo |
+| 182 | Bailarina de 12 anos, estrela no Instagram | "Não posta, não quero que saibam que eu falhei"; mesma variação por 6 meses, ~6 competições por ano | Obsessão por resultado apaga o processo |
+| 183 | Aluna avançada de balé, voltando de lesão | Uma frase da professora no meio da aula; passou a rir dos erros | Confiança vem antes do feedback |
+| 184 | Jim Curtis, ex-executivo de startups, hoje hipnoterapeuta e coach | 25 anos de carreira; prédio de 215 anos condenado, conserto de US$ 15 milhões; 13 horas no pronto-socorro | A dor dispara a mudança; o propósito a sustenta |
+| 188 | Jim Curtis com Jack Osbourne e uma aluna de workshop | Medo de aranha era medo de abandono; medo de cobra era medo de ficar de fora | Ache a raiz do medo antes de combatê-lo |
+| 189 | Jim Curtis, coach, dono de um negócio com app | Três contratações decididas no banho, mesmo cortando lucro | Negócio que deve sobreviver ao dono não pode depender da personalidade dele |
+| 190 | Jefferson Fisher, advogado de tribunal | Primeiro vídeo: zero views em 3 dias; gravava no carro | Pare de parecer, comece a ajudar |
+| 191 | Jefferson Fisher, preparação de depoimentos | "Baixe para um sete... agora para um cinco"; adversário que não consegue fazer dele o vilão | Regule a intensidade antes das palavras |
+| 192 | Jefferson Fisher, vídeos de comunicação | Quatro crianças que ele nunca vai conhecer; um comentário num vídeo que foi mal | Um sinal de que ajudou basta |
 | | **Histórias pessoais do Simon** | | |
 | 126 | *Leaders Eat Last* e Johnny Quest | 150 mil palavras x 68 mil | Coragem vem de quem te apoia |
 | 127 | Afeganistão: caixão e "go on" | 9h30 ao lado do caixão | Servir quem serve |
@@ -162,6 +180,14 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 | 146 | Ron Bruder, o mentor | "Que bom que você é o meu" | Mentoria é mútua |
 | 147 | Quênia e Dharavi | ~1 mi de pessoas numa milha quadrada | Comunidade é rede de segurança |
 | 148 | A piscina e a mochila | Teste de natação obrigatório | Barreiras moldam comportamento |
+| 170 | Amiga de Simon, 40 e poucos anos | AVC, cega por um período; pergunta feita mais de um ano depois | Pergunte o que a tragédia deu, mas só depois do luto |
+| 171 | Simon e um amigo exigente | "Inspira, eleva ou faz crescer"; vínculos frouxos somem sem briga | Se ninguém luta pela amizade, ela não valia a luta |
+| 178 | Simon e um amigo negro, após George Floyd | "Because this is the first time you've seen it" | A câmera também dá testemunho; a primeira vez de um é a centésima de outro |
+| 179 | Cynthia, a primeira subordinada | Desabafo após call ruim com cliente | Positividade do chefe faz o time achar que o problema é ele |
+| 180 | Simon professor (pós em comunicação de marketing) | O grupo dos melhores nunca ficou em 1º | Medianos com objetivo comum batem o "dream team" |
+| 193 | Simon, início como palestrante | US$ 2.500 doados; TED e livro no mesmo mês por coincidência | A carreira foi acidente |
+| 194 | Simon, plateia de CEOs no começo da carreira | "Você já dirigiu empresa de mais de 100 pessoas?" "Não." | Não brigue por um ponto de vista |
+| 195 | Simon, juventude | Chegou aos EUA aos 10; largou o direito no meio | Não se encaixar pode ser vantagem |
 | | **História e ideias** | | |
 | 149 | James Carse | Pingue-pongue x Lego | Jogos infinitos não têm vencedor |
 | 150 | Revolução americana (Ken Burns) | 1776 → 1783 → 1789 | Sobreviver cansa quem precisa vencer |
@@ -184,6 +210,7 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 | 166 | Energia nuclear | Fukushima: ~2.100 mortes pela evacuação | O medo não bate com os números |
 | 167 | Moeda de um dólar | 1 ano x 30 anos de vida útil | Lobby protege o status quo |
 | 168 | Misturas de bolo | Ovo e óleo salvaram as vendas | Esforço é prova de amor |
+| 172 | Pesquisas sobre envelhecimento (Yale, MIT AgeLab) | 7,5 anos a menos para quem vê velhice como ruim; 12 mil fazem 65 por dia | A crença sobre envelhecer muda o envelhecimento |
 
 ## Empresas e CEOs
 
@@ -199,9 +226,11 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 
 [Relato do Simon e de funcionários da empresa] Universidade interna com cursos voluntários (escuta empática, reconhecimento e celebração, cultura de serviço) e lista de espera; 95% do retorno do curso de escuta fala de casamento e filhos. Randall Fleming entrou como soldador em 1988, desconfiou da aquisição e fez o curso em 2003 "para provar que era conversa"; divorciado, hoje é melhor amigo dos filhos e virou líder de produção e professor. Outro funcionário raivoso de empresa adquirida rejeitou a cultura por anos até a consistência dos colegas e um curso de escuta o virarem. Chapman era contador que via pessoas como linhas de planilha até sua "conversão"; frase citada: "nobody comes to work to be managed".
 
+[Relato do Simon] Em 10/2026 ele reconta: o curso de escuta era voluntário e foi criado por razões de negócio, para melhorar a comunicação interna; os primeiros a fazer voltaram "quase todos" dizendo que a relação com os filhos e o casamento melhoraram e que aprenderam a resolver conflito. Ele usa o caso para dizer que somos o mesmo humano no trabalho e fora dele, e menciona que Bob Chapman tinha morrido "há uns dois meses" (em outros vídeos a conta dá um intervalo maior; a data da gravação do clipe é desconhecida).
+
 **Lição:** mude o ambiente e a pessoa muda; com céticos, consistência e paciência.
 
-*(Man Who Proved Me Right, 04/11/2025; Culture That Converts Cynics, 25/11/2025; Building Real Trust, 13/05/2026)*
+*(Man Who Proved Me Right, 04/11/2025; Culture That Converts Cynics, 25/11/2025; Building Real Trust, 13/05/2026; Hard to Be Human, 21/10/2026)*
 
 ### §3 — Barry-Wehmiller: a fábrica de Phillips, Wisconsin
 
@@ -327,9 +356,11 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 
 [Relato do Simon] A Nintendo tem mais de 150 anos, começou com cartas (ou dominós), nunca fez telefone nem MP3 player e se definiu por "brincar". Já o streaming veio da Netflix, não da TV; o Kindle da Amazon, não das editoras; o iTunes da Apple, não das gravadoras, que insistiram em vender álbum na Tower Records quando a cultura virou faixa avulsa e playlist. Beyoncé ganha nas turnês, não no álbum.
 
+[Relato do Simon] Em 11/2026 ele dá o mecanismo: os incumbentes tinham "a warped sense of what their job was". As editoras tentavam vender livros, não dar às pessoas o que ler; as gravadoras achavam que o trabalho era vender álbuns e CDs, quando era dar música; ele inclui a Blockbuster e, agora, o jornalismo na lista. Em 10/2026 acrescenta as duas causas: empresas antigas só veem como concorrentes as que fazem o mesmo que elas, e seus líderes subiram quando o negócio funcionava de outro jeito, então dobram a aposta no modelo velho "not because they're right, it's because they're familiar". Quem se define como "empresa de mídia" só pode fazer mídia.
+
 **Lição:** quem se define pelo porquê atravessa a tecnologia; quem se define pelo produto é atropelado. Mudar, espernear ou sair.
 
-*(Somebody Feed Phil, 17/06/2025; Inspiration for Business Leadership, 08/10/2025; Power of Showing Up Now, 19/12/2025; Nintendo Embraces Change, 27/03/2026)*
+*(Somebody Feed Phil, 17/06/2025; Inspiration for Business Leadership, 08/10/2025; Power of Showing Up Now, 19/12/2025; Nintendo Embraces Change, 27/03/2026; Legacy Companies Problem, 09/10/2026; Good News Worth the Effort, 03/11/2026)*
 
 ### §19 — Toyota e 3M: melhoria constante e fóruns abertos
 
@@ -367,9 +398,11 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 
 [Relato do Simon] No Four Seasons, gerentes de qualquer área perguntam a Noah ao longo do dia se podem melhorar o trabalho dele, e ele "ama" o emprego: "só aqui posso ser eu mesmo". No outro hotel em que trabalha, a gestão caça erros e ele só quer passar despercebido.
 
+[Relato do Simon] Na versão de 11/2026, ele acrescenta que estava no hotel a convite de um cliente, que Noah disse que no outro hotel os gerentes "só empurram números e desempenho", e no que o Four Seasons investe para obter o resultado oposto: pessoas e formação de liderança, com ensino de resolução de conflito, empatia, escuta e dar e receber feedback. Conclusão comercial: voltamos e pagamos caro pelo quarto por causa de como Noah nos faz sentir.
+
 **Lição:** a mesma pessoa entrega experiências opostas; quem define é o ambiente de liderança.
 
-*(How You Lead, 25/04/2025; Travel Infinite Mindset, 10/09/2025)*
+*(How You Lead, 25/04/2025; Travel Infinite Mindset, 10/09/2025; Good vs Bad Management, 13/11/2026)*
 
 ### §24 — Airbnb na pandemia
 
@@ -619,6 +652,14 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 
 *(Myth of Perfect Meditator, 11/03/2025; Young People Hunger, 28/04/2026)*
 
+### §173 — Disney Imagineers: "Yes, if"
+
+[Relato do Simon] Os Imagineers, que inventam e constroem os brinquedos e parques da Disney, têm uma regra para responder a ideias: "what if / yes, if". Diante de "e se fizéssemos isso?", ninguém pode dizer "não vai funcionar, é caro demais"; diz "sim, se acharmos o orçamento". Quem propôs só escuta "sim", o que dá poder, e quem tem mais contexto devolve a restrição como desafio: ache o dinheiro. Simon usa a técnica junto com a regra dele de pedir todas as ideias, não as melhores, em sessões sem crítica que chama de "idea jams" ou "scrums".
+
+**Lição:** troque "não, porque" por "sim, se": a objeção continua na mesa, mas quem deu a ideia vira dono do problema.
+
+*(Disney's Yes If, 20/11/2026)*
+
 ## Militares, polícia e serviço
 
 ### §55 — Força Aérea: "spears", Top Gun e Bob Gaylor
@@ -789,6 +830,22 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 
 *(Chaplain John Fox, 16/12/2025)*
 
+### §185 — O manobrista do centro de tratamento de câncer
+
+[Relato do Simon] Alguém lhe mandou uma reportagem da CBS sobre o manobrista de um centro de tratamento de câncer (nome e local não citados). Ele só abre a porta e leva o carro. Pergunta "como vai hoje?" e, se a pessoa diz que está sofrendo, responde algo como "deixa eu trocar esse sofrimento por 'você é incrível'". Pacientes atribuem parte da capacidade de enfrentar a doença à alegria que ele dá na entrada e na saída. Entrevistado, ganhando salário de manobrista, diz: "I'm here to serve". Simon garante que ele tem mais alegria e realização do que a maioria dos bilionários.
+
+**Lição:** dinheiro é subproduto; quem serve a algo maior vive com mais alegria do que quem serve ao dinheiro.
+
+*(Change That Lasts, 17/11/2026)*
+
+### §187 — "O segredo dos Marines é amor" e o maior medo dos SEALs
+
+[Relato do Simon] Ele se sentou com o chefe de treinamento do Corpo de Fuzileiros Navais dos EUA (não nomeado), veterano de combate, com filho e genro fuzileiros. Perguntado sobre o segredo da corporação, o oficial responde: amor ao país, à corporação e ao fuzileiro ao lado; "the secret of the Marine Corps is love". O que soaria "woo-woo" eles chamam de "the intangibles": lealdade, honestidade, confiança. Dos Navy SEALs, Simon relata que, quando se fala com eles sobre a coragem que rende filmes, o que dizem temer é falhar com os companheiros, mais do que a morte. Nenhum combatente, diz ele, corre para a batalha por Deus ou pela pátria, e sim pela pessoa à esquerda e à direita.
+
+**Lição:** quem acha que amor não cabe no trabalho deveria ouvir os militares, que o tratam como requisito de desempenho.
+
+*(Change That Lasts, 17/11/2026)*
+
 ## Esporte
 
 ### §76 — Savannah Bananas
@@ -835,9 +892,11 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 
 [Relato do convidado Don Yaeger, com menção de Brian Chesky] Wooden ganhou 10 títulos em 12 anos, sete seguidos, o dobro de Krzyzewski ou Adolph Rupp (cinco cada), com 26 All-Americans; a Pyramid of Success tem "greatness" no topo e ele escreveu cartas mensais à esposa por 25 anos. Bill Walton, duas vezes melhor jogador do país, voltou do barbeiro em 30 minutos depois de ouvir "vamos sentir sua falta". Chesky diz que Wooden via nos jogadores um potencial que eles não viam. O próprio Yaeger dá 52 cartas por Natal à esposa, uma por semana (848 até agora), com banco de dados das próximas 75 a 80.
 
+[Relato do Simon] Em 11/2026, lembrando a conversa com Don Yaeger (a legenda grafa "Don Jaeger"), Simon resume o "segredo sujo" de Wooden: ele não ligava para vencer, ligava para os jogadores e queria vê-los melhorar. A regra que tira disso: joga-se para vencer, mas não se treina para vencer; só dá para treinar o movimento ou a jogada até ficarem melhores, e no dia do jogo "às vezes o outro time joga melhor".
+
 **Lição:** o técnico que mais venceu não era obcecado por vencer; o padrão vale para o melhor jogador.
 
-*(Art of Micromanagement, 11/02/2025; Don Yaeger Leadership, 21/04/2026)*
+*(Art of Micromanagement, 11/02/2025; Don Yaeger Leadership, 21/04/2026; Process Builds Confidence, 10/11/2026)*
 
 ### §82 — Atletas: falácia da chegada, Babe Ruth e tenistas
 
@@ -1041,6 +1100,14 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 
 *(Fear Protecting or Holding Back, 30/06/2026)*
 
+### §186 — Deeyah Khan: a documentarista que foi conhecer os supremacistas
+
+[Relato do Simon] Muçulmana vivendo no Reino Unido, Deeyah Khan passou a ser atacada por supremacistas brancos por comentários públicos sobre sociedade multicultural, a ponto de a polícia aconselhá-la a ficar longe de janelas abertas. Ela se mudou para os Estados Unidos para conhecê-los, "not to confront them, to understand them", com curiosidade e oferecendo espaço seguro para se sentirem ouvidos, sem concordar: em Charlottesville, não marchava com eles, andava ao lado. Com o tempo passaram a vê-la como amiga e, um a um, a deixar o movimento. Simon conta que ela, que também estudou jihadistas, conclui que ninguém ali age por ódio, mas por amor (à raça, ao deus, ao país), redirecionado por organizações que exploram a necessidade de aceitação.
+
+**Lição:** quem quer tirar alguém de uma posição extrema começa por fazê-lo sentir-se ouvido.
+
+*(Change That Lasts, 17/11/2026)*
+
 ## Histórias de convidados
 
 ### §107 — Mel Robbins: a 5 Second Rule e o "let me"
@@ -1195,31 +1262,151 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 
 *(Young People Hunger, 28/04/2026)*
 
+### §169 — Kerry Burnight e a mãe de 98 anos: a virada no fim dos 70
+
+[Relato da convidada Kerry Burnight] Filha temporã (a mãe, na casa dos 40, achou que era menopausa), cresceu ouvindo falarem mal de velhos com um pai de cabelo todo grisalho. Descobriu a gerontologia numa aula na UCLA, foi recusada na primeira tentativa no programa da USC e entrou na segunda. Passou os primeiros 20 e tantos anos de carreira atendendo idosos depois do sofrimento (isolados, explorados pela família) e cofundou o primeiro centro forense de abuso de idosos dos EUA; daí veio o conceito de joyspan. O modelo dela é a própria mãe, que fará 98 anos: vivia em Newport Beach presa à aparência e, depois de viuvez, falência e a leucemia de um filho, escolheu "cultivar o lado de dentro" já no fim dos 70, começo dos 80. Hoje dá, se conecta, tem mais humildade e aprecia o comum; Kerry a mostra no Instagram sem ganhar dinheiro com isso. No dia da gravação, soube que a mãe, com insuficiência cardíaca, precisava decidir sobre uma cirurgia. A filha de Kerry teve um tumor cerebral diagnosticado pouco antes de começar medicina e mudou de faculdade para ficar perto do neurocirurgião; dois anos depois, "muito mais empatia".
+
+**Lição:** dá para mudar o jeito de envelhecer quase no último minuto; talvez não some anos, mas soma alegria.
+
+*(Best Years Yet to Come, 27/10/2026)*
+
+### §174 — David Begnaud e o furacão Maria
+
+[Relato de David Begnaud, convidado] Correspondente nacional da CBS, ele entregou a matéria de dois minutos sobre o furacão em Porto Rico e foi dormir se sentindo mal: aquilo não dava conta do colapso da ilha. Um colega de TI, ex-fuzileiro, tinha garantido acesso ao Wi-Fi do hotel, e a equipe era das poucas com sinal. Por volta das nove da noite ele gravou no celular tudo o que via. Tinha levado dez anos para juntar uns 10 mil seguidores no Facebook; acordou com cerca de 100 mil (números de memória), e na sede em Nova York chegavam bolos, flores e cartões para ele. Quando avisaram que o hospital infantil ficaria sem diesel em meia hora, com crianças em ventiladores, ele entrevistou o homem ao vivo nas redes e o diesel apareceu. Segundo ele, Casa Branca e Pentágono respondiam às reportagens em meia hora. O chefe de padrões da CBS (Al Ortiz, nome incerto) perguntou o que ele diria a quem visse ativismo naquilo; a resposta virou lema: "I'll never apologize for doing what is human". Ele diz que seu maior trunfo foi a ignorância: não conhecia o histórico de descaso com a ilha e reagiu como se fosse inédito.
+
+**Lição:** quem dá testemunho com senso de urgência, mesmo chegando "atrasado" ao problema, pode mudar o desfecho.
+
+*(Good News Worth the Effort, 03/11/2026)*
+
+### §175 — Begnaud na CBS: "love me enough to let me go"
+
+[Relato de David Begnaud, convidado] Depois de anos cobrindo massacres, desastres e UTIs de Covid, ele decidiu que não queria mais o noticiário duro. Foi à então CEO da CBS News (Wendy McMahon, nome incerto) e disse: quero contar as histórias que nos unem, provar que dão audiência e ajudar a gerar mudança; vocês não podem me deixar fazer isso como correspondente nacional, "so love me enough to let me go". Ela respondeu que seria um experimento dos dois. O obstáculo eram os padrões aplicados ao cargo; a saída, proposta por ele, foi deixar o cargo e virar "contributor", figura que pode ter atividades externas. Manteve o quadro das segundas-feiras no CBS Mornings e abriu a Do Good Crew. Não sente falta do noticiário, "not one bit". Simon compara: a CBS o deixou experimentar "com o MP3" dentro da indústria do disco.
+
+**Lição:** não é preciso romper com a instituição para mudar de trabalho; às vezes basta abrir mão do título.
+
+*(Good News Worth the Effort, 03/11/2026)*
+
+### §176 — Roberta Bell, a carcereira que buscou o bebê
+
+[Relato de David Begnaud, convidado] Uma detenta prestes a dar à luz disse à guarda Roberta Bell que os pais não poderiam ficar com o bebê e perguntou se ela ficaria. Ela topou. O diretor da prisão soube, confirmou com ela e a demitiu. Uma semana depois, desempregada, morando num trailer na zona rural, ela recebeu a ligação do hospital: o nome dela estava na lista, e tinha 24 horas para buscar a criança ou ela iria para o serviço de proteção. Bell, que é negra, buscou o bebê, branco, e cuidou dele até a mãe sair (a legenda fala em 30 dias; número incerto). A mãe reincidiu; o bebê acabou com a família adotiva que já criava a irmã biológica dele, e Bell foi convidada para madrinha. O público da matéria a ajudou financeiramente. Begnaud registra que ela mesma reconhece ter quebrado a regra da prisão, e que a regra faz sentido.
+
+**Lição:** as histórias que movem têm alguém que faz o bem e alguém, em geral com uma regra razoável na mão, que cobra o preço.
+
+*(Good News Worth the Effort, 03/11/2026)*
+
+### §177 — O diretor da Lakota East e a vaquinha de US$ 55 mil
+
+[Relato de David Begnaud, convidado] O diretor da Lakota East High School, em Ohio, descobriu que um aluno morava no carro. O distrito soube que a mãe do rapaz vivia em outra área e mandou transferi-lo; a escola era onde ele comia e se sentia seguro. A esposa do diretor ofereceu a casa, o casal virou guardião do aluno, e o distrito demitiu o diretor, que nunca recuperou o cargo. O rapaz (Deedy, nome incerto) se formou e estuda mecânica de aviação; é o sétimo filho da casa. A matéria teve milhões de visualizações e a vaquinha levantou US$ 55 mil, destinados a bolsas e aos estudos dele. A segunda metade da história é do próprio Begnaud: uns dois anos antes, ele tinha sido levado ao RH da CBS por divulgar a vaquinha de um morador de rua, o que as regras proíbem (não há como garantir autenticidade, e abriria precedente), embora ele a tivesse verificado. Desta vez ligou antes para Nova York, e combinaram: a vaquinha não vai ao ar, mas ele pode divulgá-la.
+
+**Lição:** a regra da empresa tinha razão de ser e, mesmo assim, coube um arranjo; conversar antes resolveu o que confrontar depois não resolveu.
+
+*(Good News Worth the Effort, 03/11/2026)*
+
+### §181 — Isabella McGuire Mayes: da Vaganova ao "ballet lab"
+
+[Relato de Isabella McGuire Mayes, convidada, com apresentação do Simon] Começou no balé aos 2 anos, odiando; aos 9 passou a treinar com uma professora russa que aos 9 anos tinha sido mandada sozinha de trem de Tashkent para a Vaganova. Entrou na Royal Ballet School na segunda tentativa. Fez teste para a Academia Vaganova aos 13, 14 e 15 anos; ouviu que "estrangeiros não aguentam, sempre se machucam", insistiu e ficou quatro anos, com aulas só em russo (aprendeu observando o professor mostrar o errado e o certo). Segundo ela, só houve outro britânico, nos anos 1970 ou 1980, e apenas no ano de formatura; a legenda da apresentação está truncada ("was the British student ever", provavelmente "a primeira aluna britânica"; dado incerto). Simon diz que ela se formou como a primeira da turma e dançou em duas companhias russas. Fraturou as costas no último ano (perdeu os cinco primeiros meses e ainda se formou), operou o quadril, passou um ano em reabilitação e, numa companhia nova, teve uma costela machucada por um parceiro. Voltou a Londres "para cuidar da costela" e nunca mais voltou; ficou deprimida, fez trabalhos avulsos e bicos, e levou de seis a oito meses para reencontrar o gosto pelo balé, ensinando. Hoje tem plataforma online, o podcast A Dancer's Mindset e intensivos que, segundo Simon, esgotam em minutos; os de pré-profissionais, o "ballet lab", não têm prêmio nem bolsa.
+
+**Lição:** quem aprendeu num sistema duro pode guardar a franqueza e trocar o medo por confiança.
+
+*(Process Builds Confidence, 10/11/2026)*
+
+### §182 — A bailarina de 12 anos que não queria que os seguidores soubessem
+
+[Relato de Isabella McGuire Mayes, convidada] Uma aluna de 12 anos, conhecida no Instagram, perdeu uma competição e pediu chorando à mãe que não postasse nada, para os seguidores não saberem que ela tinha falhado. Quando Isabella trabalhou com ela em aula, teve de voltar ao começo: havia tantos problemas de base que uma escola profissional acharia que levaria tempo demais para consertar. O padrão que ela descreve: alunas que fazem umas seis competições por ano ensaiam a mesma variação de dois minutos por seis meses, ficam ótimas naquilo e não sabem fazer um tendu. Postam 20 piruetas, mas escola e diretor de companhia não ligam para isso. Simon reage: "we've become so obsessed with outcome we've forgotten process".
+
+**Lição:** quem treina para a vitória e para a vitrine fica sem fundamento e com medo de falhar.
+
+*(Process Builds Confidence, 10/11/2026)*
+
+### §183 — A aluna que voltou de lesão: "agora eu sei o que é inspiração"
+
+[Relato de Isabella McGuire Mayes, convidada] Num intensivo de verão, uma aluna avançada, recém-ingressa numa escola de muito prestígio e voltando de uma lesão séria, mudava de expressão a cada erro na barra e chegou a sair para o banheiro. No meio de uma sequência, Isabella foi até ela e disse: "você consegue; você veio de muito longe e está pronta para voltar" (a aluna voltaria à escola no dia seguinte). Ela respondeu "você tem razão", continuou errando, mas passou a rir dos erros e a receber as correções com um "ok". No fim disse: "agora eu sei o que é inspiração". Simon lê assim: antes de a confiança voltar, todo feedback honesto soava como crítica; depois, a crítica virou feedback.
+
+**Lição:** reconstrua a confiança da pessoa antes de corrigir a técnica.
+
+*(Process Builds Confidence, 10/11/2026)*
+
+### §184 — Jim Curtis: do pronto-socorro às 2h à vida nova
+
+[Relato de Jim Curtis, convidado] Executivo por 25 anos, contratado por fundos de venture capital e private equity para levantar a receita de startups. Na pandemia, o prédio de 215 anos em que morava no South Street Seaport, em Nova York (oito andares, argamassa virando areia), foi condenado, com ordem de saída na mesma semana; ficou interditado por dois anos e o conserto, de US$ 15 milhões, coube às famílias da cooperativa. A mãe morreu, o cachorro adoeceu, ele comia mal e bebia muito. Foi parar num pronto-socorro às 2h, com dor e dormência pelo corpo, depois de 13 horas de espera numa maca de corredor; uma enfermeira falou em neuromielite óptica (NMO) e ele teve o primeiro ataque de pânico. Com as pupilas dilatadas, sem enxergar, decidiu "this will not be my reality", recusou mais uma punção lombar (já tinha feito dez), foi embora e disse a si mesmo: "tomorrow everything changes". Cortou álcool e fast food, adotou a dieta anti-inflamatória da Dra. Terry Wahls (nome incerto na legenda), trocou de médicos, voltou a se exercitar, largou a firma de venture capital apesar do salário e das opções de ações e voltou a estudar terapia, aconselhamento e hipnose. Os vídeos que passou a publicar tiveram centenas de milhares de espectadores. Ele não sabe se tinha de fato a doença. Anos antes, sem conseguir andar três quarteirões, uma sessão com hipnoterapeuta o levou a caminhar cerca de 3,5 milhas (da rua 30 à 98) em quatro horas e meia durante um apagão na cidade.
+
+**Lição:** a dor fez a escolha, mas o que manteve a mudança foi trocar o trabalho por algo com propósito.
+
+*(Change That Lasts, 17/11/2026)*
+
+### §188 — Aranhas e cobras: o medo declarado não era o medo real
+
+[Relato de Jim Curtis, convidado] No podcast de Jack Osbourne, o apresentador disse nos últimos cinco minutos que tinha pavor de aranhas e iria para um reality show na selva. Na sessão, a raiz não eram as aranhas, era medo de abandono; reimaginada a cena, ele hoje manda fotos segurando tarântulas e foi o único que riu quando uma aranha entrou no acampamento, na Austrália. Num workshop, uma mulher com medo de cobras descobriu que o medo real era ficar de fora das trilhas de seis horas do marido e do filho; hoje anda tanto que os dois pedem para ela ir mais devagar.
+
+**Lição:** o medo que a pessoa nomeia costuma esconder outro, de abandono ou de exclusão; trata-se a raiz, não o sintoma.
+
+*(Change That Lasts, 17/11/2026)*
+
+### §189 — "Se eu morresse amanhã": as três contratações de Jim Curtis
+
+[Relato de Jim Curtis, convidado, com leitura do Simon] No banho, pensando no que fazer com a própria empresa, ele se perguntou: "e se eu morresse amanhã, eu ia querer que ela continuasse?". Sim, porque faz bem às pessoas e talvez sirva ao filho. Então, do que ela precisaria para seguir sem ele? Três pessoas vieram à cabeça, gente em quem confiar e que ele teria de formar. Decidiu contratá-las ali, sabendo que é caro e reduz o lucro. Simon resume: deixou de ser um negócio sobre a fama e o enriquecimento do dono e virou algo maior do que ele, que exige gente que entre na causa.
+
+**Lição:** pensar na própria morte é um teste rápido de sucessão e de propósito.
+
+*(Change That Lasts, 17/11/2026)*
+
+### §190 — Jefferson Fisher: do vídeo com zero views ao carro
+
+[Relato de Jefferson Fisher, convidado] Mais velho de quatro irmãos numa família de advogados (um juiz federal, dois promotores), cresceu assistindo a depoimentos do pai. Era sócio de um escritório grande, onde os sócios queriam votar se abririam uma página no Facebook, e saiu para abrir o próprio. O primeiro vídeo, de terno, no estilo "se você sofreu um acidente", teve zero visualizações em três dias; ele pesquisou no Google por que o vídeo tinha zero views. Concluiu: "I'm looking like a lawyer. I'm not being a lawyer. I'm not helping people." Passou a gravar no carro, em estacionamentos de uma cidade pequena do Texas (não tinha escritório; a cadeirinha dos filhos aparecia atrás), vídeos curtos em "um, dois, três" com o que ensinava aos clientes antes de depoimentos. Cresceu rápido e ficou solitário: ninguém em volta entendia. Hoje quase não vai a tribunal (um ano e meio a dois anos sem julgamento) e está há um ano sem redes sociais no celular.
+
+**Lição:** o conteúdo anda quando deixa de ser sobre quem faz e passa a ser útil a quem vê.
+
+*(Stop Winning Arguments, 24/11/2026)*
+
+### §191 — Fisher: preparar a testemunha baixando de dez para cinco
+
+[Relato de Jefferson Fisher, convidado] Três semanas antes de um depoimento, o cliente tremia diante de uma pergunta simples como "a que horas você chegou?". Fisher pedia para baixar a intensidade para um sete, propunha outro jeito de dizer e baixava para um cinco, até a pessoa responder calma. Sabia que tinha dado certo quando o advogado adversário, no intervalo, agradecia pela preparação da testemunha. No segundo ou terceiro julgamento contra o mesmo colega, ouviu depois da sustentação inicial: "I hate having cases with you... I can't make you a bad guy. I need you to be meaner."
+
+**Lição:** calma se treina por graus, e quem não ataca não dá ao outro lado um vilão.
+
+*(Stop Winning Arguments, 24/11/2026)*
+
+### §192 — Fisher: o e-mail do acolhimento e o comentário único
+
+[Relato de Jefferson Fisher, convidado] No começo, um homem que trabalha com acolhimento de crianças e proteção à infância (foster care, CPS) escreveu, avisando que nunca manda e-mail a desconhecidos: tinha usado uma técnica dos vídeos para acalmar um casal de ex-cônjuges e conseguir um acordo que melhoraria a vida dos quatro filhos. "I'll never meet those kids and those kids will never know who I am." Noutra vez, um vídeo sobre desacelerar não teve tração e ele passou um dia abatido; na manhã seguinte leu um comentário dizendo que era exatamente o que a pessoa precisava ver naquele momento. Decidiu que ajudar uma pessoa por dia basta. Simon ligou essa história à lembrança de infância de Fisher (o pai pondo a mão no ombro dele, ao som de *Sweet Baby James*, num rancho perto de Kerrville, Texas): "they're the exact same story".
+
+**Lição:** o efeito do trabalho se espalha por gente que você nunca vai ver; um retorno sincero vale mais que a métrica.
+
+*(Stop Winning Arguments, 24/11/2026)*
+
 ## Histórias pessoais do Simon
 
 ### §126 — *Leaders Eat Last* quase abandonado
 
 [Relato do Simon] *Start With Why* teve cerca de 68 mil palavras; para *Leaders Eat Last* ele escreveu 150 mil e "estava só começando". Depois de mais de um ano (dois, numa versão) e dois relacionamentos perdidos, decidiu desistir, devolver o adiantamento e anunciar. Às 21h ligou para Johnny Quest, piloto de helicóptero das forças especiais da Força Aérea (hoje na United), que contou de uma missão no Afeganistão tida como suicida, cancelada na última hora ("this is what we signed up for"), disse que *Start With Why* o fez desistir de largar a Força Aérea e prometeu: "estarei com você em cada passo". Simon levou mais um ano e terminou.
 
+[Relato do Simon] O título nasceu de uma conversa com um fuzileiro. Simon perguntou o que faz os Marines melhores que os outros, e ele respondeu: "officers eat last", conceito comum a todas as forças. A história que abre o livro é de guerra, mas a origem real, que não está no livro, é a viagem ao Afeganistão (§127). A piada que ele usa no palco: nas Forças Armadas dão medalhas a quem se sacrifica para os outros ganharem; nos negócios, bônus a quem sacrifica os outros para ganhar.
+
 **Lição:** coragem vem de ter alguém atrás de você; pergunte se o sacrifício vale a pena.
 
-*(Someone to Believe in Us, 07/02/2025; Climb Out of Pain Pt1, 22/04/2025; Where Is Simon Going, 13/05/2025; Almost Gave Up Book, 26/11/2025; Power of Showing Up Now, 19/12/2025)*
+*(Someone to Believe in Us, 07/02/2025; Climb Out of Pain Pt1, 22/04/2025; Where Is Simon Going, 13/05/2025; Almost Gave Up Book, 26/11/2025; Power of Showing Up Now, 19/12/2025; Leaders Eat Last Journey, 11/11/2026)*
 
 ### §127 — Afeganistão: o caixão e o "go on"
 
 [Relato do Simon] Foi ao Afeganistão a convite do general dos mobility forces; dez minutos após o pouso, três foguetes caíram a uns 100 metros do avião. Sem voo de volta por quatro dias, entrou em pânico até decidir "servir quem serve". Um major (Throckmorton, nome incerto) achou um voo, e Simon viajou 9h30 de Bagram à Alemanha ao lado de um caixão com a bandeira, "a maior honra da minha vida". No voo médico, um reservista disse que nenhum paciente ali era "bêbado ou idiota", como 90 a 95% do pronto-socorro em casa. Ao travar chorando no palco da Base Aérea de Scott, ouviu o general de quatro estrelas dizer "go on".
 
+[Relato do Simon] Versão mais completa, de 11/2026. O convite veio do general do Air Mobility Command (aviões-tanque, cargueiros, Air Force One). Simon não contou à família: disse aos pais que ia à Alemanha com a Força Aérea, o que era verdade. Em Dover, antes de embarcar, visitou o necrotério por onde passam os mortos em combate e recebeu colete e capacete. Voou num C-5 até a Alemanha e num avião-tanque (KC-135, na legenda "KC35"), sem defesas, até Bagram, pousando às 22h; dez minutos depois, três foguetes caíram a cerca de 100 jardas do nariz do avião. Dormiu duas ou três horas e acompanhou um airdrop num C-17, a 2.000 pés, sobre uma base avançada. Na volta, já embarcado num voo aeromédico, foi tirado cinco minutos antes da decolagem porque o piloto precisava de espaço para macas; não havia outro voo até terça, e era sábado (nas outras versões, "quatro dias"). Entrou em pânico, apontou o dedo para um oficial de relações públicas ("you get me on that plane") e, sozinho no quarto escuro, tentou inventar um propósito, sem sucesso; a calma veio quando se rendeu e decidiu servir. Nesse instante o major Throckmorton (nome incerto) abriu a porta com um voo; buscaram o outro oficial, Matt, na esteira da academia. Na pista, um cordão de segurança os reteve por causa de uma cerimônia de soldado caído: era o caixão que levariam, únicos três passageiros, 9h30 até Ramstein. No último trecho, um médico reservista de Austin, chefe da equipe que cuidava de um fuzileiro em coma induzido (o colega pisara numa mina e morrera), disse que 90 a 95% do pronto-socorro em casa são "bêbados ou idiotas" e que a honra daquelas missões "não se compara a uma carreira inteira". Pousaram em Andrews antes de uma tempestade, sob um arco-íris enorme. Cerca de duas semanas depois (nas outras versões, uma), no relato aos generais, travou e ouviu "go on". Ele diz que esta, e não a história de guerra que abre o livro, é a origem verdadeira de *Leaders Eat Last*, e que desde então diz "go on" aos amigos em dificuldade.
+
 **Lição:** realização é servir quem serve; gentileza às vezes é desconfortável.
 
-*(Cure for Loneliness, 07/01/2025; When Kindness Means Go On, 24/12/2025; Trevor Noah on Kindness, 12/06/2026)*
+*(Cure for Loneliness, 07/01/2025; When Kindness Means Go On, 24/12/2025; Trevor Noah on Kindness, 12/06/2026; Leaders Eat Last Journey, 11/11/2026)*
 
 ### §128 — A origem: depressão e o why a US$ 100
 
 [Relato do Simon] Abriu um pequeno negócio sabendo que mais de 90% fecham em três anos; no quarto ano perdeu a paixão, fingiu e caiu em depressão; uma amiga notou. Descobriu seu porquê e passou a ajudar amigos a achar o deles por US$ 100.
 
+[Relato do Simon] Em 11/2026 ele diz que ficou cerca de três meses deprimido e fingindo felicidade todo dia, e que ninguém além da amiga percebeu; que as primeiras apresentações do why foram em salas de estar de amigos de amigos, com bandeja de supermercado; que o trabalho novo não pagava melhor nem dava status, mas "it feels really good to serve"; e que a palestra do TED veio três anos depois da crise. A formulação desta vez: "if you're in a dark place and you don't tell anybody, it gets darker".
+
+[Relato do Simon] Em 11/2026 ele precisa a causa da crise que levou ao Golden Circle: a pequena consultoria de marketing ia bem, com bons clientes e alguns funcionários. O problema foi o crescimento: ele tocava tudo na força da personalidade, achava que tinha de estar em toda reunião e se viu além da própria capacidade ("I Peter-principled pretty quick"). "The stress wasn't failing. The stress was succeeding." Daí a tese de que o sucesso é um jogo mais difícil que o fracasso.
+
 **Lição:** a escuridão guardada só piora; o espaço seguro libera energia para resolver.
 
-*(Inspiration for Business Leadership, 08/10/2025; My Origin Story, 21/11/2025)*
+*(Inspiration for Business Leadership, 08/10/2025; My Origin Story, 21/11/2025; Change That Lasts, 17/11/2026; Stop Winning Arguments, 24/11/2026)*
 
 ### §129 — Early adopters e skin in the game
 
@@ -1233,9 +1420,11 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 
 [Relato do Simon] Júnior, ele e outra júnior fizeram sozinhos uma concorrência durante as festas; a agência usou o material e perdeu, e o chefe Dennis o promoveu dois níveis numa noite pela iniciativa. Peter (sobrenome incerto), o chefe do chefe e seu melhor chefe, nunca respondia: devolvia "o que você acha?", ensinou a testar ideias com colegas e a dizer "deu errado sob minha responsabilidade", e nunca gritava.
 
+[Relato do Simon] Em 11/2026 a legenda traz o nome completo, algo como Peter Intagliata (nome incerto; a legenda grafa "Peter and Tomaggio"). Simon repete que ele "nunca respondeu uma única pergunta" ("não sei, o que você acha que devemos fazer?" / "se eu soubesse, não estaria perguntando") e que acreditava em accountability total: ninguém entrava dizendo "algo deu errado", e sim "Peter, eu errei"; a resposta era "ok, o que você vai fazer para consertar?". Todos sabiam que ele os protegia.
+
 **Lição:** recompense o comportamento, não só o resultado; padrões altos com apoio criam autonomia.
 
-*(Middle Managers True Leaders, 26/02/2025; Innovate in the Workplace, 26/03/2025; How to Stay Optimistic, 02/05/2025; Leadership Has To Be Learned, 11/06/2025; Travel Infinite Mindset, 10/09/2025; Inspiration for Business Leadership, 08/10/2025)*
+*(Middle Managers True Leaders, 26/02/2025; Innovate in the Workplace, 26/03/2025; How to Stay Optimistic, 02/05/2025; Leadership Has To Be Learned, 11/06/2025; Travel Infinite Mindset, 10/09/2025; Inspiration for Business Leadership, 08/10/2025; Leading Through Complexity Pt1, 04/11/2026)*
 
 ### §131 — Como trataram Simon e como ele tratou
 
@@ -1257,9 +1446,11 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 
 [Relato do Simon] Todo novo funcionário recebe uma ligação dele: "você faz parte de algo maior" e "minha única expectativa é que você se encare de frente". "Banana" interrompe educadamente quem já fez seu ponto; "acima de cinco é sobre outra coisa"; quem manda e-mail nas férias sai do pool de bônus (uma funcionária cobrou isso dele). Na covid avisou que ficaria mais diretivo e pediu reclamações em duas semanas. Numa offsite, os aplicadores de perfil disseram como "má notícia" que a empresa seria Ted Lasso; Simon comemorou. Em grupo, o time resolve o Connections do NYT em cerca de 30 segundos.
 
+[Relato do Simon] Três acréscimos de 10 e 11/2026. (1) A equipe disparou por engano 17 mil e-mails (número da legenda) e ele começou a rir; usa o caso para mostrar que as pessoas contam os problemas quando sabem que a reação será essa, embora se confesse "a reactor", que reage mal e 30 segundos depois está bem. (2) Os scorecards dos executivos dele não medem bater número no fim do ano, e sim executar as jogadas como treinadas, modelo que aprendeu com a Trek; se a tendência é boa e a meta não veio, ele premia o time. (3) A regra das férias continua ("há diferença entre tirar férias e commuting from a beach"), mas ele deixou de ser dogmático com noites e fins de semana depois de ver dados de risco de saída e burnout.
+
 **Lição:** comunique o porquê das práticas; cultura de cuidado é conquista.
 
-*(Leaders Inspire Personal Growth, 31/01/2025; Middle Managers True Leaders, 26/02/2025; The Truth About Change, 07/03/2025; Myth of Perfect Meditator, 11/03/2025; Chaotic World Part 3, 05/08/2026; Bet on Yourself, 18/08/2026)*
+*(Leaders Inspire Personal Growth, 31/01/2025; Middle Managers True Leaders, 26/02/2025; The Truth About Change, 07/03/2025; Myth of Perfect Meditator, 11/03/2025; Chaotic World Part 3, 05/08/2026; Bet on Yourself, 18/08/2026; Can't Incentivize Performance, 29/10/2026; Most Powerful Leadership Question, 16/10/2026; Leading Through Complexity Pt2, 06/11/2026)*
 
 ### §134 — 360 e responsabilização
 
@@ -1281,9 +1472,11 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 
 [Relato do Simon] Pediu à equipe 15 ideias por pessoa em 48 horas (numa offsite, em 1h30), fez "dog pile" no estilo Boggle e classificou em verde, amarelo e vermelho: os melhores geradores de ideia executam mal, e os calados executam muito bem. Numa grande organização, sugeriu trocar o funcionário do mês por um "inovador do mês" que encarnasse os valores e trouxesse outro "que entende" às reuniões, até a rede funcionar sem ele.
 
+[Relato do Simon] Em 11/2026 ele acrescenta: verde é a ideia que se implementa em uma semana com pouco dinheiro; decide-se primeiro entre as verdes, depois amarelas e vermelhas. Como os melhores de ideia são os piores de execução e vice-versa, ele passou a formar duplas. Líderes seniores não participam da sessão (já falam quando querem), e ele, que pensa em voz alta, se obriga a calar. A regra de não haver "não" na sala: "let them say no, don't say no for them".
+
 **Lição:** separar gerar de executar; rede de early adopters.
 
-*(Generate Your Best Ideas, 27/01/2025)*
+*(Generate Your Best Ideas, 27/01/2025; Leading Through Complexity Pt1, 04/11/2026)*
 
 ### §137 — A amiga conspiracionista do Tennessee
 
@@ -1305,9 +1498,11 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 
 [Relato do Simon] Uma amiga exigiu terapia para salvar a amizade deles. Outra, que ele coachava 90 minutos por semana sem efeito, melhorou em semanas no casamento, na empresa e na maternidade quando passaram a "45 minutos para cada um", começando pelos problemas dele. Um amigo veterano de combate o chama de "brother" e diz "I love you" no fim de uma ligação casual. Um teste GlycanAge deu idade biológica 22 anos abaixo da cronológica, o que ele atribui a diversão e amigos.
 
+[Relato do Simon] Em 10/2026 ele detalha o que ouviu na empresa do teste: três fatores pesam na inflamação medida, genética (cerca de um terço), estilo de vida e estresse. Segundo o CEO da GlycanAge, muita gente do movimento da longevidade vai mal no teste e sai mais velha que a idade cronológica, por estressar demais o corpo e viver insegura; vai bem quem treina e come direito sem obsessão, aproveita a vida e tem propósito.
+
 **Lição:** amizade é relação que exige trabalho; servir cura mais que ser servido.
 
-*(How to Stay Optimistic, 02/05/2025; Love Life and Work, 09/09/2025; Three Words Friendships, 19/03/2026; Stop Being Socially Awkward, 19/05/2026)*
+*(How to Stay Optimistic, 02/05/2025; Love Life and Work, 09/09/2025; Three Words Friendships, 19/03/2026; Stop Being Socially Awkward, 19/05/2026; Best Years Yet to Come, 27/10/2026)*
 
 ### §140 — "Too much" e "put the shoes in the box"
 
@@ -1361,9 +1556,11 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 
 [Relato do Simon] Ron Bruder chegou ao primeiro encontro de terno de três peças com uma pasta sobre Simon e sempre atendia as ligações; quando Simon agradeceu, respondeu "e que bom que você é o meu". Ensinou os filhos a questionar o "don't walk": "como vocês sabem que não quer dizer correr?".
 
+[Relato do Simon] Detalhes da versão de 10/2026: alguém os apresentou, tiveram um encontro agradável "e foi só". Três ou quatro semanas depois, Simon, em começo de carreira, ligou para o escritório de Ron com uma dúvida e ele atendeu; seis ou sete semanas depois, outra dúvida, outra ligação atendida; depois almoço e amizade. Ron chegou a entrar em ligações para ajudá-lo a negociar contratos, porque negociava melhor. A palavra "mentor" só foi dita muito depois, na casa de Ron, na despedida. O motivo de ser mútuo: Simon era mais novo, via o mundo de outro jeito e fazia perguntas fora do comum, e Ron gostava disso.
+
 **Lição:** mentoria é mútua; questione as regras herdadas.
 
-*(Don Yaeger Leadership, 21/04/2026; Thoughts Make You Sick, 09/06/2026)*
+*(Don Yaeger Leadership, 21/04/2026; Thoughts Make You Sick, 09/06/2026; Finding a Good Mentor, 30/10/2026)*
 
 ### §147 — Comunidade na pobreza: Quênia e Dharavi
 
@@ -1380,6 +1577,70 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 **Lição:** barreiras moldam comportamento (o serviço poderia ser exigido do mesmo jeito); testemunhar gentileza contagia.
 
 *(Cure for Loneliness, 07/01/2025)*
+
+### §170 — A amiga do AVC: "sou uma pessoa melhor"
+
+[Relato do Simon] Uma amiga de 40 e poucos anos teve um AVC e ficou cega por um tempo. Mais de um ano depois, ele avisou que faria uma pergunta desconfortável e pediu que ela completasse: "queria que nunca tivesse acontecido, mas no fundo fico feliz que aconteceu porque...". Ela respondeu rápido e com vigor: "sou uma pessoa melhor, gosto mais de mim". Era crítica e impaciente; hoje tem "toda a paciência do mundo" e é mais gentil consigo e com os outros. Simon ressalva que não é prática de gratidão, é um mecanismo para enxergar o equilíbrio, e que não se pergunta no dia.
+
+**Lição:** depois de um tempo saudável, toda perda pode ser interrogada sobre o que deixou.
+
+*(Best Years Yet to Come, 27/10/2026)*
+
+### §171 — O amigo do padrão altíssimo e as amizades de conveniência
+
+[Relato do Simon] Um amigo só gasta tempo com quem o inspira, eleva ou faz crescer, e quer voltar para casa achando que valeu. Simon discorda em parte (falta a diversão pura), mas a conversa o fez olhar as próprias amizades e admitir que algumas eram de conveniência ou preguiça: gente boa, muito tempo à toa, um ocupando o espaço do outro para não ficar só. Tirou um pouco de energia delas e viu que se dissolveram sem ninguém ficar bravo nem dizer "cadê você?".
+
+**Lição:** o vínculo que some quando você para de empurrar mostra que nenhum dos dois lutaria por ele; guarde a energia para os que merecem reparo.
+
+*(Best Years Yet to Come, 27/10/2026)*
+
+### §178 — George Floyd: "é a primeira vez que você vê"
+
+[Relato do Simon] Depois do assassinato de George Floyd, Simon ligou para um amigo negro, abalado: um homem algemado, que já não era ameaça para ninguém, e aquilo continuava. Perguntou: "por que eu estou arrasado e você não?". O amigo: "porque é a primeira vez que você vê"; para ele era a centésima. A diferença, daquela vez, foi que havia câmera. Simon usa a história para argumentar contra a própria tese de que só vale o testemunho presencial: a câmera deu testemunho por todos os que não estavam lá.
+
+**Lição:** antes de estranhar a calma de alguém diante de um absurdo, considere que para ele não é novidade; e não despreze o testemunho gravado.
+
+*(Good News Worth the Effort, 03/11/2026)*
+
+### §179 — Cynthia e o chefe sempre positivo
+
+[Relato do Simon] Líder pela primeira vez, ele tinha uma única subordinada, Cynthia, e a deixava assistir a reuniões seniores só para aprender. Uma conference call com um cliente importante, com o chefe dele, o chefe do chefe e alguns pares na mesa, foi muito mal. Ao desligar, Simon desabafou contra o cliente e só depois lembrou que ela estava na sala. No corredor, pediu desculpas: ela não devia ter ouvido aquilo. Cynthia respondeu que estava feliz por ter ouvido: vinha penando com aquele cliente e, como ele era sempre tão positivo, achava que havia algo errado com ela; vê-lo frustrado a fez relaxar e perceber que não estava louca.
+
+**Lição:** positividade tóxica isola quem está sofrendo; mostrar a frustração real alivia e aproxima.
+
+*(Leading Through Complexity Pt1, 04/11/2026)*
+
+### §180 — A turma de pós-graduação e o grupo dos melhores alunos
+
+[Relato do Simon] Anos atrás ele deu aula numa pós-graduação em comunicação de marketing, com trabalho final em grupo e nota compartilhada. O plano era distribuir um aluno forte, um médio e um fraco por grupo; a escola o aconselhou a não fazer isso (na versão de 03/02/2026, foram os alunos fortes que reclamaram), e ele pôs todos os melhores num grupo só. Ao anunciar, a turma protestava achando que o jogo estava viciado. Em nenhum ano o grupo dos melhores ficou em primeiro: brigavam ("estou fazendo tudo", "você vai destruir meu GPA"), cada um por si. Os medianos, sabendo que não eram os mais brilhantes, contavam uns com os outros. Ele compara com o Dream Team de basquete, dizendo que ficou em segundo na primeira Olimpíada com profissionais (fato incerto: o Dream Team de 1992 ganhou o ouro; conferir antes de citar).
+
+**Lição:** um time mediano com objetivo comum supera um time de estrelas que joga cada uma por si.
+
+*(Grit with Angela Duckworth, 03/02/2026; Leading Through Complexity Pt1, 04/11/2026)*
+
+### §193 — A primeira palestra paga: o cheque para a MS Society
+
+[Relato do Simon] Antes das redes sociais, o único jeito de espalhar a ideia do why era falar: em salas de estar de amigos de amigos, além das descobertas de why a US$ 100. Ele não sabia que palestrar era profissão; achava que só dava palestra quem tinha atravessado o Pacífico a remo ou escalado o Everest, e que o cachê ia para caridade. Na primeira palestra paga ofereceram US$ 2.500 (número incerto, de legenda); ele mandou fazer o cheque para a MS Society e voltou para o emprego. Só quando alguém disse "you know you're allowed to keep the money" percebeu que podia viver daquilo. Ele corrige dois mitos: o TED não foi o começo nem rendeu o contrato do livro; saíram no mesmo mês por coincidência.
+
+**Lição:** ele nunca planejou a carreira; seguiu a ideia que não conseguia parar de contar.
+
+*(Stop Winning Arguments, 24/11/2026)*
+
+### §194 — O CEO que o chamou de ingênuo: "So don't use them"
+
+[Relato do Simon] Nos primeiros anos, sem nome, era interrompido e provocado por plateias de executivos. Numa sala cheia de CEOs, a primeira pergunta do dia: você já dirigiu uma empresa com mais de 100 pessoas? Não. Com centenas de milhões de dólares de receita? Não. "Acho que você é ingênuo, não entende de negócios, e nenhuma das suas ideias vai funcionar no mundo real." Simon olhou para ele: "So don't use them. Next question." Ele explica que não briga porque não acha que está certo: tem um ponto de vista e foi convidado a compartilhá-lo. Diz que sente até um pouco de falta disso: "everybody's really nice now".
+
+**Lição:** quem oferece um ponto de vista, e não uma verdade, não precisa defendê-lo.
+
+*(Stop Winning Arguments, 24/11/2026)*
+
+### §195 — O misfit: direito na Inglaterra e Gonzo
+
+[Relato do Simon] Queria ser promotor criminal. Terminou a faculdade nos EUA na época do julgamento de O. J. Simpson, desiludido com um sistema que lhe pareceu mais de ganhar e perder do que de verdade e justiça, e foi estudar direito na Inglaterra. Na metade do curso desistiu: o meio era "inglês demais", a ponto de a falta de um terno risca de giz na entrevista poder custar a vaga. Voltou aos EUA e foi direto para publicidade e marketing. Tendo chegado aos EUA aos 10 anos, é deslocado nos dois países; nos EUA isso desperta curiosidade, no Reino Unido "não sabem o que fazer com você". "Gonzo is my spirit animal": nos Muppets, cada um é um bicho, e Gonzo é definido como "weirdo".
+
+**Lição:** o deslocamento que atrapalha num ambiente vira vantagem em outro.
+
+*(Stop Winning Arguments, 24/11/2026)*
 
 ## História e ideias
 
@@ -1435,9 +1696,11 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 
 [Relato do Simon] Até 1979, o noticiário era serviço público sem modelo de negócio (Walter Cronkite). A crise dos reféns no Irã fez a audiência do *Nightline*, de Ted Koppel, explodir; a fairness doctrine foi desmontada (Simon acha que no governo Reagan); hoje o noticiário vende anúncio como qualquer programa.
 
+[Relato do Simon] Três acréscimos de 11/2026. (1) A frase que ele atribui a Ted Koppel: antes dávamos às pessoas as notícias de que precisavam, quisessem ou não; hoje damos as que elas querem, precisem ou não. (2) Quando Ted Turner criou a CNN, não havia 24 horas de notícia; a grade foi preenchida com gente gritando, e sobrou "23 horas de newsertainment e 1 hora de notícia". (3) Quando os blogs surgiram, as empresas pressionaram os jornalistas a blogar em vez de marcar a diferença de padrão; rebaixar o jornalista elevou o blogueiro. A proposta dele: cada emissora vende a publicidade de um programa por dia a preço fixo, sem variar com a audiência, com selo de "free press broadcast". [Fala de David Begnaud] Ele ouviu (e avisa que não checou) que Roger Ailes fundou a Fox News para falar com os "esquecidos" do meio do país, que as outras redes tinham perdido.
+
 **Lição:** "you get the behavior you reward".
 
-*(Where Is Simon Going, 13/05/2025)*
+*(Where Is Simon Going, 13/05/2025; Good News Worth the Effort, 03/11/2026)*
 
 ### §156 — Voo United 232
 
@@ -1544,3 +1807,11 @@ Cada case tem um número (§N). Histórias repetidas em vários vídeos foram co
 **Lição:** esforço é prova de amor.
 
 *(Ask Yourself What If, 03/06/2025)*
+
+### §172 — Envelhecimento: os números citados por Kerry Burnight
+
+[Relato da convidada Kerry Burnight, com um dado de Simon] Segundo ela, pesquisa de Yale mostra que quem acredita que "velho é ruim" vive em média 7,5 anos menos do que quem vê coisas boas em envelhecer. Ter senso de propósito, mantidas as outras variáveis, está associado a vida mais longa e saudável, por inflamação menor. Todos os dias 12 mil pessoas fazem 65 anos (presumivelmente nos EUA). O termo healthspan teria entrado no vocabulário nos anos 1980. O MIT AgeLab criou um "fulfillment index" que começa a ser usado em consultórios (ela cita a CenterWell, da Humana; nomes incertos na legenda). Simon acrescenta que aprendeu recentemente que idosos têm taxas de suicídio muito altas. Todos os números foram ditos de passagem, sem fonte detalhada: conferir antes de usar.
+
+**Lição:** a mensagem "não envelheça" encurta a vida de quem acredita nela.
+
+*(Best Years Yet to Come, 27/10/2026)*

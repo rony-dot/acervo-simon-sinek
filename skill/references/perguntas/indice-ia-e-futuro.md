@@ -1,6 +1,6 @@
 # Índice de perguntas — IA e Futuro
 
-12 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
+15 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
 
 - **IA-001** Quais empregos a IA vai afetar, e devo ter medo? — *IA, inteligência artificial, empregos, trabalho do conhecimento, colarinho azul, editor, futuro do trabalho* → `ia-e-futuro-1.md`
 - **IA-002** Num mundo com cada vez mais IA, como manter o senso de propósito? — *IA, inteligência artificial, emprego, trabalho do conhecimento, prompt, editor, propósito* → `ia-e-futuro-1.md`
@@ -14,3 +14,6 @@
 - **IA-010** Como usar melhor a IA no dia a dia, além de fazer perguntas como no Google? — *IA, prompt, modelo, agentes, GDPval, produtividade, Ethan Mollick, bajulação* → `ia-e-futuro-1.md`
 - **IA-011** Como um líder deve comunicar a adoção de IA ao time em meio a tanta ansiedade? — *inteligência artificial, demissões, transparência, contexto, ansiedade, linha de frente, curto prazo* → `ia-e-futuro-1.md`
 - **IA-012** A IA vai substituir médicos, professores e mentores? — *inteligência artificial, médico, bedside manner, cuidado humano, substituição, mentoria, tecnologia* → `ia-e-futuro-1.md`
+- **IA-013** Qual é a responsabilidade do líder com o time num momento de disrupção como a IA, quando nem ele tem as respostas? — *IA, disrupção, mudança, experimentar, early adopters, reestruturação, transparência, segunda-feira* → `ia-e-futuro-1.md`
+- **IA-014** O que muda na dinâmica de um time quando alguns dos 'colegas' são agentes de IA? — *IA, agentes, data driven, data informed, decisão, advogados, métrica, visão* → `ia-e-futuro-1.md`
+- **IA-015** Vale a pena tentar prever o que a IA vai fazer com os empregos e com a cultura da empresa? — *IA, previsões, empregos, trabalho do conhecimento, encanador, prompt engineer, hobby, human skills* → `ia-e-futuro-1.md`

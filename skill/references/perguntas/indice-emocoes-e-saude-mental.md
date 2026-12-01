@@ -1,6 +1,6 @@
 # Índice de perguntas — Emoções e Saúde Mental
 
-19 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
+22 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
 
 - **EM-001** Como fazer alguém do time realmente desligar nas férias? — *férias, descanso, produtividade, autoestima, incentivo, bônus, burnout* → `emocoes-e-saude-mental-1.md`
 - **EM-002** Cobrar por meditação, terapia ou desenvolvimento pessoal distorce a prática? — *disciplina, hábitos, meditação, skin in the game, streak, novidade, autoconhecimento* → `emocoes-e-saude-mental-1.md`
@@ -21,3 +21,6 @@
 - **EM-017** Qual é a principal habilidade para ter sucesso no namoro e nos relacionamentos? — *desconforto, relacionamento, comunicação, emoções, autocuidado, tóxico, compromisso* → `emocoes-e-saude-mental-2.md`
 - **EM-018** Por que, com tanta conversa sobre saúde mental, as pessoas estão cada vez mais ansiosas e deprimidas? — *saúde mental, mental fitness, ansiedade, depressão, terapia, dia de saúde mental, redes sociais* → `emocoes-e-saude-mental-2.md`
 - **EM-019** Como parar de me fazer de vítima e quebrar padrões que se repetem na minha vida? — *vitimismo, vítima, padrões, responsabilidade, narrativa, rótulos, bandeira vermelha, journaling* → `emocoes-e-saude-mental-2.md`
+- **EM-020** Como lidar com o medo e a insegurança de envelhecer? — *envelhecer, idade, insegurança, etarismo, humor, growing with age, aparência, crença* → `emocoes-e-saude-mental-2.md`
+- **EM-021** De onde vem a autoconfiança de verdade? Ela vem de vencer? — *autoconfiança, processo, vitória, resultado, performance, dopamina, 75/25, fundamentos* → `emocoes-e-saude-mental-2.md`
+- **EM-022** Como trocar a história que eu conto sobre uma experiência ruim, e dá para fazer isso sozinho? — *história, vítima, herói, hipnose, auto-hipnose, medo, subconsciente, reimaginar* → `emocoes-e-saude-mental-2.md`

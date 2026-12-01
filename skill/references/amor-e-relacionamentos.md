@@ -26,6 +26,16 @@ O namoro é invenção recente da Revolução Industrial americana, e casamentos
 
 *(Get Better at Love, 15/09/2026; Why We Fall Wrong Person, 07/07/2026; Choose Your Seven Humans, 18/11/2025)*
 
+## Earn, não win: a relação se conquista todo dia
+
+Simon separa "ganhar" de "conquistar". Tratamos relação como algo a vencer: a pessoa corteja, leva a jantares caros, se arruma, se desdobra, e a meta é ganhar o outro. Ganhou, acabou: "sou preguiçoso, fico no sofá vendo TV e espero que meu par goste de mim por quem eu sou, não pelo esforço que ponho na relação". A mentalidade de vencer serve só para o começo. Para ficar numa relação ou numa amizade feliz existe uma corte contínua: "earn your relationship every day". Ele gosta de "earn" porque é verbo sem linha de chegada, o oposto de "win" (a mesma lógica do Infinite Game aplicada ao casal).
+
+A nuance veio de uma pergunta do coach Jim Curtis: e quando a pessoa fica presa em "se eu não conquistar, não sou amada"? Em que ponto dá para descansar no amor? Simon aceita a distinção: uma coisa é trabalhar demais porque não me acho digno do amor e preciso merecê-lo de novo a cada dia; outra é saber que sou digno e conquistar porque o esforço em si dá alegria. [Fala de Jim Curtis] Convém definir o que se está conquistando: se for o amor, parte-se de que a pessoa é, por natureza, não amável; melhor um alicerce de "eu te amo" e, sobre ele, créditos e débitos de todo dia, como numa conta. O sacrifício máximo, brincam os dois, é buscar alguém no aeroporto (JFK e LAX não contam).
+
+Simon estende ao trabalho: emprego é relação, com funcionários e com clientes, e o que faz dar certo é a mesma emoção humana com outro vocabulário.
+
+*(Change That Lasts, 17/11/2026)*
+
 ## Harville Hendrix: imago, consciência adulta e aprender a receber amor
 
 [Fala de Harville Hendrix, terapeuta de casais] O inconsciente carrega uma "imago", a imagem do cuidador da infância que não atendeu nossas necessidades. Quando aparece alguém parecido, o cérebro diz "uau": "Nature's trying to finish an agenda that it didn't get to finish in the parenting period." Mas a pessoa escolhida também não supre. Os primeiros cerca de 18 meses são fantasia; quando a diferença aparece, você sabe que está com a pessoa certa, porque ali está o trabalho. Simon resiste, testa em si ("Oh, damn it... it works") e traduz como projeção: escolhemos os traços que confirmam a narrativa e armamos o outro para falhar.

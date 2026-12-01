@@ -1,6 +1,6 @@
 # Índice de perguntas — Confiança e Segurança
 
-10 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
+12 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
 
 - **CF-001** O que é segurança psicológica de verdade e como começo a construí-la no meu time? — *segurança psicológica, confiança, vulnerabilidade, feedback, admitir erro, exemplo do líder, cultura nice* → `confianca-e-seguranca-1.md`
 - **CF-002** Devo manter ou promover quem tem ótimos números mas é tóxico para o time? — *desempenho, confiança, SEAL Team 6, pessoa tóxica, promoção, caráter, cultura, coaching* → `confianca-e-seguranca-1.md`
@@ -12,3 +12,5 @@
 - **CF-008** Como escolher quem entra ou sobe no time quando todos são ótimos tecnicamente? — *SEAL Team Six, confiança, desempenho, membro tóxico, promoção, seleção, time* → `confianca-e-seguranca-1.md`
 - **CF-009** Como um vendedor mantém a confiança dos clientes e a própria motivação num momento caótico? — *vendas, crise, caos, confiança, empatia, cliente, parceria, conexão* → `confianca-e-seguranca-1.md`
 - **CF-010** Vale a pena pedir desculpas primeiro se a outra pessoa é que começou? — *desculpa, ir primeiro, liderança, conflito, reciprocidade, accountability, relação* → `confianca-e-seguranca-1.md`
+- **CF-011** Como criar um time que experimenta e aceita errar rápido, se muita gente tem medo de falhar? — *fail fast, cair, experimentação, inovação, segurança psicológica, Fuzileiros, followership, erro* → `confianca-e-seguranca-1.md`
+- **CF-012** Qual é o jeito mais rápido de um líder quebrar a confiança do time sem querer? — *confiança, quebrar confiança, ideias, brainstorm, humilhação, coerência, verde amarelo vermelho, não* → `confianca-e-seguranca-1.md`

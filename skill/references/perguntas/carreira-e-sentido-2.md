@@ -1,6 +1,6 @@
-# Perguntas e respostas — Carreira e Sentido (2/2)
+# Perguntas e respostas — Carreira e Sentido (2/3)
 
-Fichas CS-017 a CS-029. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
+Fichas CS-017 a CS-031. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
 
 ---
 ## CS-017 — E se eu me sinto burro e acho que nunca vou entender um assunto difícil?
@@ -383,3 +383,64 @@ Fichas CS-017 a CS-029. Cada ficha traz a pergunta, as formas parecidas de pergu
 **Princípio.** Quem convidou você já decidiu que você tem valor; e uma identidade baseada no seu porquê sobrevive a qualquer cargo.
 
 **Fonte.** *(Trust Yourself, 25/08/2026)* — `transcricoes/texto/20260825-how-to-trust-yourself-when-everyone-has-an-opinion.txt`
+
+---
+## CS-030 — Meu trabalho está me adoecendo, mas eu gosto da empresa. Como mudar o que eu faço sem pedir demissão?
+
+**Também perguntam assim:**
+  - Como propor ao chefe um trabalho que hoje o meu cargo não permite?
+  - Dá para se reinventar dentro da mesma empresa?
+  - Como sair de uma função que me esgota sem queimar pontes?
+  - Vale abrir mão de um cargo importante para fazer o que faz sentido?
+
+**Quem perguntou.** Simon pergunta a David Begnaud se contar histórias humanas foi descoberta ou decisão, e como ele saiu do noticiário. Quem RESPONDE é o convidado David Begnaud, jornalista da CBS.
+
+**A resposta, completa:**
+
+1. [Resposta de David Begnaud] Ele era o principal correspondente nacional da CBS News: bateu na porta de mais mães de vítimas de massacres do que consegue lembrar e por anos conseguiu compartimentar, cobrir uma chacina e jantar com amigos sem despejar o trauma.
+2. O ponto de ruptura foi o furacão Maria, em Porto Rico (2017): a matéria de dois minutos não dava conta, ele passou a relatar tudo pelo celular e não conseguiu mais ficar 'do outro lado da cerca'. Voltou exausto, com a saúde mental afetada.
+3. Ele separa a decisão da empresa: 'that's a me decision', e por isso isenta a CBS. Não quis passar os 25 anos seguintes atrás da linha.
+4. Em vez de romper, foi à CEO com o pedido e o problema juntos: quero contar as histórias que nos unem, provar que dão audiência e ajudar a gerar mudança; vocês não podem me deixar fazer isso neste cargo, 'so love me enough to let me go'.
+5. A chefe respondeu que seria um experimento dos dois. O obstáculo eram os padrões aplicados ao correspondente nacional; a solução, dele, foi deixar o cargo e virar 'contributor', figura que já existia e pode atuar fora.
+6. Manteve um quadro semanal na emissora e abriu a própria empresa, Do Good Crew. Os dois lados ainda estão 'definindo enquanto fazem'.
+7. Ele não disse 'vocês são ultrapassados, tchau'; disse 'e se fizermos isso juntos?'. Sente falta do noticiário? 'Not one bit.'
+8. Simon resume: a CBS o deixou experimentar 'com o MP3' dentro da indústria do disco.
+
+**Frases originais:**
+  - *"You can't let me do it, so love me enough to let me go."*
+  - *"This is an experiment that you and I are going to do together."*
+  - *"I said, hey, what if we do this together?"*
+
+**Princípio.** Para mudar de trabalho sem romper, leve ao chefe o desejo junto com a estrutura que o torna possível, mesmo que custe o título.
+
+**Fonte.** *(Good News Worth the Effort, 03/11/2026)* — `transcricoes/texto/20261103-why-good-news-is-worth-the-effort-journalist-david-begnaud.txt`
+
+---
+## CS-031 — Preciso chegar ao fundo do poço para largar um caminho que dá dinheiro, ou dá para mudar antes de doer?
+
+**Também perguntam assim:**
+  - Só se muda de vida depois de uma crise?
+  - Dá para sair de um emprego que paga bem sem estar em sofrimento?
+  - Por que a gente só muda quando dói?
+  - É fácil falar de felicidade quando já se tem dinheiro?
+
+**Quem perguntou.** Simon pergunta a Jim Curtis (coach e hipnoterapeuta, ex-executivo de startups), que largou salário e opções de ações. Quem RESPONDE é o convidado Jim Curtis; Simon enquadra o tema na abertura do episódio e o cutuca com a objeção do cínico.
+
+**A resposta, completa:**
+
+1. A pergunta de Simon: dinheiro e felicidade ficaram confundidos; é preciso estar em dor para escolher se afastar do dinheiro, ou dá para fazer isso de um lugar saudável?
+2. Resposta de Jim Curtis: é a dor. A dor toma a decisão em tudo. Ele pergunta de volta quando foi a última vez que alguém tomou uma decisão boa, que durou, por prazer; no caso dele, nunca.
+3. Os exemplos dele: malha porque dói, muda a alimentação porque dói, entra e sai de relações porque dói, troca de emprego, ganha mais dinheiro porque dói ter pouco e talvez ganhe menos porque dói ter demais. A dor move a sabotagem e o sucesso.
+4. A história: 25 anos como executivo contratado por fundos; na pandemia, prédio condenado, morte da mãe, cachorro doente, álcool e comida ruim; 13 horas num pronto-socorro de Nova York, às 2h, com suspeita de doença grave. Saiu dizendo 'tomorrow everything changes' e mudou dieta, médicos, rotina e trabalho.
+5. Simon testa a objeção do cínico: é fácil buscar felicidade quando já se fez dinheiro. Jim responde que riqueza é relativa: para a maioria dos americanos ele tem de sobra, mas conhece gente que gastaria o patrimônio dele numa noite de pôquer; as aspirações crescem, a gente se acostuma e, sem gratidão, volta a se sentir pobre.
+6. Simon conta que a história dele é parecida: por fora ia bem, por dentro não queria mais trabalhar; a saída foi fazer algo com mais propósito.
+7. O enquadramento de Simon na abertura: a dor ajuda a mudar e muitas vezes escolhe por nós, mas a mudança só se sustenta quando é feita com propósito; em Jim, foi o propósito, não a dor, que o pôs num caminho novo.
+
+**Frases originais:**
+  - *"When's the last time you made a really good decision that stuck based on pleasure?"*
+  - *"It's this pain that drives everything, both our sabotage and our success."*
+  - *"Pain can indeed help us make changes, but the only way for those changes to really stick is we make them with purpose."*
+
+**Princípio.** A dor costuma disparar a mudança, mas só o propósito a faz durar.
+
+**Fonte.** *(Change That Lasts, 17/11/2026)* — `transcricoes/texto/20261117-the-secret-to-change-that-lasts-transformational-coach-jim-c.txt`

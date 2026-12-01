@@ -1,4 +1,4 @@
-# Perguntas e respostas — Comunicação e Conversas (1/2)
+# Perguntas e respostas — Comunicação e Conversas (1/3)
 
 Fichas CO-001 a CO-016. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
 

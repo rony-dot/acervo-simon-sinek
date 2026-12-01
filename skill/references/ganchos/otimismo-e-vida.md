@@ -1,6 +1,6 @@
 # Ganchos — Otimismo e Vida
 
-Os 12 mais fortes do tema, de 122 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/otimismo-e-vida.md` na raiz do repositório.
+Os 15 mais fortes do tema, de 156 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/otimismo-e-vida.md` na raiz do repositório.
 
 **Crédito:** ao usar, cite o Simon Sinek (ou o convidado indicado). As adaptações em português não acrescentam ideia ao original.
 
@@ -29,6 +29,21 @@ Os 12 mais fortes do tema, de 122 garimpados nos vídeos do Simon. Cada um traz 
   *"Tell me the day you fell in love with your wife. You can't. So why does the self-help world say you have to fall in love with yourself like it's an event?"*
   *(Search for Self-Love, 01/04/2025)*
   Amor-próprio se constrói como qualquer amor: aos poucos.
+
+- **Se a gente vai viver todos esses anos a mais, pra que eles servem?**
+  *"If we're going to live all these extra years, what are they actually for?"*
+  *(Best Years Yet to Come, 27/10/2026)*
+  Pergunta que ninguém do movimento faz; abre um vídeo sozinha.
+
+- **Completa essa frase: eu queria que isso nunca tivesse acontecido, mas no fundo eu fico feliz que aconteceu porque...**
+  *"Finish this sentence: I wish this never happened, but I'm secretly glad it did because..."*
+  *(Best Years Yet to Come, 27/10/2026)*
+  Frase de completar que obriga a achar o ganho na perda.
+
+- **Por que você quer viver muito? Não é pra ficar bonito no caixão.**
+  *"Why do you want to live a long time? It's not so that in your casket you will look a certain way."*
+  *(Best Years Yet to Come, 27/10/2026)* · fala de Kerry Burnight
+  Humor negro que resume a crítica à longevidade pela aparência.
 
 
 ## Contraintuitivos

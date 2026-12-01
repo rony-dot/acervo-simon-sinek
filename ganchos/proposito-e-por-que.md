@@ -1,6 +1,6 @@
 # Banco de ganchos — Propósito e Por Quê
 
-Todos os 86 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/proposito-e-por-que.md`.
+Todos os 121 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/proposito-e-por-que.md`.
 
 
 ## Aberturas — para a primeira frase do vídeo
@@ -34,6 +34,11 @@ Todos os 86 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *"What do you do? I'm a door opener. I'm an inviter. And one of the ways I do it is as a founder."*
   *(Trust Yourself, 25/08/2026)* · força 4
   Defina-se pelo seu porquê, não por um cargo que vai passar.
+
+- **Ninguém acorda de manhã e fala: como é que eu vou ser autêntico hoje?**
+  *"Nobody wakes up in the morning and says, how can I be authentic?"*
+  *(Hard to Be Yourself, 18/11/2026)* · força 4
+  Desmonta com humor um conselho que todo mundo repete e ninguém sabe aplicar.
 
 - **Minha carreira é um acidente. Eu sou a prova viva de que não ter plano na vida dá certo.**
   *"My career is an accident. I'm living proof that not having a plan for life works out just fine."*
@@ -98,6 +103,21 @@ Todos os 86 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *(Most Mission Statements Are Meaningless, 14/06/2026)* · força 4
   Propósito na parede não é propósito em ação.
 
+- **Talvez eles tenham esquecido quem você é, e você nunca vai esquecê-los. Você não quer ser essa pessoa para todo mundo que trabalha com você?**
+  *"They may have forgotten who you are, and you will never forget them. Don't you want to be that person to everyone you work with?"*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Fecho emocional do exercício do professor; chama à ação.
+
+- **Por que a sua empresa faz o que faz? Crescimento. Crescimento para quê? Valor para o acionista. Valor para o acionista para quê? Dever fiduciário. Dever fiduciário para quê?**
+  *"Why does your company do what you do? Growth. Growth for what purpose? Shareholder value. Shareholder value for what purpose? Fiduciary duty. Fiduciary duty for what purpose?"*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  A escada de 'para quê' desmonta a resposta pronta de qualquer executivo.
+
+- **Quanta gente passa a vida inteira querendo significar alguma coisa pra uma única pessoa?**
+  *"How many people go throughout their whole life wishing they could mean something to just one person?"*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4 · fala de Jefferson Fisher
+  Recoloca o tamanho de 'ajudar só um'.
+
 - **Muitos de nós misturamos a identidade com o trabalho. E se eu não gosto do meu trabalho, então quem eu sou?**
   *"So many of us intertwined our identities with our work. And if I don't like my work, then who am I?"*
   *(Discover Your Mojo, 25/05/2023)* · força 3
@@ -107,6 +127,21 @@ Todos os 86 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *"What kind of world are you trying to build? Don't tell me entertainment. That's every entertainment company."*
   *(What's Your Origin Story?, 26/09/2026)* · força 3
   Visão diferencia; categoria não.
+
+- **Qual era o problema que as pessoas enfrentavam, a ponto de cem anos atrás os seus fundadores dizerem: a gente vai correr o risco de um fracasso enorme para fazer isso?**
+  *"What was the problem that people were facing that 100 years ago your founders said, we're going to risk the chance of overwhelming failure to do this?"*
+  *(Legacy Companies Problem, 09/10/2026)* · força 3
+  Devolve a empresa à origem com uma pergunta concreta.
+
+- **Qual é a razão maior, além do seu produto, para você estar no negócio? E quais são os jeitos novos de dar vida a isso? É aí que estão as oportunidades.**
+  *"What is the bigger reason, other than your product, that you're in business? And what are the innovative ways that you can bring that to life? That's where the opportunities lie."*
+  *(Legacy Companies Problem, 09/10/2026)* · força 3
+  Liga propósito a oportunidade de negócio, não a discurso.
+
+- **Por que você começou no balé? Eu sempre pergunto isso aos alunos, porque com tanta competição e rede social eles perdem a noção de por que fazem aquilo.**
+  *"Why did you start ballet? I always ask students that, because with the rise of competing and social media, they lose sense of why they're doing it."*
+  *(Remember Why You Started |  Simon Sinek + Isabella McGuire Mayes | A Bit of Optimism #Podcast, 12/11/2026)* · força 3 · fala de Isabella McGuire Mayes
+  A pergunta do porquê na boca de uma professora.
 
 
 ## Contraintuitivos
@@ -181,6 +216,21 @@ Todos os 86 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *(Grit with Angela Duckworth, 03/02/2026)* · força 4
   Causa verdadeira é a favor de algo, não só contra.
 
+- **Eu trabalho com propósito. Então comecei a inventar um propósito: você está aqui para testemunhar e contar a história deles. Eu me sentia ótimo. E três minutos depois estava de volta no pânico.**
+  *"I'm in the purpose business. So I started inventing purpose: you're here to give witness and tell their story. I'd feel amazing. And three minutes later I was back in deep panic."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 4
+  O próprio autor do Why admite que propósito inventado não segura.
+
+- **Se você tem a chance de servir uma plateia de 5 mil pessoas e o seu padrão pra voltar feliz pra casa é uma, de jeito nenhum. Sobe esse número.**
+  *"If you have the opportunity to serve an audience of 5,000 and your standard to go home happy is one, absolutely not. Up those numbers."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4
+  Ataca um clichê de palestrante.
+
+- **Se eu disser que quero 5 milhões de dólares de receita no ano que vem, eles montam um sistema pra isso, e eu vou odiar ir trabalhar todo dia. Os 5 milhões são um mecanismo pra algo maior.**
+  *"If I say I want $5 million in revenues next year, they'll build me a system for it, and I'll hate coming to work every day. The $5 million is a mechanism for something bigger."*
+  *(To Scale, You Need Systems. And Systems Need Vision., 02/11/2026)* · força 4
+  Meta financeira sem visão gera a empresa que o dono odeia.
+
 - **A gente fala em seguir uma visão. Mas chega uma hora em que é a visão que conduz você.**
   *"We talk about following a vision, but at some point the vision leads you, as opposed to you following the vision."*
   *(Rebel With a Cone, 02/12/2025)* · força 3
@@ -190,6 +240,11 @@ Todos os 86 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *"When you start with why, you're talking directly to the part of the brain that controls feelings like trust and loyalty, and all behavior."*
   *(How Does the Golden Circle Work? | Simon Sinek, 31/05/2026)* · força 3
   Inspirar é falar com o cérebro límbico.
+
+- **Eu sempre quis ser meu próprio chefe. Tá, mas isso não é propósito. É uma meta. Uma boa meta.**
+  *"I've always wanted to be my own boss. Okay, that's not really a purpose. That's a goal. It's a nice goal."*
+  *(Change That Lasts, 17/11/2026)* · força 3
+  Pega a resposta mais comum de empreendedor e reclassifica.
 
 
 ## Frases de veredito
@@ -274,6 +329,36 @@ Todos os 86 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *(What's Your Origin Story?, 26/09/2026)* · força 4
   Voltar às raízes revela oportunidades além do produto.
 
+- **Se você se define como empresa de mídia, só pode fazer mídia.**
+  *"If you define yourself as a media company, then you can only do media."*
+  *(Legacy Companies Problem, 09/10/2026)* · força 4
+  Curta e transferível: troque 'mídia' por qualquer setor.
+
+- **A autenticidade vira o resultado, não o ponto de partida.**
+  *"Authenticity becomes the result rather than the input."*
+  *(Hard to Be Yourself, 18/11/2026)* · força 4
+  Inverte a ordem do conselho 'seja autêntico' em uma linha.
+
+- **Você está aqui para servir seres humanos que estão servindo seres humanos.**
+  *"You're here to serve human beings who are serving human beings."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Define o papel do líder (e do RH) numa linha.
+
+- **A dor ajuda, sim, a gente a mudar. Mas o único jeito de a mudança durar é fazer com propósito.**
+  *"Pain can indeed help us make changes, but the only way for those changes to really stick is we make them with purpose."*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  Separa o gatilho (dor) do que sustenta (propósito).
+
+- **Quando você fez um vídeo sobre você, ninguém assistiu. Quando fez um vídeo sobre os outros, todo mundo assistiu.**
+  *"When you made a video about yourself, nobody watched it. When you made a video about others, everyone watched it."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4
+  Regra de conteúdo dita com um caso real.
+
+- **Quando você vive fora do seu porquê, o estresse sobe. Você se pega correndo atrás de coisa material. E, se sair demais dele, os seus amigos vão dizer: eu não sei mais quem você é.**
+  *"When you live inconsistent with your why, you will find higher stress. You will find yourself chasing material things. And if you really go outside of it, your friends will say: I don't know who you are anymore."*
+  *(Your WHY Is Your Foundation | Simon Sinek, 09/11/2026)* · força 4
+  Sintomas reconhecíveis de quem saiu do próprio propósito.
+
 - **Seu porquê é basicamente quem você é quando está no seu melhor natural. Nem sempre a gente está lá, mas saber o que busca vira um norte.**
   *"Your why is basically who you are when you're at your natural best. We're not always there, but knowing what you're striving for provides a north star."*
   *(WHY is our North Star, 08/08/2022)* · força 3
@@ -308,6 +393,56 @@ Todos os 86 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *"To serve those who serve others is the greatest joy anyone can achieve in life."*
   *(Parenting and Leadership, 06/06/2026)* · força 3
   Propósito como serviço.
+
+- **Seja um servo das pessoas à sua volta, o que não quer dizer fazer por elas.**
+  *"Become a servant to the people around you, which doesn't mean do it for them."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 3
+  Corrige a leitura errada de liderança servidora.
+
+- **A gente inventa uma bobagem racionalizada que dura um pouquinho.**
+  *"We come up with some rationalized nonsense that lasts a little bit."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 3
+  Nomeia o autoengano de quem fabrica sentido.
+
+- **Viver uma vida de serviço é escolher servir quem serve os outros. Não todo mundo.**
+  *"To live a life of service means the choice to serve those who serve others. Not everybody."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 3
+  O 'não todo mundo' dá precisão a uma ideia que ele repete.
+
+- **Mesmo feridos, eles estão nos devolvendo alguma coisa.**
+  *"Even when they're wounded, they're giving back to us."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 3
+  Sobre o trauma care de guerra chegando aos hospitais civis.
+
+- **Vamos redefinir a palavra fé: um senso profundo de obrigação e de serviço a uma crença, uma causa ou um poder maior do que todos nós.**
+  *"Let's redefine the word faith: a deep sense of obligation and service to a belief, a cause, or a power bigger than all of us."*
+  *(Change That Lasts, 17/11/2026)* · força 3
+  Definição de fé que serve para religioso e para ateu.
+
+- **É por isso que se tem propósito no trabalho: o propósito da empresa é maior do que qualquer autoridade, qualquer dever fiduciário, qualquer investidor.**
+  *"This is the reason to have purpose at work: the purpose of our company is bigger than any authority, any fiduciary duty, any investor."*
+  *(Change That Lasts, 17/11/2026)* · força 3
+  Propósito como instância acima do chefe; dá chão para dizer não.
+
+- **O único jeito de o nosso trabalho virar infinito é quando a gente chega com o coração puro pra dar, e os outros não só incorporam aquilo como passam adiante.**
+  *"The only way our work becomes infinite is when we show up with the purity of heart to give, and others not only embody it themselves but give it to others."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 3
+  Liga propósito e Infinite Game numa frase.
+
+- **Você não precisa se preocupar com os números, os cliques, as curtidas. Só precisa de um pouco de reforço de que fez o bem hoje. Então vai lá e faz de novo amanhã.**
+  *"You don't need to worry about the numbers, the clicks, the likes. All you need is a little reinforcement that you done good today. So go do good again tomorrow."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 3
+  Alívio prático para quem cria conteúdo.
+
+- **É fácil saber se uma empresa obedece mesmo ao próprio propósito: olhe as decisões que ela toma. Elas têm que ser coerentes.**
+  *"You can easily tell when a company truly obeys its purpose: look at the decisions that they make. They should be consistent."*
+  *(Make Decisions That Align with Your Purpose, 10/10/2026)* · força 3
+  Teste simples: propósito se mede em decisão, não em frase.
+
+- **O maior elogio que alguém pode me fazer é: isso foi inspirador. Fala direto com a fundação de quem eu sou.**
+  *"The greatest compliment anyone can ever pay me is: that was inspiring. It speaks to the foundation of who I am."*
+  *(Your WHY Is Your Foundation | Simon Sinek, 09/11/2026)* · força 3
+  Mostra como o porquê define até o elogio que importa.
 
 
 ## Analogias e imagens
@@ -347,6 +482,16 @@ Todos os 86 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *(Short-Term Mistake CVS, 25/09/2026)* · força 4
   Justificativas que contradizem o propósito não convencem.
 
+- **Você está numa roda de hamster que não leva a lugar nenhum. Dá para contar os passos e não sair do lugar. Contar o dinheiro e não sentir nada.**
+  *"You're working on a hamster wheel that's going nowhere. You can count the steps but go nowhere. Count the money and feel nothing."*
+  *(Change That Lasts, 17/11/2026)* · força 4
+  Imagem concreta para trabalho sem propósito; fecha com frase curta.
+
+- **A fundação de uma casa é importante? Pois o porquê é isso. É a fundação de quem a gente é.**
+  *"Is the foundation of a house important? That's what a why is. It is the foundation of who we are."*
+  *(Your WHY Is Your Foundation | Simon Sinek, 09/11/2026)* · força 3
+  Analogia simples que responde 'pra que serve um porquê'.
+
 
 ## Casos e histórias
 
@@ -369,6 +514,11 @@ Todos os 86 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *"They pulled cigarettes. This was billions of dollars worth of revenues, not millions, billions. And Wall Street went nuts."*
   *(Short-Term Mistake CVS, 25/09/2026)* · força 5
   Propósito de verdade aparece na decisão que custa caro.
+
+- **Foi a maior honra da minha vida: tendo acabado de aprender o que é servir de verdade, poder levar para casa alguém que entende de serviço mais do que eu jamais vou entender.**
+  *"It was the greatest honor of my life: having just learned what true service means, getting to bring home someone who understands service more than I ever will."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 5
+  Clímax emocional da história do Afeganistão.
 
 - **Minha vida parecia boa, mas eu não queria mais acordar pra trabalhar. Eu sabia como fazia e o que fazia, mas não sabia por quê.**
   *"My life looked fine and good, but I didn't want to wake up and go to work anymore. I knew how I did things and what I did, but I didn't know why."*
@@ -430,6 +580,21 @@ Todos os 86 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *(Trusting Your Gut ≠ Guessing | Simon Sinek and Mary Holland Nader | A Bit of Optimism, 27/08/2026)* · força 4
   A intuição checa se a decisão está alinhada aos valores.
 
+- **Naquele momento de rendição, veio uma calma intensa. Eu decidi que queria servir. Eu varreria o chão se quisessem. Não importava o quanto a tarefa fosse braçal.**
+  *"In that moment of surrender, this intense calm came over me. I decided that I wanted to serve. I would sweep floors if they wanted me to. I didn't care how menial the tasks were."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 4
+  O ponto de virada da história: a calma vem de parar de pensar em si.
+
+- **O médico de pronto-socorro me disse: 90 a 95% de quem passa pelo PS é bêbado ou idiota. Aqui não tem um único bêbado nem idiota. A honra que eu sinto nessas missões não se compara a uma carreira inteira.**
+  *"The ER doctor told me: 90 to 95% of the people who come through the ER are either drunks or idiots. There's not a single drunk or idiot here. The honor I get on these missions doesn't equate to an entire career."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 4
+  Fala do médico reservista, relatada por Simon: quem salva vidas todo dia diz onde está o sentido.
+
+- **Eu nunca vou conhecer essas crianças, e essas crianças nunca vão saber quem eu sou.**
+  *"I'll never meet those kids, and those kids will never know who I am."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 4 · fala de Jefferson Fisher
+  Dá rosto ao efeito invisível de um conselho.
+
 - **O Dick Robinson, da Scholastic, trazia a causa em toda reunião: lembrem, é inspirar as crianças a amar ler. As pessoas adoravam. Era por isso que trabalhavam lá.**
   *"Dick Robinson at Scholastic would bring up the cause in every meeting: remember, it's to inspire kids to love reading. People loved it. That's why they worked there."*
   *(Embody Love of your Brand | Simon Sinek, 24/10/2022)* · força 3
@@ -445,7 +610,18 @@ Todos os 86 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *(A Symbol of My Cause | Simon Sinek, 20/07/2023)* · força 3
   Símbolos físicos lembram o propósito no meio da rotina.
 
+- **No fim de toda reunião vinha aquele momento desconfortável em que um dos médicos perguntava: mas vocês não vendem cigarro nas lojas de vocês?**
+  *"At the end of all of these meetings, there was this uncomfortable moment when one of the doctors would ask: don't you sell cigarettes in your shops?"*
+  *(Make Decisions That Align with Your Purpose, 10/10/2026)* · força 3
+  A pergunta incômoda que expõe o propósito de fachada.
+
+- **Eu nunca imaginei escrever livros ou subir em palcos. Não era a carreira que eu tinha escolhido. Eu descobri uma coisa de que eu precisava, e ela resolveu o meu problema.**
+  *"I never expected to be writing books or sitting on stages. This wasn't my chosen career. I discovered there's something that I needed, and it solved the problem for me."*
+  *(When I Discovered the Concept of WHY, 21/11/2026)* · força 3
+  Origem acidental dá credibilidade à ideia.
+
 - **Minha teoria aos 12 anos era que o jeito certo de deixar o mundo mais pacífico era virar diretor da CIA. Aí meu pai me deu um livro sobre os crimes dela.**
   *"My 12-year-old theory was that the right way to make the world more peaceful was to become director of the CIA. Then my dad bought me a book on its crimes."*
   *(Confessions of a LinkedIn Co-Founder | A Bit of Optimism #Podcast, 17/09/2025)* · força 2 · fala de Reid Hoffman
   A vontade de melhorar o mundo vem antes do caminho.
+

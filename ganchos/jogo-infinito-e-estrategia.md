@@ -1,6 +1,6 @@
 # Banco de ganchos — Jogo Infinito e Estratégia
 
-Todos os 83 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/jogo-infinito-e-estrategia.md`.
+Todos os 98 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/jogo-infinito-e-estrategia.md`.
 
 
 ## Aberturas — para a primeira frase do vídeo
@@ -14,6 +14,11 @@ Todos os 83 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *"There's no such thing as winning business. But listen to the language of so many business leaders and it becomes clear they don't know the game they're playing."*
   *(There's No Such Thing As "Winning" Business, 27/07/2023)* · força 4
   Jogar para vencer num jogo sem fim corrói confiança, cooperação e inovação.
+
+- **Se eu disser: construa sua empresa para bater os números deste ano, você vai tomar um conjunto de decisões. Se eu disser: construa para durar além de você, 50 anos, eu quase não preciso te dar direção.**
+  *"If I say: build your company so you hit your numbers this year, you'll make a certain number of decisions. If I say: build it so it can last beyond yourself, 50 years, I don't have to give you much direction."*
+  *(Most Powerful Leadership Question, 16/10/2026)* · força 4
+  Mostra que o horizonte muda as decisões sem precisar de regra.
 
 
 ## Perguntas que prendem
@@ -37,6 +42,21 @@ Todos os 83 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *"They stab each other in the back and they hit their goal. So, do we give them rewards?"*
   *(Performance-Driven Companies, 28/05/2026)* · força 4
   A forma como se bate a meta importa tanto quanto a meta.
+
+- **E se eu morresse amanhã? Eu ia querer que este negócio continuasse? E do que ele precisaria para continuar se eu morresse?**
+  *"What if I was to die tomorrow? Would I want this business to go on? And what would I need for this business to go on if I was to die?"*
+  *(Change That Lasts, 17/11/2026)* · força 4 · fala de Jim Curtis
+  Teste de sucessão que qualquer dono pode fazer no banho.
+
+- **A pessoa criativa de mentalidade infinita acorda todo dia e pergunta: como eu posso ser uma versão melhor de mim? E boa sorte para todo o resto.**
+  *"An infinite-minded creative person wakes up every single day and says, how can I be a better version of myself? And I wish everybody else the best of luck."*
+  *(Hard to Be Yourself, 18/11/2026)* · força 3
+  Fecho generoso: competir consigo e torcer pelos outros.
+
+- **Eles falam em ser o número um ou, a minha favorita, ser o melhor. Com base em quê? Em que métricas, prazos ou condições que todo mundo combinou?**
+  *"They talk about being number one, or my favorite one: being the best. Based on what? Based upon what agreed-upon metrics, time frames or conditions?"*
+  *(We Are ALL Players in the Infinite Game, 26/10/2026)* · força 3
+  Desmonta o 'somos os melhores' com uma pergunta.
 
 
 ## Contraintuitivos
@@ -219,6 +239,36 @@ Todos os 83 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *(The Importance of Balance, 28/08/2026)* · força 4
   Carse percebeu que todos falavam de vencer e ninguém de jogar.
 
+- **As editoras estavam tentando vender livros. Não estavam tentando dar às pessoas o que ler.**
+  *"The publishing industry was trying to sell books, not trying to give people things to read."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4
+  Separa produto de serviço numa frase.
+
+- **Eles achavam que o trabalho era vender álbum. Não entenderam que o trabalho era nos dar música.**
+  *"They thought their job was sell albums. They didn't understand their job was give us music."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4
+  Diagnóstico dos incumbentes que cabe em qualquer setor.
+
+- **Toda empresa que decide pelos dados, em vez de decidir informada por eles, tem falta de visão.**
+  *"Any company that is making data decisions as opposed to data-informed decisions has a lack of vision."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Diagnóstico provocador para quem se orgulha de ser data driven.
+
+- **Se você não tem visão, a única coisa que você tem é o que está na frente do seu nariz, o trimestre, e aí você vai fazer o que os números mandarem.**
+  *"If you have no vision, the only thing you have is the thing sitting right in front of your face, the quarter, and so you're going to do whatever the numbers tell you to do."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Explica o curto-prazismo como ausência de visão.
+
+- **Se a tendência está na direção certa e eu perco o número, eu fico feliz e premio o time.**
+  *"If I'm trending in the right direction but I miss the number, I'm happy and I reward the team."*
+  *(Most Powerful Leadership Question, 16/10/2026)* · força 4
+  Prática concreta de mentalidade infinita.
+
+- **'Se tem sangue, é manchete' funciona pra audiência de curto prazo. Mas ao longo de 10, 15, 20 anos, você fica sem integridade, sem público e sem confiança.**
+  *"'If it bleeds, it leads' is good for short-term ratings. But over the course of 10, 15, 20 years, you have no integrity, you have no following and you have no trust."*
+  *(The Only Qualification That Matters | David Begnaud + Simon Sinek | A Bit of Optimism Podcast, 05/11/2026)* · força 4
+  Curto × longo prazo aplicado a mídia e a qualquer conteúdo.
+
 - **No jogo infinito, novos jogadores entram a qualquer momento, as regras mudam e o objetivo é continuar no jogo o máximo possível. E os negócios são um jogo infinito.**
   *"In an infinite game, new players can join anytime, the rules are changeable, and the objective is to stay in the game as long as possible. Turns out business is an infinite game."*
   *(Finite and Infinite Games | Simon Sinek, 31/10/2022)* · força 3
@@ -258,6 +308,31 @@ Todos os 83 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ct
   *"There's a lot of competition, but I think we need more play."*
   *(Game Theory to Infinite Game, 05/06/2026)* · força 3
   Brincar é jogar sem conclusão, o espírito infinito.
+
+- **O problema das empresas antigas é que elas só enxergam como concorrência as empresas que já conhecem. Quem faz o mesmo que elas.**
+  *"The struggle with legacy organizations is they view their competition only as the companies they're familiar with. The people who do what they do."*
+  *(Legacy Companies Problem, 09/10/2026)* · força 3
+  Diagnóstico direto: o perigo vem de onde a empresa não olha.
+
+- **O maior erro que as pessoas cometem na vida, e mais ainda em qualquer trabalho criativo, é tentar competir com outra pessoa que faz a mesma coisa.**
+  *"The biggest mistake people make in life, and especially in any creative pursuit, is they try and compete against somebody else doing the same creative thing."*
+  *(Hard to Be Yourself, 18/11/2026)* · força 3
+  Leva o jogo infinito para o criador de conteúdo.
+
+- **Ser o melhor numa competição vale só para aquele dia, contra aquelas pessoas. E o outro pode ter tido sorte.**
+  *"Being the best in a competition, it's only that day versus those people. And somebody else might have gotten lucky."*
+  *(Process Builds Confidence, 10/11/2026)* · força 3
+  Relativiza o ranking sem desmerecer o esforço.
+
+- **Se você fizer a coisa certa o máximo que puder, sabendo que vai errar e assumindo quando errar, pode até demorar mais, mas você termina com mais integridade, mais confiança, e morre com um sorriso no rosto.**
+  *"If you do the right thing as often as you can, knowing that you will make mistakes and taking accountability when you do, it may be a slower burn, but you end up with more integrity, more trust, and you'll die with a smile on your face."*
+  *(The Only Qualification That Matters | David Begnaud + Simon Sinek | A Bit of Optimism Podcast, 05/11/2026)* · força 3
+  Promessa de longo prazo para quem escolhe o caminho lento.
+
+- **Encarar as coisas difíceis dá à gente clareza de verdade sobre o que a gente realmente quer.**
+  *"Contemplating the difficult things allows us to have real clarity in what we truly want."*
+  *(Change That Lasts, 17/11/2026)* · força 2 · fala de Jim Curtis
+  Fecho da ideia de pensar na própria morte para decidir.
 
 
 ## Analogias e imagens

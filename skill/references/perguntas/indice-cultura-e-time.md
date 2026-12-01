@@ -1,6 +1,6 @@
 # Índice de perguntas — Cultura e Time
 
-29 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
+31 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
 
 - **CT-001** Como fazer uma sessão de brainstorming que gere ideias boas de verdade? — *brainstorming, ideias, inovação, dog pile, 15 ideias, execução, time* → `cultura-e-time-1.md`
 - **CT-002** Como fazer os funcionários valorizarem os programas de desenvolvimento que a empresa oferece? — *desenvolvimento, onboarding, take yourself on, comunicação, retenção, salário, cultura* → `cultura-e-time-1.md`
@@ -31,3 +31,5 @@
 - **CT-027** Como ajudar as pessoas a continuarem dando graça umas às outras quando o pavio fica curto? — *graça, pandemia, recompensa, reconhecimento entre pares, incentivos, cultura, Eaton* → `cultura-e-time-2.md`
 - **CT-028** Qual o papel da curiosidade na liderança? — *curiosidade, Connections, feedback, narrativas, rótulos, empatia, inovação* → `cultura-e-time-2.md`
 - **CT-029** Como acabar com a fofoca e os rótulos sobre colegas dentro do time? — *fofoca, narrativas, rótulos, caráter, desabafo, cultura, time* → `cultura-e-time-2.md`
+- **CT-030** Qual é o padrão que mais pesa para montar e manter um time de alto desempenho? — *alto desempenho, time, bônus, incentivo individual, Navy SEALs, melhores alunos, dream team, amor* → `cultura-e-time-2.md`
+- **CT-031** Os mais jovens do meu time têm pavor de errar em público. Como criar um ambiente em que eles arrisquem? — *risco, geração Z, medo de errar, exposição, redes sociais, experimentar, prêmios, laboratório* → `cultura-e-time-2.md`

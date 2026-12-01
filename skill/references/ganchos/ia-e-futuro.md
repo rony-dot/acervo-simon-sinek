@@ -1,8 +1,16 @@
 # Ganchos — IA e Futuro
 
-Os 12 mais fortes do tema, de 66 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/ia-e-futuro.md` na raiz do repositório.
+Os 13 mais fortes do tema, de 87 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/ia-e-futuro.md` na raiz do repositório.
 
 **Crédito:** ao usar, cite o Simon Sinek (ou o convidado indicado). As adaptações em português não acrescentam ideia ao original.
+
+
+## Aberturas — para a primeira frase do vídeo
+
+- **Nos anos 70 e 80, os robôs chegaram às fábricas. O operário disse: vamos perder o emprego. E o mundo de colarinho branco respondeu: é o futuro, meu bem. Adapte-se. Requalifique-se. Pois é, o pêndulo volta.**
+  *"In the '70s and '80s, robots showed up in factories. The blue-collar world said: we're going to lose our jobs. And the white-collar world said: it's the future, baby. Adapt. Reskill. Well, the pendulum does swing."*
+  *(Leading Through Complexity Pt2, 06/11/2026)*
+  História com ironia e virada; abre um vídeo sobre IA sozinha.
 
 
 ## Perguntas que prendem

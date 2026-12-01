@@ -1,6 +1,6 @@
 # Ganchos — Jogo Infinito e Estratégia
 
-Os 12 mais fortes do tema, de 83 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/jogo-infinito-e-estrategia.md` na raiz do repositório.
+Os 12 mais fortes do tema, de 98 garimpados nos vídeos do Simon. Cada um traz a versão em português falado (em negrito), a fala original e a fonte. Banco completo: `ganchos/jogo-infinito-e-estrategia.md` na raiz do repositório.
 
 **Crédito:** ao usar, cite o Simon Sinek (ou o convidado indicado). As adaptações em português não acrescentam ideia ao original.
 

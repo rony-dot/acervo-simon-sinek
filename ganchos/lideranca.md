@@ -1,6 +1,6 @@
 # Banco de ganchos — Liderança
 
-Todos os 202 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/lideranca.md`.
+Todos os 246 ganchos deste tema, ordenados por força dentro de cada tipo. Use Ctrl+F para buscar por palavra. Força vai de 2 (apoio) a 5 (abre um vídeo). A seleção dos melhores está em `skill/references/ganchos/lideranca.md`.
 
 
 ## Aberturas — para a primeira frase do vídeo
@@ -35,6 +35,11 @@ Todos os 202 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Remembering Bob Chapman, 23/06/2026)* · força 5
   A Barry-Wehmiller é a prova de que liderar pondo pessoas primeiro funciona em escala.
 
+- **Nas Forças Armadas, dão medalha para quem está disposto a se sacrificar para que os outros ganhem. Nos negócios, damos bônus para quem está disposto a sacrificar os outros para que a gente ganhe.**
+  *"In the military they give medals to people who are willing to sacrifice themselves so that others may gain. In business we give bonuses to people who are willing to sacrifice others so that we may gain."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 5
+  Simetria perfeita; abre um vídeo sobre liderança sozinha.
+
 - **Eu odeio o termo soft skills. A gente precisa das habilidades técnicas pra fazer o trabalho e das habilidades humanas pra ser humanos melhores.**
   *"I hate the term soft skills. We need the hard skills to do our jobs, and we need the human skills to be better humans."*
   *(Soft Skills? No, Human Skills!, 26/12/2022)* · força 4
@@ -65,6 +70,11 @@ Todos os 202 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Company Culture, 19/02/2026)* · força 4
   Por isso temos gerentes e não líderes.
 
+- **Eu conheci grandes líderes sem aquelas visões enormes de Richard Branson ou Steve Jobs. Conheci grandes líderes quietos, que ficam no canto. Mas a característica que todo grande líder que eu conheci tem é coragem.**
+  *"I've met great leaders who don't have big Richard Branson, Steve Jobs visions. I've met great leaders who are quiet, who sit in the corner. But the one characteristic every great leader I've met has is courage."*
+  *(Great Leaders Great Courage, 27/11/2026)* · força 4
+  Derruba carisma e visão para ficar com um traço só.
+
 - **Sempre me perguntam como começar um programa de liderança sem muito orçamento, e eu respondo sempre a mesma coisa: comece um clube do livro.**
   *"People ask how they can start a leadership training program when they don't have a big budget, and I always say the same thing: start a book club."*
   *(The Infinite Game Book Club!, 28/11/2022)* · força 2
@@ -87,6 +97,16 @@ Todos os 202 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"The biggest question leaders need to ask: what am I offering in the age of uncertainty? A place to learn? A place to belong?"*
   *(It Sounds Like Entitlement. It Isn't., 30/04/2026)* · força 4 · fala de Eliza Filby
   Sem estabilidade, o líder precisa oferecer outra coisa.
+
+- **A sua mensagem é faça a coisa certa? Ou é: se você está numa posição de autoridade, cuidando de padrões e regras, e alguém quer fazer a coisa certa, ache um jeito de apoiar e trabalhar junto?**
+  *"Is your message do the right thing? Or is your message, if you're in a position of authority, tasked with upholding standards and enforcing rules, and somebody wants to do the right thing, find ways to support them and work with them?"*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4
+  Vira o recado de quem age para quem manda.
+
+- **Quando alguma coisa der errado, diga ao time: bom, o que você vai fazer? Eu estou aqui para ajudar, mas o problema é do seu turno.**
+  *"When something goes sideways, say to your team: well, what are you going to do? I'm here to help, but the problem's on your watch."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Frase pronta que devolve o problema sem abandonar a pessoa.
 
 - **Se você é sensível e emotivo, pode ser um bom líder? Claro. Aliás, eu queria mais líderes sensíveis e com emoções.**
   *"If you are sensitive and emotional, can you be a good leader? Of course. In fact, I want more leaders to be sensitive and have emotions."*
@@ -160,6 +180,11 @@ Todos os 202 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"It's embarrassing that I have a career. I talk about trust and cooperation. There should be no demand for my work."*
   *(Ask THIS of Every Leader, 20/09/2026)* · força 5
   A demanda revela o que falta no mercado.
+
+- **Você joga para vencer, mas não treina para vencer. Você treina para melhorar.**
+  *"You play to win, but you don't train to win. You train to get better."*
+  *(Process Builds Confidence, 10/11/2026)* · força 5
+  Distinção nova, curta e aplicável a qualquer time.
 
 - **Você não consegue rir e ficar triste ao mesmo tempo. Nem rir e ter medo ao mesmo tempo. Senso de humor é essencial pra uma grande liderança.**
   *"You cannot laugh and be sad at the same time. You cannot laugh and be scared at the same time. A good sense of humor is essential to great leadership."*
@@ -321,6 +346,21 @@ Todos os 202 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(ANYONE Can Be a Leader | Simon Sinek, 14/09/2026)* · força 4
   Liderança é habilidade a ser aprendida.
 
+- **Líder usa demais o 'vocês'. 'Vocês são um time incrível, vocês fizeram isso.' Eu acho meio condescendente. O melhor é dizer: nós fizemos isso.**
+  *"Leaders overuse the second person. 'You're an amazing team, you did this.' I find it a little condescending. The better way is to say: we did this."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Vira do avesso um elogio que todo chefe acha que é inspirador.
+
+- **Se você não acredita no seu time, nada parece que vai dar certo, e você acha que tem que resolver todo problema e conferir o trabalho de todo mundo. As pessoas sentem essa ansiedade.**
+  *"If you don't believe in your team, nothing looks like it's going to work out, and you think you have to solve every problem and double-check everybody's work. People can feel that anxiety."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Liga microgestão a falta de fé no time, não a zelo.
+
+- **Quem batizou de soft skills criou um problema de marca. Ninguém quer nada mole. Isso aqui é negócio. Todo mundo quer ser um humano melhor, ninguém quer ser mais mole.**
+  *"Whoever named soft skills: it's a branding problem. Nobody wants anything soft. This is business. Everybody wants to be a better human, nobody wants to be more soft."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 4
+  Explica com humor por que empresas não investem em habilidades humanas.
+
 - **Todo mundo tem capacidade de ser líder. Isso não quer dizer que todo mundo deva ser, ou queira ser, porque liderar custa um grande sacrifício pessoal.**
   *"We all have the capacity to be a leader. It doesn't mean everybody should be a leader, or wants to be, because it comes at great personal sacrifice."*
   *(The Real Job of a Leader, 18/04/2023)* · força 3
@@ -330,6 +370,16 @@ Todos os 202 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"Adulthood and modern work have become condoms for conflict. I don't want to be blamed, I don't want to put myself out there."*
   *(Flaw Becomes Your Edge, 05/03/2025)* · força 3 · fala de Hasan Minhaj
   Burocracia dilui responsabilidade e coragem.
+
+- **Um erro que muitos de nós cometemos é mergulhar e consertar o problema. Isso faz as pessoas deferirem tudo a você o tempo todo.**
+  *"A mistake a lot of us make is we swoop in and fix the problems. It makes people just defer to you all the time."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 3
+  Mostra o custo escondido de ser o chefe que resolve.
+
+- **Nas escolas de balé dizem qual tem que ser o resultado, e você só tem que responder ok. O que eu faço é dizer como fazer aquilo acontecer de verdade.**
+  *"In ballet schools they'll say what the result needs to be, and you're just supposed to say okay. What I do is tell them how to actually make that happen."*
+  *(Process Builds Confidence, 10/11/2026)* · força 3 · fala de Isabella McGuire Mayes
+  Mostra a diferença entre cobrar a meta e ensinar o caminho.
 
 
 ## Frases de veredito
@@ -418,6 +468,11 @@ Todos os 202 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"You can't lead a company. You can only manage a company, manage processes. You can only lead people."*
   *(Embrace the Role, 21/09/2026)* · força 5
   Liderança é uma experiência humana, não administrativa.
+
+- **Eles não ligam para o futuro. Não ligam para a eficiência daqui a cinco anos. Eles ligam para: como vai ser a minha segunda-feira?**
+  *"They don't care about the future. They don't care about efficiencies five years from now. They care about: what does my Monday look like?"*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 5
+  Resume em uma pergunta o que todo funcionário quer saber numa mudança.
 
 - **As pessoas dão sangue, suor e lágrimas para seguir um líder que elas sentem que as enxerga como ser humano e se importa com o bem-estar delas.**
   *"People will give their blood, sweat and tears to follow a leader who they believe sees them as a human being and cares about their well-being."*
@@ -699,6 +754,36 @@ Todos os 202 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Delegating or Micromanaging, 02/10/2026)* · força 4
   Delegar é orientar sem tomar a bola.
 
+- **O objetivo não é punir o sujeito. O objetivo é: como eu levo esse homem para o hospital rápido e em segurança?**
+  *"The goal isn't hold him accountable. The goal is how do I get this guy to the hospital quickly and safely."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4
+  Recoloca o propósito da regra acima da aplicação da regra.
+
+- **Eu nunca vou pedir desculpa por fazer o que parece ser a coisa humana a fazer.**
+  *"I will never apologize for doing what feels like the human thing to do."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4 · fala de David Begnaud
+  Posição firme de quem escolheu a pessoa antes do protocolo.
+
+- **Praticar otimismo é parte central de ser um bom líder. É acreditar no seu time.**
+  *"The practice of optimism is core to being a good leader. It's belief in your team."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Traz o otimismo do discurso para uma prática de gestão.
+
+- **Eles não te seguem porque você sabe tudo. Eles seguem a sua confiança de que você consegue conduzi-los pelo desconhecido.**
+  *"They're not following that you know everything. They're following your confidence that you can lead them into the unknown."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Libera o líder da obrigação de ter resposta.
+
+- **Uma empresa decidiu cuidar das pessoas e deixar as pessoas cuidarem do cliente. A outra decidiu empurrar números e garantir que as pessoas empurrem números.**
+  *"One company has decided to take care of its people and let the people take care of the customer. The other has decided to drive numbers and make sure their people are driving numbers."*
+  *(Good vs Bad Management, 13/11/2026)* · força 4
+  Duas escolhas de gestão lado a lado.
+
+- **É assim que a liderança deveria ser. Eu não deveria estar num podcast falando de liderança. Deveria ser tão normal que não impressionasse ninguém.**
+  *"This is how leadership should be. I shouldn't be on a podcast talking about leadership. It should be so normal that it's unimpressive."*
+  *(Process Builds Confidence, 10/11/2026)* · força 4
+  Autocrítica inesperada de quem vive de falar do tema.
+
 - **É preciso muita coragem pra dizer: sim, foi ótimo, mas o que nos trouxe até aqui não vai nos levar até lá.**
   *"It takes tremendous courage to say: yes, that was great, but what got us here will not get us there."*
   *(Start Challenging Yourself | Simon Sinek, 01/11/2022)* · força 3
@@ -774,6 +859,66 @@ Todos os 202 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Ask THIS of Every Leader, 20/09/2026)* · força 3
   Mudar o mundo exige que cada líder faça sua parte.
 
+- **A pessoa que sabe mais, que tem mais contexto, está te dando um desafio. Ache o dinheiro.**
+  *"The person who knows more, who has more context, is giving you a challenge. Find the money."*
+  *(Disney's Yes If, 20/11/2026)* · força 3
+  Mostra o papel de quem tem senioridade: devolver a restrição como desafio.
+
+- **Quando o líder diz 'olha o que vocês fizeram', ele cria separação. Bom líder procura jeitos de conectar, não de separar.**
+  *"When they say 'look what you did', it creates separation. Good leaders are trying to find ways to connect, not separate."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 3
+  Explica por que o pronome importa.
+
+- **Liderar bem é saber seguir bem.**
+  *"Good leadership is good followership."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 3
+  Fórmula curta que inverte a ideia de liderança.
+
+- **Você pode ser o mais competente tecnicamente, mas se não sabe se dar com gente, não vai dar certo. Se falhar em qualquer uma das duas, sua carreira vai ser curta.**
+  *"You could be the most technically proficient person, but if you don't know how to get along with people, it's not going to work out. If you fail at either one, you're going to have a short career."*
+  *(Leading Through Complexity Pt2, 06/11/2026)* · força 3
+  Coloca técnica e relação no mesmo peso.
+
+- **Se a pessoa não aceita ser treinada, eu quero ajudá-la a se formar.**
+  *"If they're uncoachable, then I want to help them graduate."*
+  *(Earn Their Trust, 14/10/2026)* · força 3
+  Eufemismo com intenção: demitir como formatura.
+
+- **Eu não amarro o desempenho dos meus executivos a um número no fim do ano.**
+  *"I don't tie my executives' performance to a number at the end of the year."*
+  *(Most Powerful Leadership Question, 16/10/2026)* · força 3
+  Afirmação que contraria o padrão de bônus.
+
+- **É preciso coragem para experimentar algo novo mesmo que isso faça as métricas caírem no curto prazo.**
+  *"You need courage to experiment with something new even if it means the metrics go down in the short term."*
+  *(Great Leaders Great Courage, 27/11/2026)* · força 3
+  Leva a coragem para o terreno do número.
+
+- **É preciso coragem para estar errado. É preciso coragem para dizer não sei. É preciso coragem para pedir ajuda.**
+  *"You need courage to be wrong. You need courage to say I don't know. You need courage to ask for help."*
+  *(Great Leaders Great Courage, 27/11/2026)* · força 3
+  Tríade ritmada das três frases difíceis.
+
+- **Ninguém consegue treinar para vencer. Só dá para treinar para o movimento ficar melhor, para a jogada ficar melhor.**
+  *"Nobody can train to win. You can only train to get the movement better, to get the play better."*
+  *(Process Builds Confidence, 10/11/2026)* · força 3
+  Tira a cobrança do placar de dentro do treino.
+
+- **Eu acho que você tem que estar no mesmo nível dos seus alunos. Estou aqui para te levar aonde você quer chegar, como companheira de time, e não: eu mando, você faz, senão já viu.**
+  *"I think you should be on the same level with your students. I'm here to get you to where you want to go as a teammate, rather than: I'm telling you what to do, do it or else."*
+  *(Process Builds Confidence, 10/11/2026)* · força 3 · fala de Isabella McGuire Mayes
+  Define a postura de coach em linguagem simples.
+
+- **Muito professor e muita escola fazem daquilo uma coisa sobre eles: eu quero que a minha escola tenha a fama de que a minha aluna ganhou. Nem é mais sobre a aluna.**
+  *"A lot of teachers and schools make it about them: I want my school to have the reputation that my student won. It's not even about the student."*
+  *(Process Builds Confidence, 10/11/2026)* · força 3 · fala de Isabella McGuire Mayes
+  Serve para o líder que usa o time para a própria reputação.
+
+- **Desobediência civil é isso: você pode quebrar a lei pra fazer a coisa certa, mas também tem que aceitar a consequência de talvez ir preso.**
+  *"Civil disobedience is: you can break the law to do the right thing, but you also have to accept the consequences that you might go to jail."*
+  *(The Only Qualification That Matters | David Begnaud + Simon Sinek | A Bit of Optimism Podcast, 05/11/2026)* · força 3
+  Define o preço de quebrar regras por princípio.
+
 - **A criatividade floresce diante de problemas, obstáculos ou caos. Experimentar melhora qualquer coisa.**
   *"Creativity thrives in the face of problems, obstacles or chaos. Experimentation makes for better anything."*
   *(What is the role of Creative Thinking in organizations?, 25/01/2023)* · força 2
@@ -783,6 +928,11 @@ Todos os 202 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"You want to be a complete leader."*
   *(Adapt Your Leadership Style | Simon Sinek, 23/10/2025)* · força 2
   Quem é bom na parte humana precisa aprender a dura, e vice-versa.
+
+- **É impressionante o quanto o trabalho afeta a nossa vida pessoal.**
+  *"It's amazing how much work will impact our private lives."*
+  *(Work and Home Linked, 25/11/2026)* · força 2
+  Fecho de apoio para o argumento.
 
 
 ## Analogias e imagens
@@ -847,6 +997,26 @@ Todos os 202 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Embrace the Role, 21/09/2026)* · força 4
   Liderança é estilo de vida, não função de expediente.
 
+- **A gente quer trabalhar com gente, e pra gente, que tenha o jeito de um bom médico. Gente que saiba dar notícia difícil.**
+  *"We want to work for people and with people who have good bedside manners. We want to work with people who know how to deliver difficult information to us."*
+  *(Information Isn't Interaction, 07/10/2026)* · força 4
+  Leva o 'bedside manner' do consultório para a liderança.
+
+- **A lei diz: proibido veículo motorizado no parque. Ninguém estava falando de cadeira de rodas elétrica.**
+  *"The law says no mechanical vehicles in the park. They didn't mean electric wheelchairs."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4
+  Exemplo instantâneo da diferença entre letra e intenção.
+
+- **Quando eu estou em desvantagem diante de alguém com mais diplomas que um termômetro tem graus, ou mais dinheiro do que eu vou imaginar na vida, eu fico igual a todo mundo quando entro pela lente de: qual é a coisa certa a fazer?**
+  *"When I'm outnumbered by someone who's got more degrees than a thermometer or more wealth than I'll ever imagine, I always am equal with everyone when I come at it through the lens of what's the right thing to do."*
+  *(Good News Worth the Effort, 03/11/2026)* · força 4 · fala de David Begnaud
+  Dá a quem tem menos poder na sala um critério que nivela.
+
+- **Não existe home run em reestruturação. Se você for o melhor gestor de mudança do mundo, vai bater uma tripla.**
+  *"There's no such thing as a home run in a restructure. If you're the best change manager in the world, you'll hit a triple."*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Ajusta a expectativa de quem lidera reorganização.
+
 - **Todo mundo pareceu aliviado de saber o que fazer. As pessoas só não sabem o que fazer. Estão tentando existir sem ocupar espaço.**
   *"Everyone seemed relieved to know what they should be doing. People just don't know what to do. They're trying to exist without taking up space."*
   *(Two Years Left, Angela Trimbur, 08/07/2025)* · força 3 · fala de Angela Trimbur
@@ -856,6 +1026,11 @@ Todos os 202 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"No coach is on the field."*
   *(Leaders Have To Learn To LET GO | Simon Sinek, 27/09/2026)* · força 3
   O líder orienta, não joga no lugar do time.
+
+- **Quando a gente vê o chão desabando em volta e a pessoa está toda positiva, isso realmente não funciona muito bem.**
+  *"When we see the floor crumbling around us and that person is positive, it really doesn't work very well."*
+  *(You Don't Always Have To Put On a Brave Face, 23/11/2026)* · força 3
+  Imagem do chão desabando para positividade tóxica.
 
 
 ## Casos e histórias
@@ -1010,6 +1185,36 @@ Todos os 202 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *(Leaders Have To Learn To LET GO | Simon Sinek, 27/09/2026)* · força 4
   Força de personalidade não escala; estrutura e confiança, sim.
 
+- **Um dos melhores líderes que eu tive nunca respondeu uma única pergunta minha. 'Está dando tudo errado, o que eu faço?' 'Não sei. O que você acha que a gente deve fazer?' 'Se eu soubesse, não estava te perguntando.'**
+  *"One of the best leaders I ever had never answered a single question I asked him. 'Something's going horribly wrong, what do I do?' 'I don't know. What do you think we should do?' 'If I knew, I wouldn't be asking you.'"*
+  *(Leading Through Complexity Pt1, 04/11/2026)* · força 4
+  Diálogo curto e engraçado que mostra o método de devolver a pergunta.
+
+- **Eu perguntei: o que faz os Fuzileiros melhores que todos os outros? E ele respondeu: os oficiais comem por último.**
+  *"I said: what makes Marines better than all the others? And he said: officers eat last."*
+  *(Leaders Eat Last Journey, 11/11/2026)* · força 4
+  A origem do título mais famoso dele, em duas falas.
+
+- **Infelizmente eu sou reativo. Eu reajo mal e 30 segundos depois estou bem. Mas ninguém quer me contar nada se a minha reação é essa.**
+  *"Unfortunately I'm a reactor. I react badly and then 30 seconds later I'm fine. But nobody wants to tell me anything if that's my reaction."*
+  *(Can't Incentivize Performance, 29/10/2026)* · força 4
+  Confissão pessoal que muitos chefes vão reconhecer.
+
+- **John Wooden foi o técnico mais vencedor da história do basquete universitário. O segredo sujo dele era que ele não ligava para vencer. Ele ligava para os jogadores.**
+  *"John Wooden was the winningest college basketball coach in history. His dirty secret was he didn't care about winning. He cared about his players."*
+  *(Process Builds Confidence, 10/11/2026)* · força 4
+  Paradoxo com autoridade de quem mais venceu.
+
+- **Se todo dia eu vou trabalhar com medo de que hoje seja o dia em que eu vou ser demitido porque a empresa errou as projeções arbitrárias dela, adivinha? Você leva esse estresse para casa e grita com os seus filhos.**
+  *"If every day I come to work in fear that today might be the day I get laid off because the company missed its arbitrary projections, guess what? You take that stress home and you yell at your kids."*
+  *(Work and Home Linked, 25/11/2026)* · força 4
+  Mostra o custo doméstico de uma decisão de gestão.
+
+- **O diretor do presídio chegou pra ela e disse: Roberta Bell, é verdade que você falou isso? Ela disse: sim, senhor. Se esse bebê for pro conselho tutelar, eu vou buscar. E ele: então você está demitida.**
+  *"The warden came to her and said: Roberta Bell, is it true that you said this? She said: yes, sir. If that baby's going to go to Child Protective Services, I'll go get it. He said: well, you're fired."*
+  *(Compassion Changed a Baby’s Future | David Begnaud and #simonsinek | A Bit of Optimism, 13/11/2026)* · força 4 · fala de David Begnaud
+  Cena de coragem com preço imediato; prende qualquer plateia.
+
 - **Se eu tenho um ator que é uma superestrela mas muito difícil de lidar, e dou poder de liderança pra ele, ele leva a gente ao sucesso.**
   *"If I find an actor to be a superstar but really hard to work with, if I give him power as a leader, he will lead us to success."*
   *(A Curious Mind with movie producer Brian Grazer | A Bit of Optimism, 28/11/2023)* · força 3 · fala de Brian Grazer
@@ -1029,3 +1234,19 @@ Todos os 202 ganchos deste tema, ordenados por força dentro de cada tipo. Use C
   *"In your company you don't have headcounts. You have heart counts. It's very hard to reduce a heart count."*
   *(Remembering Bob Chapman, 23/06/2026)* · força 3
   A linguagem humaniza ou desumaniza, e isso muda decisões.
+
+- **O chefe aponta a meta, diz que você ainda não chegou lá e vai embora. Eu já vi a confiança de uma pessoa ir sendo lascada aos poucos, porque ela continua errando a meta.**
+  *"The boss points to the goal and says you're not there yet, and then walks away. I've seen somebody's confidence get slowly chipped away because they keep missing the goal."*
+  *(Process Builds Confidence, 10/11/2026)* · força 3
+  Cena de escritório que todo gestor já protagonizou.
+
+- **A gente mantém aquele funcionário oito meses além do que devia, porque ele pode não gostar de mim, e eu não quero que ele não goste de mim, então eu não falo.**
+  *"We will keep that employee for eight months longer than we should have, because they may not like me, and I don't want them to not like me, so I'm not going to say it."*
+  *(Stop Winning Arguments, 24/11/2026)* · força 3 · fala de Jefferson Fisher
+  Dá número e motivo real ao adiamento da demissão.
+
+- **Uma semana depois, sem emprego, morando num trailer, ela atendeu a ligação do hospital: o bebê nasceu e você tem 24 horas pra vir buscar. Aquela senhora foi lá e buscou o bebê.**
+  *"A week later, without a job, living in a mobile home, she took a phone call from the hospital: the baby has been born and you have 24 hours to pick it up. That lady went and picked up that baby."*
+  *(Compassion Changed a Baby’s Future | David Begnaud and #simonsinek | A Bit of Optimism, 13/11/2026)* · força 3 · fala de David Begnaud
+  Desfecho que prova que a compaixão dela não era discurso.
+

@@ -1,6 +1,6 @@
 # Perguntas e respostas — Amizade e Relações (2/2)
 
-Fichas AR-017 a AR-026. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
+Fichas AR-017 a AR-030. Cada ficha traz a pergunta, as formas parecidas de perguntar, quem perguntou, a resposta completa na ordem do raciocínio, frases originais, o princípio e a fonte. Quando quem responde é um convidado, isso está dito em "Quem perguntou".
 
 ---
 ## AR-017 — Em que momento a ajuda de um amigo passa a me atrapalhar?
@@ -279,3 +279,127 @@ Fichas AR-017 a AR-026. Cada ficha traz a pergunta, as formas parecidas de pergu
 **Princípio.** Pedir apoio não é ser um peso: é dar ao amigo a honra de estar presente.
 
 **Fonte.** *(Mentally Strong Worst Days, 22/09/2026)* — `transcricoes/texto/20260922-what-mentally-strong-people-do-on-their-worst-days.txt`
+
+---
+## AR-027 — Como ajudar alguém que ficou preso na reclamação ou na dor a seguir em frente?
+
+**Também perguntam assim:**
+  - Meu amigo só reclama da vida. O que eu digo?
+  - Quando é hora de parar de consolar e falar a verdade?
+  - Como dizer 'supera isso' sem perder a pessoa?
+  - Como ajudar meus pais a envelhecer melhor?
+
+**Quem perguntou.** Simon pergunta como ajudar outra pessoa a 'crescer com a idade'; Kerry Burnight, gerontologista, responde primeiro e devolve a pergunta a Simon. Os passos 1 e 2 são DELA; os demais são de Simon.
+
+**A resposta, completa:**
+
+1. [Kerry Burnight] Primeiro, estar com a pessoa: estou com você, estou ouvindo, vejo o seu valor, você não está sozinho.
+2. [Kerry Burnight] Depois, máscara de oxigênio em você primeiro. Muita gente quer consertar o cônjuge, a sogra, os pais; comece pelo seu próprio envelhecimento, senão vocês só ficam juntos no 'organ recital', a lista do que não funciona.
+3. [Simon] Parte um: sentar na lama. 'Sei que é ruim, você não vai passar por isso sozinho.' Sem alimentar a raiva ('é, que se dane ele'); só 'nossa, nem imagino', e 'não vou a lugar nenhum'.
+4. [Simon] Parte dois, nunca no primeiro dia: pedir permissão para dizer uma verdade. 'Posso fazer uma observação que talvez seja desconfortável de ouvir?' Se a pessoa disser não, ok.
+5. A permissão torna a pessoa cúmplice: se ela se irritar, 'você deixou'. E a coloca numa jornada que é dela.
+6. A observação: 'get over yourself'. O que você passou foi duro; você não é o primeiro nem será o último; já vi gente lidar melhor; você pode viver pelo retrovisor ou olhar para frente. 'Só há duas direções: para frente e para frente.'
+7. O truque final: peça que complete 'queria que nunca tivesse acontecido, mas no fundo fico feliz porque...'. É um mecanismo que obriga a ver valor, por pior que tenha sido.
+8. [Kerry Burnight] É o conselho que ela gostaria de receber: primeira reação, raiva; segunda, 'você tem razão'.
+
+**Frases originais:**
+  - *"Can I make an observation that might be uncomfortable to hear?"*
+  - *"There's only two directions, forward and forward."*
+  - *"You can go all day with the organ recital of what's not working."*
+
+**Princípio.** Primeiro presença, depois verdade, e a verdade só entra com permissão.
+
+**Fonte.** *(Best Years Yet to Come, 27/10/2026)* — `transcricoes/texto/20261027-how-to-make-sure-your-best-years-are-yet-to-come-gerontologi.txt`
+
+---
+## AR-028 — Como saber por quais amizades vale lutar e quais é melhor deixar ir?
+
+**Também perguntam assim:**
+  - Devo me afastar de amigos que não me fazem crescer?
+  - Tenho amizades mornas, por hábito. O que faço com elas?
+  - Uma amizade com quebra de confiança tem conserto?
+  - Qual é o padrão de uma boa amizade?
+
+**Quem perguntou.** Kerry Burnight, gerontologista, elogia Simon por 'diversificar o portfólio social' e depois pergunta que vocabulário usar para separar as amizades pelas quais se vai até o fim das outras. A resposta é de Simon; as falas de Kerry estão marcadas.
+
+**A resposta, completa:**
+
+1. Simon conta de um amigo de padrão altíssimo: só gasta tempo com quem o inspira, eleva ou faz crescer.
+2. Ele não concorda por inteiro, porque isso despreza a diversão: às vezes não cresce nada, não se inspira nada, e se divertiu.
+3. Mas a conversa o fez olhar as próprias amizades e admitir que algumas eram de conveniência ou preguiça: gente boa, muito tempo à toa, um ocupando o espaço do outro para não ficar só. E eles diriam o mesmo dele.
+4. O teste: tire um pouco de energia. O vínculo frouxo se dissolve e ninguém fica bravo, ninguém diz 'cadê você, estou com saudade'. É a prova de que nenhum dos dois lutaria por ele.
+5. Não confunda isso com amizade em dificuldade. No casamento e no trabalho, quando aperta, a gente trabalha para consertar; na amizade, abandona. Quebra de confiança abala a fundação, mas existe reparo, se você achar que vale.
+6. [Kerry Burnight] Todo funeral a que ela vai fala, no fundo, da qualidade das amizades e de momentos vividos juntos.
+7. A régua de Simon: você não quer ser a pessoa a quem a família pede para fazer o elogio fúnebre? Esse é um bom padrão para uma amizade.
+8. Ele também precisa de amigos de idades diferentes e de alguns que 'já levaram uns socos', com quem aprende de outro jeito.
+
+**Frases originais:**
+  - *"I had friendships in my life that were friendships of convenience or laziness."*
+  - *"It's proof that it wasn't worth fighting for on either side, because neither person fought for it."*
+  - *"Don't you want to have so much value in someone's life that the family asks you to give a eulogy?"*
+
+**Princípio.** Amizade que some quando você para de empurrar não valia a luta; a que vale merece reparo, e a régua é ser quem a família chamaria para o elogio fúnebre.
+
+**Fonte.** *(Best Years Yet to Come, 27/10/2026)* — `transcricoes/texto/20261027-how-to-make-sure-your-best-years-are-yet-to-come-gerontologi.txt`
+
+---
+## AR-029 — Se relação se conquista todo dia, quando é que eu posso me sentir amado sem precisar provar nada?
+
+**Também perguntam assim:**
+  - Tenho de me esforçar para sempre para manter uma relação?
+  - Como não cair na armadilha de achar que só sou amado se merecer?
+  - Por que as relações esfriam depois da conquista?
+  - Qual a diferença entre ganhar alguém e conquistar a relação?
+
+**Quem perguntou.** Jim Curtis, convidado, devolve a Simon a ideia de 'earning' com uma objeção: em que ponto sabemos que somos amados e podemos descansar nisso? Simon responde; Jim completa (marcado).
+
+**A resposta, completa:**
+
+1. A tese de Simon: tratamos relação como algo a vencer. A pessoa corteja, leva a jantares caros, se arruma, se desdobra, e a meta é ganhar o outro.
+2. Ganhou, acabou: 'fico no sofá vendo TV e espero que meu par goste de mim por quem eu sou, não pelo esforço que ponho na relação'. A mentalidade de vencer só serve para o começo.
+3. Para ficar numa relação ou amizade feliz há uma corte contínua: conquistar a relação todo dia. Ele gosta de 'earn' porque é contínuo, o contrário de 'win'.
+4. A objeção de Jim Curtis: e quem fica preso em 'se eu não conquistar, não sou amado'? Em que ponto dá para estar confortável no amor e na aceitação?
+5. Simon acolhe como nuance importante: uma coisa é trabalhar demais porque não me acho digno do amor e preciso merecê-lo todo dia; outra é saber que sou digno e conquistar porque o esforço, o trabalho, é alegre em si.
+6. Jim completa: convém definir o que se está conquistando. Se for o amor, parte-se de que a pessoa é, por natureza, não amável. Melhor um alicerce de 'eu te amo' e, sobre ele, créditos e débitos diários, como numa conta bancária.
+7. Simon dá o exemplo bem-humorado do sacrifício máximo, buscar alguém no aeroporto, e estende ao trabalho: emprego também é relação, com funcionários e clientes, e o que faz dar certo é a mesma emoção humana com outro vocabulário.
+8. Antes, ele já tinha definido a relação que deu certo: não sou mais movido pela minha alegria, sou movido pela nossa.
+
+**Frases originais:**
+  - *"There's a courtship and an earning: to earn your relationship every day."*
+  - *"I'm worthy of the love, and I'm earning it because the effort is actually joyful."*
+  - *"I'm no longer motivated by my joy, I'm motivated by our joy."*
+
+**Princípio.** O amor é o alicerce e não se merece; o que se conquista todo dia é a relação, e o esforço só é saudável quando dá alegria.
+
+**Fonte.** *(Change That Lasts, 17/11/2026)* — `transcricoes/texto/20261117-the-secret-to-change-that-lasts-transformational-coach-jim-c.txt`
+
+---
+## AR-030 — O que dizer a um filho ou irmão com quem não falo há anos?
+
+**Também perguntam assim:**
+  - Como retomar contato com alguém da família que se afastou?
+  - Devo cortar de vez um parente com quem rompi?
+  - Qual é a conversa mais difícil de todas?
+  - Meu filho adulto não fala comigo. O que eu faço?
+
+**Quem perguntou.** Simon pergunta a Jefferson Fisher qual é a conversa mais difícil que o público pede ajuda para ter. Quem responde é Fisher (convidado), que admite não ter fórmula.
+
+**A resposta, completa:**
+
+1. [Jefferson Fisher] As mais difíceis são as conversas de afastamento: pai ou mãe que não vê um filho adulto há muito tempo, irmãos que não se veem há anos.
+2. São difíceis porque são assuntos do coração, presos a coisas antigas.
+3. Numa conversa comum, ele consegue ajudar trocando a primeira frase ou as três primeiras palavras: quem começa na trajetória certa tem muito mais chance de o resto ir bem.
+4. Aqui o peso não é o que foi dito, é o que não foi dito durante anos, mais o 'você sempre' e o 'você nunca'.
+5. O pior cenário: um lado quer deixar a porta entreaberta e o outro quer fechá-la para sempre.
+6. Ele confessa o limite: quando um pai que não vê o filho há 11 anos pergunta o que dizer, sente que não está à altura; pode sugerir tentativas, não uma solução.
+7. A postura que oferece: deixe a luz acesa porque você deixa a luz acesa, sem precisar de outro motivo.
+8. Ele não é do time 'corte a pessoa e cuide de você': quase sempre há um pouco dos dois lados. Simon observa que quem pergunta isso está atrás de esperança.
+
+**Frases originais:**
+  - *"You continue to keep the light on because you keep the light on."*
+  - *"They're matters of the heart."*
+  - *"One side says, I want to crack the door, keep it open. The other says, shut it forever."*
+
+**Princípio.** No afastamento não há frase certa; há a decisão de manter a porta aberta sem cobrar retorno.
+
+**Fonte.** *(Stop Winning Arguments, 24/11/2026)* — `transcricoes/texto/20261124-the-mindset-shift-that-makes-hard-conversations-easier-commu.txt`

@@ -1,6 +1,6 @@
 # Índice de perguntas — Comunicação e Conversas
 
-32 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
+40 fichas de pergunta e resposta. Cada linha: id, pergunta, palavras de busca e o arquivo onde está a ficha completa.
 
 - **CO-001** Por que meus clientes (ou as pessoas) brigam com os meus conselhos, mesmo quando estou certo? — *accountability, conselho, consultoria, responsabilidade, let them, controle, persuasão* → `comunicacao-e-conversas-1.md`
 - **CO-002** O que é, de fato, um limite (boundary), e por que as pessoas não respeitam os meus? — *limites, boundaries, sogra, família, escuta, escalada, relacionamento* → `comunicacao-e-conversas-1.md`
@@ -34,3 +34,11 @@
 - **CO-030** Como você aprendeu a falar de improviso, sem roteiro e sem slides? — *improviso, falar em público, slides, PowerPoint, preparação, palestra, Seth Godin* → `comunicacao-e-conversas-2.md`
 - **CO-031** Como você chegou a frases tão destiladas como 'people don't buy what you do, they buy why you do it'? — *Start With Why, Golden Circle, frase de efeito, insight, pensamento visual, retórica, aha* → `comunicacao-e-conversas-2.md`
 - **CO-032** Quais coisas simples posso fazer já para apresentar e vender melhor uma ideia? — *apresentação, reunião, pitch, objetivo, framework, jargão, vendas, storytelling* → `comunicacao-e-conversas-2.md`
+- **CO-033** Como fazer gente jovem levar a sério um assunto de longo prazo, que parece coisa de velho? — *jovens, longo prazo, enquadramento, linguagem, nomear, qualidade de vida, growing with age, geração* → `comunicacao-e-conversas-3.md`
+- **CO-034** Como ensinar alguém a não levar a crítica para o lado pessoal? — *crítica, feedback, levar para o pessoal, franqueza, humilhação, coach, Vaganova, encorajamento* → `comunicacao-e-conversas-3.md`
+- **CO-035** Tenho alguém no time que desaba com qualquer feedback, mesmo bem dado. O que fazer primeiro? — *feedback, confiança, perfeccionismo, erro, autocrítica, desenvolver pessoas, inspiração, ciclo virtuoso* → `comunicacao-e-conversas-3.md`
+- **CO-036** Devo trocar uma palavra que afasta parte do público, ou manter o termo certo mesmo perdendo gente? — *linguagem, palavra, hipnose, propósito, hippie, público corporativo, jargão, intangibles* → `comunicacao-e-conversas-3.md`
+- **CO-037** Por que eu deveria parar de tentar ganhar as discussões? — *discussão, ter razão, última palavra, ressentimento, Infinite Game, advogado, briga, relação* → `comunicacao-e-conversas-3.md`
+- **CO-038** Por que eu fico adiando uma conversa que sei que preciso ter, e como dar o primeiro passo? — *adiar, decepcionar, conversa difícil, demissão, people pleasing, medo, primeiro passo, evitar conflito* → `comunicacao-e-conversas-3.md`
+- **CO-039** Como ajudar alguém que trava de nervoso antes de uma conversa ou reunião tensa? — *nervosismo, calma, depoimento, preparação, escuta, desacelerar, pressão, Tiago* → `comunicacao-e-conversas-3.md`
+- **CO-040** O que responder a quem diz, na frente de todos, que minhas ideias não funcionam no mundo real? — *crítica, hostilidade, plateia, CEO, ingênuo, ponto de vista, desapego, comentários* → `comunicacao-e-conversas-3.md`
